@@ -407,15 +407,41 @@ class FeedFailureTest(Base):
         self.write_feeds(feed_xml({"ONE.uk": progs}), feed_xml({"TWO.dk": schedule()}))
         self.assert_fails_unchanged("overlap")
 
-    def test_negative_duration(self):
-        progs = schedule(); s, e, t = progs[14]; progs[14] = (e, s, t)
-        self.write_feeds(feed_xml({"ONE.uk": progs}), feed_xml({"TWO.dk": schedule()}))
-        self.assert_fails_unchanged("non-positive duration")
-
-    def test_duplicate_programmes(self):
-        progs = schedule(); progs.insert(14, progs[14])
+    def test_conflicting_programmes_at_same_start(self):
+        progs = schedule(); s, e, _ = progs[14]; progs.insert(14, (s, e, "Other show"))
         self.write_feeds(feed_xml({"ONE.uk": progs}), feed_xml({"TWO.dk": schedule()}))
         self.assert_fails_unchanged("duplicate")
+
+
+class GlitchTest(Base):
+    """Upstream feed glitches are dropped, not fatal (a zero-length DR1 entry froze the guide for a month)."""
+
+    def built_titles(self, channel):
+        root = ET.fromstring(self.out.read_bytes())
+        return [(p.get("start"), p.findtext("title")) for p in root.findall("programme") if p.get("channel") == channel]
+
+    def test_negative_duration_dropped(self):
+        progs = schedule(); s, e, _ = progs[14]; progs[14] = (e, s, "Backwards")
+        self.write_feeds(feed_xml({"ONE.uk": progs}), feed_xml({"TWO.dk": schedule()}))
+        result = self.run_build()
+        self.assertNotIn("Backwards", [t for _, t in self.built_titles("one.test")])
+        self.assertEqual(result["channels"]["one.test"]["dropped"], 1)
+
+    def test_zero_length_entry_dropped(self):
+        progs = schedule(); s, _, _ = progs[14]; progs.insert(15, (s, s, "Blip"))
+        self.write_feeds(feed_xml({"ONE.uk": progs}), feed_xml({"TWO.dk": schedule()}))
+        result = self.run_build()
+        self.assertNotIn("Blip", [t for _, t in self.built_titles("one.test")])
+        self.assertEqual(result["channels"]["one.test"]["dropped"], 1)
+
+    def test_exact_repeat_dropped(self):
+        progs = schedule(); progs.insert(14, progs[14])
+        self.write_feeds(feed_xml({"ONE.uk": progs}), feed_xml({"TWO.dk": schedule()}))
+        result = self.run_build()
+        starts = [s for s, _ in self.built_titles("one.test")]
+        self.assertEqual(len(starts), len(set(starts)))
+        self.assertEqual(result["channels"]["one.test"]["dropped"], 1)
+        self.assertEqual(result["channels"]["two.test"]["dropped"], 0)
 
     def test_decompressed_size_bound(self):
         with mock.patch.object(bg, "MAX_DECOMPRESSED", 1000):

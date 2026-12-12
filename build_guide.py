@@ -226,6 +226,19 @@ def load_mapping(path: Path, allow_provisional: bool) -> list[dict]:
 
 # --------------------------------------------------------------------------- validate
 
+def drop_glitches(progs):
+    """Drop zero/negative-length entries and exact repeats, which upstream feeds emit
+    now and then; one such entry must not freeze the whole guide. Returns (kept, dropped)."""
+    kept, seen = [], set()
+    for p in progs:
+        key = (p["start"], p["stop"], p["title"])
+        if p["stop"] <= p["start"] or key in seen:
+            continue
+        seen.add(key)
+        kept.append(p)
+    return kept, len(progs) - len(kept)
+
+
 def select_and_validate(channels, programmes_by_source, now: datetime):
     """Window-filter, then validate each channel. Returns ({id: [prog]}, stats)."""
     lo, hi = now - WINDOW_PAST, now + WINDOW_FUTURE
@@ -233,10 +246,9 @@ def select_and_validate(channels, programmes_by_source, now: datetime):
     for ch in channels:
         cid = ch["id"]
         progs = sorted(programmes_by_source[ch["source"]][ch["source_id"]], key=lambda p: p["start"])
+        progs, dropped = drop_glitches(progs)
         for p in progs:
-            if p["stop"] <= p["start"]:
-                problems.append(f"{cid}: non-positive duration at {fmt_time(p['start'])}")
-            elif p["stop"] - p["start"] > MAX_DURATION:
+            if p["stop"] - p["start"] > MAX_DURATION:
                 problems.append(f"{cid}: implausible duration at {fmt_time(p['start'])}")
         kept = [p for p in progs if p["stop"] > lo and p["start"] < hi]
         starts = [p["start"] for p in kept]
@@ -264,6 +276,7 @@ def select_and_validate(channels, programmes_by_source, now: datetime):
             "source_id": ch["source_id"],
             "status": ch["status"],
             "programmes": len(kept),
+            "dropped": dropped,
             "now": current[0]["title"] if current else None,
             "next": nxt[0]["title"] if nxt else None,
             "first_start": fmt_time(kept[0]["start"]) if kept else None,
