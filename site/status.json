@@ -2,18 +2,18 @@
   "status": "ok",
   "mode": "test-preview",
   "production": false,
-  "built_at": "2026-12-15T02:15:44Z",
-  "output_sha256": "84df81940c3cc078ab8fffacbde14487e2c5871363e56c76f5f4b3f48d525463",
+  "built_at": "2026-12-16T02:29:13Z",
+  "output_sha256": "fb740dea7280f1bc27259a5e522108b20e51cacf8af639878fa1bf55f5c8c7f8",
   "sources": {
     "DK1": {
       "origin": "download",
-      "sha256": "d284a4839ab2d67b03cb39cf3c3c3ae5eb36cb12637d5642079c5de97cb8eb34",
-      "bytes": 10007601
+      "sha256": "bec91a3b9c95f211867cd3a755d621d25a19d84db37e333e8c63909e07dbbf3c",
+      "bytes": 9981606
     },
     "UK1": {
       "origin": "download",
-      "sha256": "d40f7d2266180d09eec2d0b0889ee65252ce5322175ffd5a552188b447257e25",
-      "bytes": 22513410
+      "sha256": "4edfef9088c21a7f1c2d5970974aa9aa08b0c6974ae7d74b4ce070a261b36476",
+      "bytes": 22157323
     }
   },
   "channels": {
@@ -21,13 +21,13 @@
       "source": "UK1",
       "source_id": "BBC.One.Lon.HD.uk",
       "status": "provisional",
-      "programmes": 49,
+      "programmes": 48,
       "dropped": 0,
       "now": "BBC News",
       "next": "Breakfast",
-      "first_start": "20261214234000 +0000",
-      "last_stop": "20261217060000 +0000",
-      "hours_ahead": 51.7
+      "first_start": "20261215233500 +0000",
+      "last_stop": "20261218060000 +0000",
+      "hours_ahead": 51.5
     },
     "bbc2.uk": {
       "source": "UK1",
@@ -36,82 +36,82 @@
       "programmes": 53,
       "dropped": 0,
       "now": "Strike: The Running Grave",
-      "next": "Strike: The Running Grave",
-      "first_start": "20261214231500 +0000",
-      "last_stop": "20261217024000 +0000",
-      "hours_ahead": 48.4
+      "next": "Christmas Hits: The Videos That Sleighed",
+      "first_start": "20261215230000 +0000",
+      "last_stop": "20261218031500 +0000",
+      "hours_ahead": 48.8
     },
     "itv1anglia.uk": {
       "source": "UK1",
       "source_id": "ITV1.HD.uk",
       "status": "provisional",
-      "programmes": 43,
+      "programmes": 40,
       "dropped": 0,
       "now": "Shop on TV",
-      "next": "Accidental Tourist",
-      "first_start": "20261214234000 +0000",
-      "last_stop": "20261217030000 +0000",
-      "hours_ahead": 48.7
+      "next": "Romesh's Parents' Evening Christmas",
+      "first_start": "20261215234000 +0000",
+      "last_stop": "20261218030000 +0000",
+      "hours_ahead": 48.5
     },
     "channel4.uk": {
       "source": "UK1",
       "source_id": "Channel.4.HD.uk",
       "status": "verified",
-      "programmes": 65,
+      "programmes": 68,
       "dropped": 0,
-      "now": "Deck the Halls: The Luxury Christmas Decorators",
-      "next": "Shoplifting Christmas Crimewave Dispatches",
-      "first_start": "20261215000500 +0000",
-      "last_stop": "20261217022000 +0000",
-      "hours_ahead": 48.1
+      "now": "Broker",
+      "next": "Find It, Fix It, Flog It",
+      "first_start": "20261215234000 +0000",
+      "last_stop": "20261218032000 +0000",
+      "hours_ahead": 48.8
     },
     "DR1.dk": {
       "source": "DK1",
       "source_id": "DR1.dk",
       "status": "verified",
-      "programmes": 72,
+      "programmes": 71,
       "dropped": 0,
-      "now": "Diplomatparret - Epsteins norske forbindelse",
+      "now": "Den, der slap væk",
       "next": "Sporløs UK",
-      "first_start": "20261215001500 +0000",
-      "last_stop": "20261217025500 +0000",
-      "hours_ahead": 48.7
+      "first_start": "20261215232500 +0000",
+      "last_stop": "20261218030000 +0000",
+      "hours_ahead": 48.5
     },
     "DR2.dk": {
       "source": "DK1",
       "source_id": "DR2.dk",
       "status": "verified",
-      "programmes": 50,
+      "programmes": 49,
       "dropped": 0,
-      "now": "Den klassiske musikquiz - Julegalla - med juleøl og baglæns sang",
+      "now": "Et klassisk liv",
       "next": "Deadline",
-      "first_start": "20261214233500 +0000",
-      "last_stop": "20261217022000 +0000",
-      "hours_ahead": 48.1
+      "first_start": "20261215230500 +0000",
+      "last_stop": "20261218030000 +0000",
+      "hours_ahead": 48.5
     },
     "TV2.dk": {
       "source": "DK1",
       "source_id": "TV.2.dk",
       "status": "verified",
-      "programmes": 61,
+      "programmes": 64,
       "dropped": 0,
       "now": "Ingemann, Fyn & Lolland-Falster",
       "next": "Nyhederne og Vejret",
-      "first_start": "20261215001500 +0000",
-      "last_stop": "20261217030000 +0000",
-      "hours_ahead": 48.7
+      "first_start": "20261215234500 +0000",
+      "last_stop": "20261218030000 +0000",
+      "hours_ahead": 48.5
     },
     "TV2Syd.dk": {
       "source": "DK1",
       "source_id": "TV.SYD.dk",
       "status": "verified",
-      "programmes": 64,
+      "programmes": 67,
       "dropped": 0,
       "now": "Direkte fra storkereden",
       "next": "Nyheder fra tvSyd",
-      "first_start": "20261214230000 +0000",
-      "last_stop": "20261217053000 +0000",
-      "hours_ahead": 51.2
+      "first_start": "20261215230000 +0000",
+      "last_stop": "20261218053000 +0000",
+      "hours_ahead": 51.0
     },
     "TV2Fri.dk": {
       "source": "DK1",
@@ -120,34 +120,34 @@
       "programmes": 61,
       "dropped": 0,
       "now": "Franske drømmeslotte - jul på slottet",
-      "next": "Franske drømmeslotte - jul på slottet",
-      "first_start": "20261214235000 +0000",
-      "last_stop": "20261217022500 +0000",
-      "hours_ahead": 48.2
+      "next": "Luksushotel i julehumør",
+      "first_start": "20261215233500 +0000",
+      "last_stop": "20261218023500 +0000",
+      "hours_ahead": 48.1
     },
     "TV2Lorry.dk": {
       "source": "DK1",
       "source_id": "Kosmopol.dk",
       "status": "provisional",
-      "programmes": 79,
+      "programmes": 80,
       "dropped": 0,
       "now": "Nyheder fra tv2kosmopol.dk",
       "next": "Nyheder fra tv2kosmopol.dk",
-      "first_start": "20261214210500 +0000",
-      "last_stop": "20261217050000 +0000",
-      "hours_ahead": 50.7
+      "first_start": "20261215220000 +0000",
+      "last_stop": "20261218050000 +0000",
+      "hours_ahead": 50.5
     },
     "TV2Fyn.dk": {
       "source": "DK1",
       "source_id": "TV.2/Fyn.dk",
       "status": "verified",
-      "programmes": 85,
+      "programmes": 80,
       "dropped": 0,
       "now": "Nyheder fra tv2fyn.dk",
       "next": "Nyheder fra tv2fyn.dk",
-      "first_start": "20261214215700 +0000",
-      "last_stop": "20261217045000 +0000",
-      "hours_ahead": 50.6
+      "first_start": "20261215215700 +0000",
+      "last_stop": "20261218040000 +0000",
+      "hours_ahead": 49.5
     }
   },
   "warning": "TEST - unverified mapping: bbc1.uk, itv1anglia.uk, TV2Lorry.dk (preview only, not production)"
