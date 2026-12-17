@@ -2,17 +2,17 @@
   "status": "ok",
   "mode": "test-preview",
   "production": false,
-  "built_at": "2026-12-17T13:30:57Z",
-  "output_sha256": "394ee101b32a0c9e88ebdfe51ef6627c0cfcdf01f716eb0a6bd82f8b6002a293",
+  "built_at": "2026-12-17T22:16:38Z",
+  "output_sha256": "a344a3d7adeade0e5c98edf6307314f91586b4d3cc8099fd621d15d71107a164",
   "sources": {
     "DK1": {
       "origin": "download",
-      "sha256": "446f594f589292438b26b18f017170bb047d759981113ba02dfdc0bf533327b6",
-      "bytes": 9738757
+      "sha256": "16785a9592eb6e4377c3e1cd99597115f0310d2b7cfb74fd4483a9ebe5fe7fd6",
+      "bytes": 9735598
     },
     "UK1": {
       "origin": "download",
-      "sha256": "f5b728db47449aad97a2ceabf5e948139908f44fe72a8bad28a41f731097d008",
+      "sha256": "b4473f3f9b2e31d61fde5fb97d81e39ef31597492cce6291bd8de11981a386b5",
       "bytes": 21852828
     }
   },
@@ -21,97 +21,97 @@
       "source": "UK1",
       "source_id": "BBC.One.Lon.HD.uk",
       "status": "provisional",
-      "programmes": 50,
+      "programmes": 46,
       "dropped": 0,
-      "now": "BBC News at One including BBC London News",
-      "next": "Hamza's Hidden Wild Isles",
-      "first_start": "20261217113000 +0000",
-      "last_stop": "20261219135000 +0000",
-      "hours_ahead": 48.3
+      "now": "BBC News and Weather",
+      "next": "BBC London News",
+      "first_start": "20261217200000 +0000",
+      "last_stop": "20261219222500 +0000",
+      "hours_ahead": 48.1
     },
     "bbc2.uk": {
       "source": "UK1",
       "source_id": "BBC.Two.HD.uk",
       "status": "verified",
-      "programmes": 56,
+      "programmes": 50,
       "dropped": 0,
-      "now": "Impossible",
-      "next": "Bridge of Lies",
-      "first_start": "20261217090000 +0000",
-      "last_stop": "20261219140500 +0000",
-      "hours_ahead": 48.6
+      "now": "The Kumars at No 42 Christmas Special",
+      "next": "Newsnight",
+      "first_start": "20261217200000 +0000",
+      "last_stop": "20261219234000 +0000",
+      "hours_ahead": 49.4
     },
     "itv1anglia.uk": {
       "source": "UK1",
       "source_id": "ITV1.HD.uk",
       "status": "provisional",
-      "programmes": 46,
+      "programmes": 45,
       "dropped": 0,
-      "now": "ITV Lunchtime News",
-      "next": "ITV News London",
-      "first_start": "20261217100000 +0000",
-      "last_stop": "20261219145500 +0000",
-      "hours_ahead": 49.4
+      "now": "Fleetwood Town v Everton: EFL Carabao Cup Live",
+      "next": "ITV News at Ten",
+      "first_start": "20261217193000 +0000",
+      "last_stop": "20261219230000 +0000",
+      "hours_ahead": 48.7
     },
     "channel4.uk": {
       "source": "UK1",
       "source_id": "Channel.4.HD.uk",
       "status": "verified",
-      "programmes": 71,
+      "programmes": 70,
       "dropped": 0,
-      "now": "Jamie Cooks Christmas",
-      "next": "Countdown",
-      "first_start": "20261217111000 +0000",
-      "last_stop": "20261219134000 +0000",
-      "hours_ahead": 48.2
+      "now": "Epstein: Secrets, Power and Lies - with Emily Maitlis",
+      "next": "Gogglebox",
+      "first_start": "20261217200000 +0000",
+      "last_stop": "20261219235000 +0000",
+      "hours_ahead": 49.6
     },
     "DR1.dk": {
       "source": "DK1",
       "source_id": "DR1.dk",
       "status": "verified",
-      "programmes": 67,
+      "programmes": 64,
       "dropped": 0,
-      "now": "Kender Du Typen? 2022 - Med underhakkere og energidrik",
-      "next": "Kriminalkommissær Barnaby",
-      "first_start": "20261217111500 +0000",
-      "last_stop": "20261219135500 +0000",
-      "hours_ahead": 48.4
+      "now": "Tre mænd til Vilma",
+      "next": "Hotel Romantik Sverige",
+      "first_start": "20261217200000 +0000",
+      "last_stop": "20261219234000 +0000",
+      "hours_ahead": 49.4
     },
     "DR2.dk": {
       "source": "DK1",
       "source_id": "DR2.dk",
       "status": "verified",
-      "programmes": 46,
+      "programmes": 48,
       "dropped": 0,
-      "now": "Seneste nyt fra TVA",
-      "next": "Reklamer til tiden",
-      "first_start": "20261217110000 +0000",
-      "last_stop": "20261219141000 +0000",
-      "hours_ahead": 48.7
+      "now": "Gartneren, buddhisten og spionen",
+      "next": "Attica - USA's blodigste fængselsoprør",
+      "first_start": "20261217201000 +0000",
+      "last_stop": "20261219222000 +0000",
+      "hours_ahead": 48.1
     },
     "TV2.dk": {
       "source": "DK1",
       "source_id": "TV.2.dk",
       "status": "verified",
-      "programmes": 54,
+      "programmes": 50,
       "dropped": 0,
-      "now": "Kurs mod nord",
-      "next": "Kurs mod nord",
-      "first_start": "20261217113000 +0000",
-      "last_stop": "20261219140500 +0000",
-      "hours_ahead": 48.6
+      "now": "Linde på Langeland - i julehumør",
+      "next": "Beliggenhed, beliggenhed, beliggenhed UK",
+      "first_start": "20261217201000 +0000",
+      "last_stop": "20261219224500 +0000",
+      "hours_ahead": 48.5
     },
     "TV2Syd.dk": {
       "source": "DK1",
       "source_id": "TV.SYD.dk",
       "status": "verified",
-      "programmes": 43,
+      "programmes": 44,
       "dropped": 0,
       "now": "TVSYD.DK",
-      "next": "Kort nyhedsoversigt",
-      "first_start": "20261217092500 +0000",
-      "last_stop": "20261219170600 +0000",
-      "hours_ahead": 51.6
+      "next": "Direkte fra storkereden",
+      "first_start": "20261217200500 +0000",
+      "last_stop": "20261219230000 +0000",
+      "hours_ahead": 48.7
     },
     "TV2Fri.dk": {
       "source": "DK1",
@@ -119,35 +119,35 @@
       "status": "verified",
       "programmes": 61,
       "dropped": 0,
-      "now": "Værkstedet UK",
+      "now": "Krejlerkongen - julespecial",
       "next": "Værkstedet UK",
-      "first_start": "20261217104000 +0000",
-      "last_stop": "20261219134000 +0000",
-      "hours_ahead": 48.2
+      "first_start": "20261217201500 +0000",
+      "last_stop": "20261219230500 +0000",
+      "hours_ahead": 48.8
     },
     "TV2Lorry.dk": {
       "source": "DK1",
       "source_id": "Kosmopol.dk",
       "status": "provisional",
-      "programmes": 64,
+      "programmes": 71,
       "dropped": 0,
       "now": "Nyheder fra tv2kosmopol.dk",
-      "next": "Nyheder 17:30",
-      "first_start": "20261217105000 +0000",
-      "last_stop": "20261219165500 +0000",
-      "hours_ahead": 51.4
+      "next": "Nyheder fra tv2kosmopol.dk",
+      "first_start": "20261217201500 +0000",
+      "last_stop": "20261220050000 +0000",
+      "hours_ahead": 54.7
     },
     "TV2Fyn.dk": {
       "source": "DK1",
       "source_id": "TV.2/Fyn.dk",
       "status": "verified",
-      "programmes": 91,
+      "programmes": 92,
       "dropped": 0,
-      "now": "Lige på med Monica Carlé Eriksen",
+      "now": "Nyheder fra tv2fyn.dk",
       "next": "Nyheder fra tv2fyn.dk",
-      "first_start": "20261217111000 +0000",
-      "last_stop": "20261219133700 +0000",
-      "hours_ahead": 48.1
+      "first_start": "20261217200500 +0000",
+      "last_stop": "20261219223000 +0000",
+      "hours_ahead": 48.2
     }
   },
   "warning": "TEST - unverified mapping: bbc1.uk, itv1anglia.uk, TV2Lorry.dk (preview only, not production)"
