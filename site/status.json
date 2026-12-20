@@ -2,18 +2,18 @@
   "status": "ok",
   "mode": "test-preview",
   "production": false,
-  "built_at": "2026-12-19T21:30:42Z",
-  "output_sha256": "4b581b44db1efdacb64292ac05144825e07ec59fad9834b1e38f7b27be1c8a12",
+  "built_at": "2026-12-20T12:40:17Z",
+  "output_sha256": "91d10d1b2cc4a940f7f73379dcfcf8138db4ebddf447ccd8f5091cf004d637f5",
   "sources": {
     "DK1": {
       "origin": "download",
-      "sha256": "26fa566c8647807dbbe29ec9bfa038dc8f1cb6e6f04375c6300ebfbd6b69a2cd",
-      "bytes": 9737143
+      "sha256": "5f1035dd5bb13afbe93a3d92f6f7677b545c897497adfc213a02e8e574bf4820",
+      "bytes": 9786580
     },
     "UK1": {
       "origin": "download",
-      "sha256": "1348a9886d993a7491e65f0c636683d701c1b78048659d010559a5728e997af0",
-      "bytes": 22607576
+      "sha256": "cc9a8675dcc20a0fb6aabd2085047fb0f99d96baff78b906fff8547de4d25668",
+      "bytes": 22671937
     }
   },
   "channels": {
@@ -21,13 +21,13 @@
       "source": "UK1",
       "source_id": "BBC.One.Lon.HD.uk",
       "status": "provisional",
-      "programmes": 48,
+      "programmes": 49,
       "dropped": 0,
-      "now": "Michael McIntyre's The Wheel",
+      "now": "Bargain Hunt: Christmas Special",
       "next": "BBC News",
-      "first_start": "20261219184500 +0000",
-      "last_stop": "20261221220000 +0000",
-      "hours_ahead": 48.5
+      "first_start": "20261220101500 +0000",
+      "last_stop": "20261222130000 +0000",
+      "hours_ahead": 48.3
     },
     "bbc2.uk": {
       "source": "UK1",
@@ -35,23 +35,23 @@
       "status": "verified",
       "programmes": 44,
       "dropped": 0,
-      "now": "40 Power Ballads at the BBC",
-      "next": "Bonnie Tyler at the BBC",
-      "first_start": "20261219190000 +0000",
-      "last_stop": "20261221220000 +0000",
-      "hours_ahead": 48.5
+      "now": "Superman II",
+      "next": "Equestrian: The London Horse Show 2026",
+      "first_start": "20261220094500 +0000",
+      "last_stop": "20261222130000 +0000",
+      "hours_ahead": 48.3
     },
     "itv1anglia.uk": {
       "source": "UK1",
       "source_id": "ITV1.HD.uk",
       "status": "provisional",
-      "programmes": 45,
+      "programmes": 43,
       "dropped": 0,
-      "now": "Mistletoe Murders",
-      "next": "Mistletoe Murders",
-      "first_start": "20261219183000 +0000",
-      "last_stop": "20261221220000 +0000",
-      "hours_ahead": 48.5
+      "now": "Inside M&S at Christmas",
+      "next": "ITV News",
+      "first_start": "20261220093000 +0000",
+      "last_stop": "20261222133000 +0000",
+      "hours_ahead": 48.8
     },
     "channel4.uk": {
       "source": "UK1",
@@ -59,95 +59,95 @@
       "status": "verified",
       "programmes": 64,
       "dropped": 0,
-      "now": "Die Hard",
-      "next": "Sexy Beast",
-      "first_start": "20261219191000 +0000",
-      "last_stop": "20261221220000 +0000",
+      "now": "Live: Sunday Brunch",
+      "next": "Deck the Halls",
+      "first_start": "20261220100000 +0000",
+      "last_stop": "20261222131000 +0000",
       "hours_ahead": 48.5
     },
     "DR1.dk": {
       "source": "DK1",
       "source_id": "DR1.dk",
       "status": "verified",
-      "programmes": 64,
+      "programmes": 69,
       "dropped": 0,
-      "now": "Storbyens små mirakler",
-      "next": "Vera: Det ligger i blodet",
-      "first_start": "20261219193000 +0000",
-      "last_stop": "20261221222000 +0000",
-      "hours_ahead": 48.8
+      "now": "My Dad's Christmas Date",
+      "next": "Mr. Malcolm's List",
+      "first_start": "20261220095500 +0000",
+      "last_stop": "20261222134500 +0000",
+      "hours_ahead": 49.1
     },
     "DR2.dk": {
       "source": "DK1",
       "source_id": "DR2.dk",
       "status": "verified",
-      "programmes": 50,
+      "programmes": 58,
       "dropped": 0,
-      "now": "Schindlers liste",
-      "next": "TVA",
-      "first_start": "20261219190000 +0000",
-      "last_stop": "20261221214500 +0000",
+      "now": "Jesus - Guds søn",
+      "next": "Gudstjenesten: Kevin Petersen - Gud er tættere på, end vi tror. Også på gaden",
+      "first_start": "20261220070000 +0000",
+      "last_stop": "20261222125000 +0000",
       "hours_ahead": 48.2
     },
     "TV2.dk": {
       "source": "DK1",
       "source_id": "TV.2.dk",
       "status": "verified",
-      "programmes": 45,
+      "programmes": 52,
       "dropped": 0,
-      "now": "Mrs. Doubtfire",
-      "next": "Captain America: The Winter Soldier",
-      "first_start": "20261219190000 +0000",
-      "last_stop": "20261221225000 +0000",
-      "hours_ahead": 49.3
+      "now": "I nissernes tjeneste",
+      "next": "EM håndbold: Studiet",
+      "first_start": "20261220070000 +0000",
+      "last_stop": "20261222133000 +0000",
+      "hours_ahead": 48.8
     },
     "TV2Syd.dk": {
       "source": "DK1",
       "source_id": "TV.SYD.dk",
       "status": "verified",
-      "programmes": 44,
+      "programmes": 39,
       "dropped": 0,
       "now": "TVSYD.DK",
-      "next": "Direkte fra storkereden",
-      "first_start": "20261219190000 +0000",
-      "last_stop": "20261221215000 +0000",
-      "hours_ahead": 48.3
+      "next": "Jul på Gram Slot",
+      "first_start": "20261220091000 +0000",
+      "last_stop": "20261222172000 +0000",
+      "hours_ahead": 52.7
     },
     "TV2Fri.dk": {
       "source": "DK1",
       "source_id": "TV.2.Fri.dk",
       "status": "verified",
-      "programmes": 59,
+      "programmes": 60,
       "dropped": 0,
-      "now": "Jul i værkstedet UK",
-      "next": "Jul på verdens dyreste krydstogt",
-      "first_start": "20261219192500 +0000",
-      "last_stop": "20261221213500 +0000",
-      "hours_ahead": 48.1
+      "now": "Juleaften på Ruths",
+      "next": "Jul på d'Angleterre",
+      "first_start": "20261220104000 +0000",
+      "last_stop": "20261222130500 +0000",
+      "hours_ahead": 48.4
     },
     "TV2Lorry.dk": {
       "source": "DK1",
       "source_id": "Kosmopol.dk",
       "status": "provisional",
-      "programmes": 83,
+      "programmes": 67,
       "dropped": 0,
-      "now": "Nyheder 19:30",
+      "now": "Nyheder fra tv2kosmopol.dk",
       "next": "Søndagsræs",
-      "first_start": "20261219193000 +0000",
-      "last_stop": "20261222050000 +0000",
-      "hours_ahead": 55.5
+      "first_start": "20261220104000 +0000",
+      "last_stop": "20261222163000 +0000",
+      "hours_ahead": 51.8
     },
     "TV2Fyn.dk": {
       "source": "DK1",
       "source_id": "TV.2/Fyn.dk",
       "status": "verified",
-      "programmes": 77,
+      "programmes": 76,
       "dropped": 0,
-      "now": "Fynske Nyheder",
+      "now": "Lige på med Tonny Hermansen",
       "next": "Nyheder fra tv2fyn.dk",
-      "first_start": "20261219193000 +0000",
-      "last_stop": "20261222045000 +0000",
-      "hours_ahead": 55.3
+      "first_start": "20261220100500 +0000",
+      "last_stop": "20261222124400 +0000",
+      "hours_ahead": 48.1
     }
   },
   "warning": "TEST - unverified mapping: bbc1.uk, itv1anglia.uk, TV2Lorry.dk (preview only, not production)"
