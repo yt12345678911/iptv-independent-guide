@@ -2,18 +2,18 @@
   "status": "ok",
   "mode": "test-preview",
   "production": false,
-  "built_at": "2026-12-21T15:50:20Z",
-  "output_sha256": "95ed28f45a1bfd34e6893359bdc2e248859a9e4a80ace3cadce47afdaf11c071",
+  "built_at": "2026-12-22T00:50:47Z",
+  "output_sha256": "7cc9f8c7c3e41df615c8fdd95493eedd9e0aa5054e70b3617cdb3a1e6b466964",
   "sources": {
     "DK1": {
       "origin": "download",
-      "sha256": "40ceffa2577490ae86c22724b43f26b66075f1ee6a337679323f9c3ab07c326f",
-      "bytes": 9848285
+      "sha256": "1075ec9c0087fc5b5237f19970084a605ec2d9464c8fd9560a0ca14b0edd7ea3",
+      "bytes": 9850854
     },
     "UK1": {
       "origin": "download",
-      "sha256": "01dee9b030614e5f487dc3bf6471a33c6bba3ce09500cf75a3bb70a5abdfa26c",
-      "bytes": 22931248
+      "sha256": "8d6aa5b8d25054f2f1d24fde19fc362822920047af320ee54187134cb5fd33cc",
+      "bytes": 23139806
     }
   },
   "channels": {
@@ -21,13 +21,13 @@
       "source": "UK1",
       "source_id": "BBC.One.Lon.HD.uk",
       "status": "provisional",
-      "programmes": 48,
+      "programmes": 49,
       "dropped": 0,
-      "now": "Nativity Rocks!",
-      "next": "Pointless Celebrities: Christmas Special",
-      "first_start": "20261221130000 +0000",
-      "last_stop": "20261223162000 +0000",
-      "hours_ahead": 48.5
+      "now": "BBC News",
+      "next": "Breakfast",
+      "first_start": "20261221224000 +0000",
+      "last_stop": "20261224060000 +0000",
+      "hours_ahead": 53.2
     },
     "bbc2.uk": {
       "source": "UK1",
@@ -35,23 +35,23 @@
       "status": "verified",
       "programmes": 46,
       "dropped": 0,
-      "now": "Superman III",
-      "next": "Superman IV: The Quest for Peace",
-      "first_start": "20261221134500 +0000",
-      "last_stop": "20261223170000 +0000",
+      "now": "Countryfile",
+      "next": "The Other Bennet Sister: Becoming Mrs Hayward",
+      "first_start": "20261221220000 +0000",
+      "last_stop": "20261224020000 +0000",
       "hours_ahead": 49.2
     },
     "itv1anglia.uk": {
       "source": "UK1",
       "source_id": "ITV1.HD.uk",
       "status": "provisional",
-      "programmes": 47,
+      "programmes": 44,
       "dropped": 0,
-      "now": "Chitty Chitty Bang Bang",
-      "next": "Tipping Point: Best Ever Finals",
-      "first_start": "20261221134000 +0000",
-      "last_stop": "20261223164500 +0000",
-      "hours_ahead": 48.9
+      "now": "Shop on TV",
+      "next": "The Last to Disappear",
+      "first_start": "20261221221500 +0000",
+      "last_stop": "20261224010000 +0000",
+      "hours_ahead": 48.2
     },
     "channel4.uk": {
       "source": "UK1",
@@ -59,23 +59,23 @@
       "status": "verified",
       "programmes": 67,
       "dropped": 0,
-      "now": "A Place in the Sun",
-      "next": "Chateau DIY at Christmas",
-      "first_start": "20261221131000 +0000",
-      "last_stop": "20261223160000 +0000",
+      "now": "Escort Boys",
+      "next": "Joyland",
+      "first_start": "20261221220000 +0000",
+      "last_stop": "20261224010000 +0000",
       "hours_ahead": 48.2
     },
     "DR1.dk": {
       "source": "DK1",
       "source_id": "DR1.dk",
       "status": "verified",
-      "programmes": 70,
+      "programmes": 68,
       "dropped": 0,
-      "now": "Harald og Sonja",
-      "next": "TVA",
-      "first_start": "20261221134500 +0000",
-      "last_stop": "20261223163000 +0000",
-      "hours_ahead": 48.7
+      "now": "Kriminalkommissær Barnaby",
+      "next": "Diplomatparret - Epsteins norske forbindelse",
+      "first_start": "20261221222000 +0000",
+      "last_stop": "20261224014500 +0000",
+      "hours_ahead": 48.9
     },
     "DR2.dk": {
       "source": "DK1",
@@ -83,71 +83,71 @@
       "status": "verified",
       "programmes": 58,
       "dropped": 0,
-      "now": "Alletiders julefilm",
-      "next": "Alletiders julefilm",
-      "first_start": "20261221130500 +0000",
-      "last_stop": "20261223160500 +0000",
-      "hours_ahead": 48.2
+      "now": "Endeløse Nat - Historien om Miss B. Haven",
+      "next": "Nøglerne til slottet",
+      "first_start": "20261221214500 +0000",
+      "last_stop": "20261224020500 +0000",
+      "hours_ahead": 49.2
     },
     "TV2.dk": {
       "source": "DK1",
       "source_id": "TV.2.dk",
       "status": "verified",
-      "programmes": 51,
+      "programmes": 48,
       "dropped": 0,
-      "now": "I nissernes tjeneste",
-      "next": "Go' aften Live",
-      "first_start": "20261221132500 +0000",
-      "last_stop": "20261223162500 +0000",
+      "now": "Avengers: Infinity War",
+      "next": "Grænsepatruljen USA",
+      "first_start": "20261221225000 +0000",
+      "last_stop": "20261224012500 +0000",
       "hours_ahead": 48.6
     },
     "TV2Syd.dk": {
       "source": "DK1",
       "source_id": "TV.SYD.dk",
       "status": "verified",
-      "programmes": 59,
+      "programmes": 60,
       "dropped": 0,
-      "now": "TVSYD.DK",
-      "next": "Kort nyhedsoversigt",
-      "first_start": "20261221074500 +0000",
-      "last_stop": "20261223171600 +0000",
-      "hours_ahead": 49.4
+      "now": "Direkte fra storkereden",
+      "next": "Nyheder fra tvSyd",
+      "first_start": "20261221215000 +0000",
+      "last_stop": "20261224053000 +0000",
+      "hours_ahead": 52.7
     },
     "TV2Fri.dk": {
       "source": "DK1",
       "source_id": "TV.2.Fri.dk",
       "status": "verified",
-      "programmes": 62,
+      "programmes": 60,
       "dropped": 0,
-      "now": "Krejlerkongen - julespecial",
-      "next": "Krejlerkongen - julespecial",
-      "first_start": "20261221131000 +0000",
-      "last_stop": "20261223155500 +0000",
-      "hours_ahead": 48.1
+      "now": "Franske drømmeslotte - jul på slottet",
+      "next": "Franske drømmeslotte - jul på slottet",
+      "first_start": "20261221221500 +0000",
+      "last_stop": "20261224011500 +0000",
+      "hours_ahead": 48.4
     },
     "TV2Lorry.dk": {
       "source": "DK1",
       "source_id": "Kosmopol.dk",
       "status": "provisional",
-      "programmes": 78,
+      "programmes": 77,
       "dropped": 0,
       "now": "Nyheder fra tv2kosmopol.dk",
-      "next": "Klædt på",
-      "first_start": "20261221075000 +0000",
-      "last_stop": "20261223163000 +0000",
-      "hours_ahead": 48.7
+      "next": "Nyheder fra tv2kosmopol.dk",
+      "first_start": "20261221215000 +0000",
+      "last_stop": "20261224050000 +0000",
+      "hours_ahead": 52.2
     },
     "TV2Fyn.dk": {
       "source": "DK1",
       "source_id": "TV.2/Fyn.dk",
       "status": "verified",
-      "programmes": 79,
+      "programmes": 71,
       "dropped": 0,
-      "now": "Lige på med Umut Sakarya",
+      "now": "Nyheder fra tv2fyn.dk",
       "next": "Nyheder fra tv2fyn.dk",
-      "first_start": "20261221132500 +0000",
-      "last_stop": "20261223160400 +0000",
-      "hours_ahead": 48.2
+      "first_start": "20261221204400 +0000",
+      "last_stop": "20261224045000 +0000",
+      "hours_ahead": 52.0
     }
   },
   "warning": "TEST - unverified mapping: bbc1.uk, itv1anglia.uk, TV2Lorry.dk (preview only, not production)"
