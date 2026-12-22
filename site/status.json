@@ -2,17 +2,17 @@
   "status": "ok",
   "mode": "test-preview",
   "production": false,
-  "built_at": "2026-12-22T14:24:08Z",
-  "output_sha256": "aa3cc6fcd73077f1f5795f7c1155a091e941951ef96ddc75bbd8e5b78e01fdb6",
+  "built_at": "2026-12-22T23:21:19Z",
+  "output_sha256": "125b447cf219eb599e77419eeb8262870a53894d83e9dffc71166d282975bf6c",
   "sources": {
     "DK1": {
       "origin": "download",
-      "sha256": "5f20cabe5072769009e639a96a5eb0faea05932af9e5bbe3ff06108c72dd7abd",
-      "bytes": 9792639
+      "sha256": "94a223548a3be80c89de24ff400de57de4b7d09a29caf2f7904705e6bf1cb0a4",
+      "bytes": 9816054
     },
     "UK1": {
       "origin": "download",
-      "sha256": "f7934d36906e8bae0ea8642a8dd97dd14948b55297dac24f319a18dbb4bc5418",
+      "sha256": "3b661a457d14d8574cb8f950aaf8f5beb37c69a7167d6c2c597cf799776c0247",
       "bytes": 23139806
     }
   },
@@ -21,13 +21,13 @@
       "source": "UK1",
       "source_id": "BBC.One.Lon.HD.uk",
       "status": "provisional",
-      "programmes": 49,
+      "programmes": 50,
       "dropped": 0,
-      "now": "The Repair Shop: Christmas Special",
-      "next": "Kung Fu Panda 2",
-      "first_start": "20261222121500 +0000",
-      "last_stop": "20261224150500 +0000",
-      "hours_ahead": 48.7
+      "now": "RAYE's This Symphony May Contain Hope",
+      "next": "Michael McIntyre's The Wheel",
+      "first_start": "20261222210000 +0000",
+      "last_stop": "20261224235000 +0000",
+      "hours_ahead": 48.5
     },
     "bbc2.uk": {
       "source": "UK1",
@@ -35,83 +35,83 @@
       "status": "verified",
       "programmes": 47,
       "dropped": 0,
-      "now": "The Polar Bear Family and Me",
-      "next": "Lover Come Back",
-      "first_start": "20261222090000 +0000",
-      "last_stop": "20261224144000 +0000",
-      "hours_ahead": 48.3
+      "now": "The Godfather Part II",
+      "next": "MasterChef: The Professionals",
+      "first_start": "20261222210000 +0000",
+      "last_stop": "20261225004000 +0000",
+      "hours_ahead": 49.3
     },
     "itv1anglia.uk": {
       "source": "UK1",
       "source_id": "ITV1.HD.uk",
       "status": "provisional",
-      "programmes": 48,
+      "programmes": 43,
       "dropped": 0,
-      "now": "It's a Wonderful Life",
-      "next": "In for a Penny: Christmas Crackers",
-      "first_start": "20261222100000 +0000",
-      "last_stop": "20261224143500 +0000",
-      "hours_ahead": 48.2
+      "now": "Inside M&S at Christmas",
+      "next": "Sorry, I Didn't Know",
+      "first_start": "20261222203000 +0000",
+      "last_stop": "20261225000500 +0000",
+      "hours_ahead": 48.7
     },
     "channel4.uk": {
       "source": "UK1",
       "source_id": "Channel.4.HD.uk",
       "status": "verified",
-      "programmes": 64,
+      "programmes": 63,
       "dropped": 0,
-      "now": "Countdown: Champion of Champions",
-      "next": "A Place in the Sun",
-      "first_start": "20261222121000 +0000",
-      "last_stop": "20261224155500 +0000",
-      "hours_ahead": 49.5
+      "now": "Gogglebox Festive Special",
+      "next": "Finding Father Christmas",
+      "first_start": "20261222210000 +0000",
+      "last_stop": "20261225004500 +0000",
+      "hours_ahead": 49.4
     },
     "DR1.dk": {
       "source": "DK1",
       "source_id": "DR1.dk",
       "status": "verified",
-      "programmes": 63,
+      "programmes": 58,
       "dropped": 0,
-      "now": "Kriminalkommissær Barnaby",
-      "next": "Harald og Sonja",
-      "first_start": "20261222120500 +0000",
-      "last_stop": "20261224150000 +0000",
+      "now": "The Bourne Supremacy",
+      "next": "Kriminalkommissær Barnaby",
+      "first_start": "20261222204500 +0000",
+      "last_stop": "20261225000000 +0000",
       "hours_ahead": 48.6
     },
     "DR2.dk": {
       "source": "DK1",
       "source_id": "DR2.dk",
       "status": "verified",
-      "programmes": 56,
+      "programmes": 58,
       "dropped": 0,
-      "now": "Skyggen af Emma",
-      "next": "Kammesjukjul",
-      "first_start": "20261222120500 +0000",
-      "last_stop": "20261224144500 +0000",
-      "hours_ahead": 48.3
+      "now": "Nærkontakt af tredje grad",
+      "next": "Alletiders julefilm",
+      "first_start": "20261222211500 +0000",
+      "last_stop": "20261225003500 +0000",
+      "hours_ahead": 49.2
     },
     "TV2.dk": {
       "source": "DK1",
       "source_id": "TV.2.dk",
       "status": "verified",
-      "programmes": 43,
+      "programmes": 38,
       "dropped": 0,
-      "now": "Frost",
-      "next": "Ludvig og Julemanden",
-      "first_start": "20261222115000 +0000",
-      "last_stop": "20261224162000 +0000",
-      "hours_ahead": 49.9
+      "now": "Avengers: Endgame",
+      "next": "Ja for Fanø!",
+      "first_start": "20261222212000 +0000",
+      "last_stop": "20261225003500 +0000",
+      "hours_ahead": 49.2
     },
     "TV2Syd.dk": {
       "source": "DK1",
       "source_id": "TV.SYD.dk",
       "status": "verified",
-      "programmes": 59,
+      "programmes": 56,
       "dropped": 0,
-      "now": "TVSYD.DK",
-      "next": "Kort nyhedsoversigt",
-      "first_start": "20261222092500 +0000",
-      "last_stop": "20261224172000 +0000",
-      "hours_ahead": 50.9
+      "now": "Direkte fra storkereden",
+      "next": "Nyheder fra tvSyd",
+      "first_start": "20261222210000 +0000",
+      "last_stop": "20261225053000 +0000",
+      "hours_ahead": 54.1
     },
     "TV2Fri.dk": {
       "source": "DK1",
@@ -119,35 +119,35 @@
       "status": "verified",
       "programmes": 62,
       "dropped": 0,
-      "now": "Krejlerkongen - julespecial",
-      "next": "Krejlerkongen - julespecial",
-      "first_start": "20261222121000 +0000",
-      "last_stop": "20261224143500 +0000",
-      "hours_ahead": 48.2
+      "now": "Værkstedet UK",
+      "next": "Guld eller gejl - julespecial",
+      "first_start": "20261222211500 +0000",
+      "last_stop": "20261225000500 +0000",
+      "hours_ahead": 48.7
     },
     "TV2Lorry.dk": {
       "source": "DK1",
       "source_id": "Kosmopol.dk",
       "status": "provisional",
-      "programmes": 77,
+      "programmes": 72,
       "dropped": 0,
-      "now": "Nyheder fra tv2kosmopol.dk",
-      "next": "Klædt på",
-      "first_start": "20261222105000 +0000",
-      "last_stop": "20261224171000 +0000",
-      "hours_ahead": 50.8
+      "now": "Nyhederne for præcis 30 år siden",
+      "next": "Nyheder fra tv2kosmopol.dk",
+      "first_start": "20261222212000 +0000",
+      "last_stop": "20261225050000 +0000",
+      "hours_ahead": 53.6
     },
     "TV2Fyn.dk": {
       "source": "DK1",
       "source_id": "TV.2/Fyn.dk",
       "status": "verified",
-      "programmes": 75,
+      "programmes": 61,
       "dropped": 0,
       "now": "Nyheder fra tv2fyn.dk",
-      "next": "Lige på med Martin Davidsen om Thomas Thomasberg",
-      "first_start": "20261222121500 +0000",
-      "last_stop": "20261224142500 +0000",
-      "hours_ahead": 48.0
+      "next": "Nyheder fra tv2fyn.dk",
+      "first_start": "20261222204400 +0000",
+      "last_stop": "20261225024000 +0000",
+      "hours_ahead": 51.3
     }
   },
   "warning": "TEST - unverified mapping: bbc1.uk, itv1anglia.uk, TV2Lorry.dk (preview only, not production)"
