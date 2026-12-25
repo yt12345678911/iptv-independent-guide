@@ -2,18 +2,18 @@
   "status": "ok",
   "mode": "test-preview",
   "production": false,
-  "built_at": "2026-12-24T23:06:14Z",
-  "output_sha256": "fa2b91f726956713c6b00cdbe97a1597d2247b695dc9bd51d13ee121de21a034",
+  "built_at": "2026-12-25T14:05:32Z",
+  "output_sha256": "b6bf991ef9540c190ed345a7ff4b0c8c95f48443ddf26d51361423a7fb1d00da",
   "sources": {
     "DK1": {
       "origin": "download",
-      "sha256": "84ecf4b1fc12ba40a039177b1b99a0465b56e5ff2067585ecc782fa4c9f49374",
-      "bytes": 9581888
+      "sha256": "9454ee3010912b1946d86362fca2ba5cc754ef2f0eea09fc1be1b6d960661b13",
+      "bytes": 9643347
     },
     "UK1": {
       "origin": "download",
-      "sha256": "f5be1a4a0b661ca9405f0fdcfcb36343d3ef569e52ce5d40813f4af6a97a4b00",
-      "bytes": 22796038
+      "sha256": "0c685c29a78790995b83925ea858877f2ab1c0ad5238c12f77050b6daa35078c",
+      "bytes": 22582089
     }
   },
   "channels": {
@@ -21,97 +21,97 @@
       "source": "UK1",
       "source_id": "BBC.One.Lon.HD.uk",
       "status": "provisional",
-      "programmes": 51,
+      "programmes": 48,
       "dropped": 0,
-      "now": "Bill's Included",
-      "next": "Not Going Out: Christmas Special",
-      "first_start": "20261224210000 +0000",
-      "last_stop": "20261227001000 +0000",
-      "hours_ahead": 49.1
+      "now": "Kung Fu Panda 4",
+      "next": "BBC News",
+      "first_start": "20261225114500 +0000",
+      "last_stop": "20261227141500 +0000",
+      "hours_ahead": 48.2
     },
     "bbc2.uk": {
       "source": "UK1",
       "source_id": "BBC.Two.HD.uk",
       "status": "verified",
-      "programmes": 53,
+      "programmes": 51,
       "dropped": 0,
-      "now": "Nosferatu",
-      "next": "The Thing from Another World",
-      "first_start": "20261224210000 +0000",
-      "last_stop": "20261226234500 +0000",
-      "hours_ahead": 48.6
+      "now": "White Christmas",
+      "next": "The King's Christmas Broadcast",
+      "first_start": "20261225105500 +0000",
+      "last_stop": "20261227151500 +0000",
+      "hours_ahead": 49.2
     },
     "itv1anglia.uk": {
       "source": "UK1",
       "source_id": "ITV1.HD.uk",
       "status": "provisional",
-      "programmes": 40,
+      "programmes": 41,
       "dropped": 0,
-      "now": "Love Actually",
-      "next": "Accidental Tourist",
-      "first_start": "20261224210000 +0000",
-      "last_stop": "20261227003000 +0000",
-      "hours_ahead": 49.4
+      "now": "Ainsley's Festive Flavours 2026",
+      "next": "HM The King",
+      "first_start": "20261225120000 +0000",
+      "last_stop": "20261227150500 +0000",
+      "hours_ahead": 49.0
     },
     "channel4.uk": {
       "source": "UK1",
       "source_id": "Channel.4.HD.uk",
       "status": "verified",
-      "programmes": 49,
+      "programmes": 51,
       "dropped": 0,
-      "now": "Shaun of the Dead",
-      "next": "Bill Bailey: Thoughtifier",
-      "first_start": "20261224210000 +0000",
-      "last_stop": "20261227010500 +0000",
-      "hours_ahead": 50.0
+      "now": "The Lion King",
+      "next": "Channel 4's Alternative Christmas Message",
+      "first_start": "20261225104500 +0000",
+      "last_stop": "20261227151000 +0000",
+      "hours_ahead": 49.1
     },
     "DR1.dk": {
       "source": "DK1",
       "source_id": "DR1.dk",
       "status": "verified",
-      "programmes": 52,
+      "programmes": 53,
       "dropped": 0,
-      "now": "Midnatsmesse fra Rom",
-      "next": "Midnatsmesse fra Rom",
-      "first_start": "20261224201000 +0000",
-      "last_stop": "20261226235500 +0000",
-      "hours_ahead": 48.8
+      "now": "Sådan træner du din drage",
+      "next": "Elf",
+      "first_start": "20261225114000 +0000",
+      "last_stop": "20261227150000 +0000",
+      "hours_ahead": 48.9
     },
     "DR2.dk": {
       "source": "DK1",
       "source_id": "DR2.dk",
       "status": "verified",
-      "programmes": 51,
+      "programmes": 49,
       "dropped": 0,
-      "now": "Panserdiligencen",
-      "next": "Det er herligt at leve",
-      "first_start": "20261224205500 +0000",
-      "last_stop": "20261227000500 +0000",
-      "hours_ahead": 49.0
+      "now": "Convoy",
+      "next": "Rend mig i traditionerne",
+      "first_start": "20261225120500 +0000",
+      "last_stop": "20261227145500 +0000",
+      "hours_ahead": 48.8
     },
     "TV2.dk": {
       "source": "DK1",
       "source_id": "TV.2.dk",
       "status": "verified",
-      "programmes": 47,
+      "programmes": 50,
       "dropped": 0,
-      "now": "Die Hard 2",
-      "next": "Jul på luksushotellet",
-      "first_start": "20261224210500 +0000",
-      "last_stop": "20261226232000 +0000",
-      "hours_ahead": 48.2
+      "now": "Bossen og bumsen",
+      "next": "Coming to America",
+      "first_start": "20261225103500 +0000",
+      "last_stop": "20261227151000 +0000",
+      "hours_ahead": 49.1
     },
     "TV2Syd.dk": {
       "source": "DK1",
       "source_id": "TV.SYD.dk",
       "status": "verified",
-      "programmes": 48,
+      "programmes": 59,
       "dropped": 0,
-      "now": "Direkte fra storkereden",
-      "next": "Grænzenlos - Juletraditioner",
-      "first_start": "20261224201000 +0000",
-      "last_stop": "20261227053000 +0000",
-      "hours_ahead": 54.4
+      "now": "TVSYD.DK",
+      "next": "Kort nyhedsoversigt",
+      "first_start": "20261225075500 +0000",
+      "last_stop": "20261227171300 +0000",
+      "hours_ahead": 51.1
     },
     "TV2Fri.dk": {
       "source": "DK1",
@@ -119,35 +119,35 @@
       "status": "verified",
       "programmes": 63,
       "dropped": 0,
-      "now": "Jul i værkstedet UK",
-      "next": "Jul i værkstedet UK",
-      "first_start": "20261224204000 +0000",
-      "last_stop": "20261226231000 +0000",
-      "hours_ahead": 48.1
+      "now": "Kurs mod fjerne kyster",
+      "next": "Kurs mod fjerne kyster",
+      "first_start": "20261225115500 +0000",
+      "last_stop": "20261227141500 +0000",
+      "hours_ahead": 48.2
     },
     "TV2Lorry.dk": {
       "source": "DK1",
       "source_id": "Kosmopol.dk",
       "status": "provisional",
-      "programmes": 126,
+      "programmes": 136,
       "dropped": 0,
-      "now": "Nyheder fra tv2kosmopol.dk",
-      "next": "Nyheder fra tv2kosmopol.dk",
-      "first_start": "20261224205500 +0000",
-      "last_stop": "20261227050000 +0000",
-      "hours_ahead": 53.9
+      "now": "Cecilia og Karoline er dødsyge veninder",
+      "next": "Emilie møder fordomme",
+      "first_start": "20261225075000 +0000",
+      "last_stop": "20261227163000 +0000",
+      "hours_ahead": 50.4
     },
     "TV2Fyn.dk": {
       "source": "DK1",
       "source_id": "TV.2/Fyn.dk",
       "status": "verified",
-      "programmes": 93,
+      "programmes": 97,
       "dropped": 0,
-      "now": "Nyheder fra tv2fyn.dk",
+      "now": "Lige på med Jakob Linnet",
       "next": "Nyheder fra tv2fyn.dk",
-      "first_start": "20261224154000 +0000",
-      "last_stop": "20261227045000 +0000",
-      "hours_ahead": 53.7
+      "first_start": "20261225120500 +0000",
+      "last_stop": "20261227142400 +0000",
+      "hours_ahead": 48.3
     }
   },
   "warning": "TEST - unverified mapping: bbc1.uk, itv1anglia.uk, TV2Lorry.dk (preview only, not production)"
