@@ -2,17 +2,17 @@
   "status": "ok",
   "mode": "test-preview",
   "production": false,
-  "built_at": "2026-12-27T13:41:18Z",
-  "output_sha256": "89423aee8a7bcc6eab79b4998d2f2f65a4f613353174266a3d7a9f757091149c",
+  "built_at": "2026-12-27T22:29:14Z",
+  "output_sha256": "dd83b934843b67596336f287fa97e420290cea2e2618325686a8a7bcc801d5a6",
   "sources": {
     "DK1": {
       "origin": "download",
-      "sha256": "6b13a706ed64b7eb6c95a6f0538cb0b8c4dd7854c5ac212c310d7aab1bdf3e97",
-      "bytes": 9754451
+      "sha256": "a84e938140bc2d3076de16391e322ed48e99dadb6a6a667595118517acc49743",
+      "bytes": 9753419
     },
     "UK1": {
       "origin": "download",
-      "sha256": "00b66af62662f3489cad9986484bd2f86254844afc1bb1ad525ab0e0bdd30e93",
+      "sha256": "3c8d84e0b6822399e37b6803475f40056a56a55a0c7430704911f3ba3eb7b5a4",
       "bytes": 22765058
     }
   },
@@ -21,25 +21,25 @@
       "source": "UK1",
       "source_id": "BBC.One.Lon.HD.uk",
       "status": "provisional",
-      "programmes": 53,
+      "programmes": 52,
       "dropped": 0,
-      "now": "The Repair Shop at Christmas",
-      "next": "Cracking Job Gromit: Aardman at 50",
-      "first_start": "20261227114000 +0000",
-      "last_stop": "20261229135000 +0000",
-      "hours_ahead": 48.1
+      "now": "A Tale of Two Cities",
+      "next": "BBC News and Weather",
+      "first_start": "20261227200000 +0000",
+      "last_stop": "20261229225000 +0000",
+      "hours_ahead": 48.3
     },
     "bbc2.uk": {
       "source": "UK1",
       "source_id": "BBC.Two.HD.uk",
       "status": "verified",
-      "programmes": 44,
+      "programmes": 45,
       "dropped": 0,
-      "now": "The Magnificent Seven",
-      "next": "The Great Escape",
-      "first_start": "20261227114000 +0000",
-      "last_stop": "20261229140000 +0000",
-      "hours_ahead": 48.3
+      "now": "Match of the Day",
+      "next": "QI: Xmas",
+      "first_start": "20261227200000 +0000",
+      "last_stop": "20261230001000 +0000",
+      "hours_ahead": 49.7
     },
     "itv1anglia.uk": {
       "source": "UK1",
@@ -47,23 +47,23 @@
       "status": "provisional",
       "programmes": 44,
       "dropped": 0,
-      "now": "Migration",
-      "next": "Bullseye Christmas Special",
-      "first_start": "20261227105500 +0000",
-      "last_stop": "20261229143500 +0000",
-      "hours_ahead": 48.9
+      "now": "Playing Gracie Darling",
+      "next": "ITV News",
+      "first_start": "20261227200000 +0000",
+      "last_stop": "20261229223000 +0000",
+      "hours_ahead": 48.0
     },
     "channel4.uk": {
       "source": "UK1",
       "source_id": "Channel.4.HD.uk",
       "status": "verified",
-      "programmes": 52,
+      "programmes": 51,
       "dropped": 0,
-      "now": "Twister",
-      "next": "Channel 4 News",
-      "first_start": "20261227093000 +0000",
-      "last_stop": "20261229140500 +0000",
-      "hours_ahead": 48.4
+      "now": "Kingdom of the Planet of the Apes",
+      "next": "The Adjustment Bureau",
+      "first_start": "20261227200000 +0000",
+      "last_stop": "20261229232500 +0000",
+      "hours_ahead": 48.9
     },
     "DR1.dk": {
       "source": "DK1",
@@ -71,83 +71,83 @@
       "status": "verified",
       "programmes": 52,
       "dropped": 0,
-      "now": "Sådan træner du din drage 3",
-      "next": "Stolthed og fordom",
-      "first_start": "20261227111500 +0000",
-      "last_stop": "20261229134500 +0000",
-      "hours_ahead": 48.1
+      "now": "3:10 til Yuma",
+      "next": "Beast",
+      "first_start": "20261227201500 +0000",
+      "last_stop": "20261230001000 +0000",
+      "hours_ahead": 49.7
     },
     "DR2.dk": {
       "source": "DK1",
       "source_id": "DR2.dk",
       "status": "verified",
-      "programmes": 50,
+      "programmes": 53,
       "dropped": 0,
-      "now": "Gudstjenesten: Mathias Norsgaard - Hvem ser dem, der står i skyggen?",
-      "next": "Mickey Rourke - Hollywoods bad boy",
-      "first_start": "20261227114000 +0000",
-      "last_stop": "20261229163500 +0000",
-      "hours_ahead": 50.9
+      "now": "The Outfit",
+      "next": "Atombomben i farver",
+      "first_start": "20261227190000 +0000",
+      "last_stop": "20261229234000 +0000",
+      "hours_ahead": 49.2
     },
     "TV2.dk": {
       "source": "DK1",
       "source_id": "TV.2.dk",
       "status": "verified",
-      "programmes": 36,
+      "programmes": 38,
       "dropped": 0,
-      "now": "Flådens friske fyre",
-      "next": "Charles tante",
-      "first_start": "20261227113500 +0000",
-      "last_stop": "20261229145000 +0000",
-      "hours_ahead": 49.1
+      "now": "Frækkere end politiet tillader III",
+      "next": "Sleeping Dogs",
+      "first_start": "20261227200000 +0000",
+      "last_stop": "20261229235500 +0000",
+      "hours_ahead": 49.4
     },
     "TV2Syd.dk": {
       "source": "DK1",
       "source_id": "TV.SYD.dk",
       "status": "verified",
-      "programmes": 59,
+      "programmes": 63,
       "dropped": 0,
       "now": "TVSYD.DK",
-      "next": "Kort nyhedsoversigt",
-      "first_start": "20261227091000 +0000",
-      "last_stop": "20261229172000 +0000",
-      "hours_ahead": 51.6
+      "next": "Direkte fra storkereden",
+      "first_start": "20261227201000 +0000",
+      "last_stop": "20261229230000 +0000",
+      "hours_ahead": 48.5
     },
     "TV2Fri.dk": {
       "source": "DK1",
       "source_id": "TV.2.Fri.dk",
       "status": "verified",
-      "programmes": 65,
+      "programmes": 64,
       "dropped": 0,
-      "now": "Kurs - de mest eventyrlige øjeblikke",
-      "next": "Kurs mod fjerne kyster",
-      "first_start": "20261227111000 +0000",
-      "last_stop": "20261229141000 +0000",
-      "hours_ahead": 48.5
+      "now": "Værkstedet UK",
+      "next": "Værkstedet UK",
+      "first_start": "20261227201500 +0000",
+      "last_stop": "20261229230500 +0000",
+      "hours_ahead": 48.6
     },
     "TV2Lorry.dk": {
       "source": "DK1",
       "source_id": "Kosmopol.dk",
       "status": "provisional",
-      "programmes": 80,
+      "programmes": 90,
       "dropped": 0,
-      "now": "Nyheder fra tv2kosmopol.dk",
-      "next": "Søndagsræs",
-      "first_start": "20261227104000 +0000",
-      "last_stop": "20261229163000 +0000",
-      "hours_ahead": 50.8
+      "now": "Nyhederne for præcis 30 år siden",
+      "next": "Nyheder fra tv2kosmopol.dk",
+      "first_start": "20261227202000 +0000",
+      "last_stop": "20261230050000 +0000",
+      "hours_ahead": 54.5
     },
     "TV2Fyn.dk": {
       "source": "DK1",
       "source_id": "TV.2/Fyn.dk",
       "status": "verified",
-      "programmes": 90,
+      "programmes": 77,
       "dropped": 0,
-      "now": "Signatur med Jacob Schjødt",
-      "next": "Nyheder fra tv2fyn.dk",
-      "first_start": "20261227114100 +0000",
-      "last_stop": "20261229141400 +0000",
-      "hours_ahead": 48.5
+      "now": "Nyheder fra tv2fyn.dk",
+      "next": "Fynske Nyheder",
+      "first_start": "20261227195400 +0000",
+      "last_stop": "20261230045000 +0000",
+      "hours_ahead": 54.3
     }
   },
   "warning": "TEST - unverified mapping: bbc1.uk, itv1anglia.uk, TV2Lorry.dk (preview only, not production)"
