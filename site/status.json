@@ -2,17 +2,17 @@
   "status": "ok",
   "mode": "test-preview",
   "production": false,
-  "built_at": "2026-12-29T02:00:16Z",
-  "output_sha256": "960f8d4864c773d6513d2e81fb55c837ce9decc5abf4c90265bd4f296e87ea8a",
+  "built_at": "2026-12-29T15:15:04Z",
+  "output_sha256": "86cb3b8a742a78c7ba7a50c0927ffd684f73860840c48b78c46109150a511ff8",
   "sources": {
     "DK1": {
       "origin": "download",
-      "sha256": "3d8c57cdabda7a100f7caf1fef1f47d21aa3c865f7ea89061e0d1128e9ca9657",
-      "bytes": 9678895
+      "sha256": "55349208f8cad89959094404d19aa0debcd3a5357f3882d4c0afa13e8b1ed6cb",
+      "bytes": 9634868
     },
     "UK1": {
       "origin": "download",
-      "sha256": "ae3e9cdf0359f8581279888bdb0715fe66861e3fe9d89b4783f07f437fcf79de",
+      "sha256": "f77ef566d20183499c270c1fd8914b0c3d5970ec3f9ef4a36ec8887b21cf3418",
       "bytes": 23235883
     }
   },
@@ -23,83 +23,83 @@
       "status": "provisional",
       "programmes": 51,
       "dropped": 0,
-      "now": "The Weakest Link: Christmas Special",
-      "next": "Weather for the Week Ahead",
-      "first_start": "20261229000000 +0000",
-      "last_stop": "20261231060000 +0000",
-      "hours_ahead": 52.0
+      "now": "Chicken Run",
+      "next": "How to Train Your Dragon",
+      "first_start": "20261229123500 +0000",
+      "last_stop": "20261231154000 +0000",
+      "hours_ahead": 48.4
     },
     "bbc2.uk": {
       "source": "UK1",
       "source_id": "BBC.Two.HD.uk",
       "status": "verified",
-      "programmes": 43,
+      "programmes": 45,
       "dropped": 0,
-      "now": "50 American Music Icons at the BBC",
-      "next": "Kung Fu Panda 4",
-      "first_start": "20261228232500 +0000",
-      "last_stop": "20261231021500 +0000",
-      "hours_ahead": 48.2
+      "now": "Ben-Hur",
+      "next": "Whisky Galore!",
+      "first_start": "20261229123000 +0000",
+      "last_stop": "20261231160500 +0000",
+      "hours_ahead": 48.8
     },
     "itv1anglia.uk": {
       "source": "UK1",
       "source_id": "ITV1.HD.uk",
       "status": "provisional",
-      "programmes": 42,
+      "programmes": 43,
       "dropped": 0,
-      "now": "Shop on TV",
-      "next": "Accidental Tourist",
-      "first_start": "20261228232500 +0000",
-      "last_stop": "20261231030000 +0000",
-      "hours_ahead": 49.0
+      "now": "Tipping Point: Lucky Stars",
+      "next": "The Chase",
+      "first_start": "20261229124000 +0000",
+      "last_stop": "20261231155000 +0000",
+      "hours_ahead": 48.6
     },
     "channel4.uk": {
       "source": "UK1",
       "source_id": "Channel.4.HD.uk",
       "status": "verified",
-      "programmes": 43,
+      "programmes": 46,
       "dropped": 0,
-      "now": "24 Hours in A&E",
-      "next": "On the Come Up",
-      "first_start": "20261228233500 +0000",
-      "last_stop": "20261231022500 +0000",
-      "hours_ahead": 48.4
+      "now": "The Poseidon Adventure",
+      "next": "Men in Black: International",
+      "first_start": "20261229131500 +0000",
+      "last_stop": "20261231163000 +0000",
+      "hours_ahead": 49.2
     },
     "DR1.dk": {
       "source": "DK1",
       "source_id": "DR1.dk",
       "status": "verified",
-      "programmes": 53,
+      "programmes": 51,
       "dropped": 0,
-      "now": "Watcher",
-      "next": "Husdrømme",
-      "first_start": "20261228224500 +0000",
-      "last_stop": "20261231025000 +0000",
-      "hours_ahead": 48.8
+      "now": "Paddington 2",
+      "next": "Vera: Blodpenge",
+      "first_start": "20261229122500 +0000",
+      "last_stop": "20261231160000 +0000",
+      "hours_ahead": 48.7
     },
     "DR2.dk": {
       "source": "DK1",
       "source_id": "DR2.dk",
       "status": "verified",
-      "programmes": 49,
+      "programmes": 48,
       "dropped": 0,
-      "now": "Hitlers håndlangere - Eva Braun",
-      "next": "Miyazaki - Naturens stemme",
-      "first_start": "20261228221500 +0000",
-      "last_stop": "20261231030500 +0000",
-      "hours_ahead": 49.1
+      "now": "Gandhi",
+      "next": "Tænkepauser: Natur",
+      "first_start": "20261229124500 +0000",
+      "last_stop": "20261231164000 +0000",
+      "hours_ahead": 49.4
     },
     "TV2.dk": {
       "source": "DK1",
       "source_id": "TV.2.dk",
       "status": "verified",
-      "programmes": 38,
+      "programmes": 37,
       "dropped": 0,
-      "now": "Transporter 3",
-      "next": "Livet på luksushotellet - ved juletid",
-      "first_start": "20261228210500 +0000",
-      "last_stop": "20261231030000 +0000",
-      "hours_ahead": 49.0
+      "now": "Linde på Langeland - i julehumør",
+      "next": "Linde på Langeland - i julehumør",
+      "first_start": "20261229130000 +0000",
+      "last_stop": "20261231170000 +0000",
+      "hours_ahead": 49.7
     },
     "TV2Syd.dk": {
       "source": "DK1",
@@ -107,11 +107,11 @@
       "status": "verified",
       "programmes": 59,
       "dropped": 0,
-      "now": "Direkte fra storkereden",
-      "next": "Nyheder fra tvSyd",
-      "first_start": "20261228230000 +0000",
-      "last_stop": "20261231053000 +0000",
-      "hours_ahead": 51.5
+      "now": "TVSYD.DK",
+      "next": "Kort nyhedsoversigt",
+      "first_start": "20261229092500 +0000",
+      "last_stop": "20261231172000 +0000",
+      "hours_ahead": 50.1
     },
     "TV2Fri.dk": {
       "source": "DK1",
@@ -119,35 +119,35 @@
       "status": "verified",
       "programmes": 64,
       "dropped": 0,
-      "now": "Bordets bedste bud",
-      "next": "Bordets bedste bud",
-      "first_start": "20261228231000 +0000",
-      "last_stop": "20261231024500 +0000",
-      "hours_ahead": 48.7
+      "now": "Kurs mod fjerne kyster",
+      "next": "Kurs mod nord",
+      "first_start": "20261229123000 +0000",
+      "last_stop": "20261231155000 +0000",
+      "hours_ahead": 48.6
     },
     "TV2Lorry.dk": {
       "source": "DK1",
       "source_id": "Kosmopol.dk",
       "status": "provisional",
-      "programmes": 79,
+      "programmes": 81,
       "dropped": 0,
       "now": "Nyheder fra tv2kosmopol.dk",
-      "next": "Nyheder fra tv2kosmopol.dk",
-      "first_start": "20261228214500 +0000",
-      "last_stop": "20261231050000 +0000",
-      "hours_ahead": 51.0
+      "next": "Klædt på",
+      "first_start": "20261229105000 +0000",
+      "last_stop": "20261231171000 +0000",
+      "hours_ahead": 49.9
     },
     "TV2Fyn.dk": {
       "source": "DK1",
       "source_id": "TV.2/Fyn.dk",
       "status": "verified",
-      "programmes": 67,
+      "programmes": 77,
       "dropped": 0,
-      "now": "Nyheder fra tv2fyn.dk",
+      "now": "Lige på med Monica Carlé Eriksen",
       "next": "Nyheder fra tv2fyn.dk",
-      "first_start": "20261228204400 +0000",
-      "last_stop": "20261231045000 +0000",
-      "hours_ahead": 50.8
+      "first_start": "20261229130000 +0000",
+      "last_stop": "20261231154400 +0000",
+      "hours_ahead": 48.5
     }
   },
   "warning": "TEST - unverified mapping: bbc1.uk, itv1anglia.uk, TV2Lorry.dk (preview only, not production)"
