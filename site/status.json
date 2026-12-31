@@ -2,18 +2,18 @@
   "status": "ok",
   "mode": "test-preview",
   "production": false,
-  "built_at": "2026-12-31T14:45:18Z",
-  "output_sha256": "f80f1ca570a4e839c463c120baca538a91989869954404489bf1043f669a4943",
+  "built_at": "2026-12-31T23:45:01Z",
+  "output_sha256": "c18db18a1c25df77cba582f1f1c3f6ccffa3a886ce3db1b3d9f890b3f14776b0",
   "sources": {
     "DK1": {
       "origin": "download",
-      "sha256": "7524540e0e19fa3397c873576b5d20cc76d125ddd086033b5cd4b96446a78a29",
-      "bytes": 9347421
+      "sha256": "e5105257cc629a25a605c2abd0cd765740a7ef7878cb61d40361f85951e9e738",
+      "bytes": 9349497
     },
     "UK1": {
       "origin": "download",
-      "sha256": "af4ed6c2efabd48a0decc43418e359251bed97df0278d4676cb361481b761267",
-      "bytes": 22913647
+      "sha256": "cd8d9e8dec4dbf092a6aa1b48b3782ff4e4d92c5165be6e3a5e6bccc65104b8e",
+      "bytes": 22794850
     }
   },
   "channels": {
@@ -23,23 +23,23 @@
       "status": "provisional",
       "programmes": 51,
       "dropped": 0,
-      "now": "Shaun the Sheep: Farmageddon",
-      "next": "How to Train Your Dragon 3: The Hidden World",
-      "first_start": "20261231122000 +0000",
-      "last_stop": "20270102154500 +0000",
-      "hours_ahead": 49.0
+      "now": "The Big NYE Party with Steps & Blue",
+      "next": "New Year's Eve Fireworks 2026",
+      "first_start": "20261231201500 +0000",
+      "last_stop": "20270102235500 +0000",
+      "hours_ahead": 48.2
     },
     "bbc2.uk": {
       "source": "UK1",
       "source_id": "BBC.Two.HD.uk",
       "status": "verified",
-      "programmes": 53,
+      "programmes": 49,
       "dropped": 0,
-      "now": "Rear Window",
-      "next": "Evil Under the Sun",
-      "first_start": "20261231124500 +0000",
-      "last_stop": "20270102152500 +0000",
-      "hours_ahead": 48.7
+      "now": "Jools' Annual Hootenanny",
+      "next": "40 Hits of 1976 at the BBC",
+      "first_start": "20261231210000 +0000",
+      "last_stop": "20270103014500 +0000",
+      "hours_ahead": 50.0
     },
     "itv1anglia.uk": {
       "source": "UK1",
@@ -47,71 +47,71 @@
       "status": "provisional",
       "programmes": 46,
       "dropped": 0,
-      "now": "Tipping Point: Lucky Stars",
-      "next": "The Chase",
-      "first_start": "20261231124500 +0000",
-      "last_stop": "20270102153000 +0000",
-      "hours_ahead": 48.7
+      "now": "The 1% Club",
+      "next": "ITV News Inc New Year Bongs",
+      "first_start": "20261231210000 +0000",
+      "last_stop": "20270103003500 +0000",
+      "hours_ahead": 48.8
     },
     "channel4.uk": {
       "source": "UK1",
       "source_id": "Channel.4.HD.uk",
       "status": "verified",
-      "programmes": 46,
+      "programmes": 48,
       "dropped": 0,
-      "now": "Cleopatra",
-      "next": "Channel 4 News",
-      "first_start": "20261231114500 +0000",
-      "last_stop": "20270102151500 +0000",
-      "hours_ahead": 48.5
+      "now": "Gogglebox 2026",
+      "next": "East Is East",
+      "first_start": "20261231210000 +0000",
+      "last_stop": "20270103015000 +0000",
+      "hours_ahead": 50.1
     },
     "DR1.dk": {
       "source": "DK1",
       "source_id": "DR1.dk",
       "status": "verified",
-      "programmes": 60,
+      "programmes": 58,
       "dropped": 0,
-      "now": "Året der gik",
-      "next": "Live fra Amalienborg Slotsplads",
-      "first_start": "20261231112000 +0000",
-      "last_stop": "20270102160000 +0000",
-      "hours_ahead": 49.2
+      "now": "Nytårsgudstjenesten",
+      "next": "P3 Guld",
+      "first_start": "20261231211000 +0000",
+      "last_stop": "20270103000500 +0000",
+      "hours_ahead": 48.3
     },
     "DR2.dk": {
       "source": "DK1",
       "source_id": "DR2.dk",
       "status": "verified",
-      "programmes": 50,
+      "programmes": 51,
       "dropped": 0,
-      "now": "Husker du...",
-      "next": "Victor Borge Nytårs-show",
-      "first_start": "20261231123500 +0000",
-      "last_stop": "20270102151000 +0000",
-      "hours_ahead": 48.4
+      "now": "Life of Brian",
+      "next": "Convoy",
+      "first_start": "20261231202000 +0000",
+      "last_stop": "20270102235500 +0000",
+      "hours_ahead": 48.2
     },
     "TV2.dk": {
       "source": "DK1",
       "source_id": "TV.2.dk",
       "status": "verified",
-      "programmes": 49,
+      "programmes": 51,
       "dropped": 0,
-      "now": "Godt nytår Danmark",
-      "next": "Kongens nytårstale",
-      "first_start": "20261231120000 +0000",
-      "last_stop": "20270102145500 +0000",
-      "hours_ahead": 48.2
+      "now": "Nytårsfesten",
+      "next": "Kim Larsen & Kjukken live - Aalborg Moonshine",
+      "first_start": "20261231205500 +0000",
+      "last_stop": "20270103005000 +0000",
+      "hours_ahead": 49.1
     },
     "TV2Syd.dk": {
       "source": "DK1",
       "source_id": "TV.SYD.dk",
       "status": "verified",
-      "programmes": 57,
+      "programmes": 59,
       "dropped": 0,
-      "now": "TVSYD.DK",
-      "next": "Fuld damp på Dagmar 6:6 - På gensyn",
-      "first_start": "20261231092500 +0000",
-      "last_stop": "20270102171300 +0000",
-      "hours_ahead": 50.5
+      "now": "Direkte fra storkereden",
+      "next": "Nyheder fra tvSyd",
+      "first_start": "20261231205000 +0000",
+      "last_stop": "20270103053000 +0000",
+      "hours_ahead": 53.7
     },
     "TV2Fri.dk": {
       "source": "DK1",
@@ -119,35 +119,35 @@
       "status": "verified",
       "programmes": 65,
       "dropped": 0,
-      "now": "Kurs mod danske kyster",
-      "next": "Kurs mod danske kyster",
-      "first_start": "20261231123000 +0000",
-      "last_stop": "20270102152500 +0000",
-      "hours_ahead": 48.7
+      "now": "Værkstedet UK",
+      "next": "Værkstedet UK",
+      "first_start": "20261231213000 +0000",
+      "last_stop": "20270103001000 +0000",
+      "hours_ahead": 48.4
     },
     "TV2Lorry.dk": {
       "source": "DK1",
       "source_id": "Kosmopol.dk",
       "status": "provisional",
-      "programmes": 128,
+      "programmes": 135,
       "dropped": 0,
       "now": "Nyheder fra tv2kosmopol.dk",
-      "next": "Klædt på",
-      "first_start": "20261231105000 +0000",
-      "last_stop": "20270102145000 +0000",
-      "hours_ahead": 48.1
+      "next": "Nyheder fra tv2kosmopol.dk",
+      "first_start": "20261231213000 +0000",
+      "last_stop": "20270103050000 +0000",
+      "hours_ahead": 53.2
     },
     "TV2Fyn.dk": {
       "source": "DK1",
       "source_id": "TV.2/Fyn.dk",
       "status": "verified",
-      "programmes": 83,
+      "programmes": 89,
       "dropped": 0,
-      "now": "Lige på med Rasmus Dahlberg",
+      "now": "Nyheder fra tv2fyn.dk",
       "next": "Nyheder fra tv2fyn.dk",
-      "first_start": "20261231124000 +0000",
-      "last_stop": "20270102150100 +0000",
-      "hours_ahead": 48.3
+      "first_start": "20261231202500 +0000",
+      "last_stop": "20270103045000 +0000",
+      "hours_ahead": 53.1
     }
   },
   "warning": "TEST - unverified mapping: bbc1.uk, itv1anglia.uk, TV2Lorry.dk (preview only, not production)"
