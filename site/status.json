@@ -2,18 +2,18 @@
   "status": "ok",
   "mode": "test-preview",
   "production": false,
-  "built_at": "2027-01-01T15:11:06Z",
-  "output_sha256": "cf34ae524d4e709aef5690e334db78887bfbdbd6427e20c18370dcb05a4a9506",
+  "built_at": "2027-01-01T23:53:11Z",
+  "output_sha256": "195716e8c4d8abaa9455346c8b8120b14d41ccb286588b3a41748851c3747272",
   "sources": {
     "DK1": {
       "origin": "download",
-      "sha256": "75cb8e238180a6c16fea02e3948f994cc8871472abcae5e826aa6a489cfd7b4e",
-      "bytes": 9533088
+      "sha256": "f703bb510e355430c8f55b75afad5698dc5de185d282ef2cc7a06bcd12871b0e",
+      "bytes": 9535315
     },
     "UK1": {
       "origin": "download",
-      "sha256": "f04fce4ee1030e76199259fdde4599c3f1cfb3761f5604e4deaa49b58940d33e",
-      "bytes": 22794850
+      "sha256": "a73bac5c5e3f5f797803382d24efc088692ab373dfa32f29e0ced4f804ab740a",
+      "bytes": 22935289
     }
   },
   "channels": {
@@ -21,61 +21,61 @@
       "source": "UK1",
       "source_id": "BBC.One.Lon.HD.uk",
       "status": "provisional",
-      "programmes": 47,
+      "programmes": 49,
       "dropped": 0,
-      "now": "David Attenborough's 100 Years on Planet Earth",
-      "next": "Wallace & Gromit: Vengeance Most Fowl",
-      "first_start": "20270101124500 +0000",
-      "last_stop": "20270103155000 +0000",
-      "hours_ahead": 48.6
+      "now": "U2: Live on the BBC at Tate Modern",
+      "next": "You're Cordially Invited",
+      "first_start": "20270101213000 +0000",
+      "last_stop": "20270104013000 +0000",
+      "hours_ahead": 49.6
     },
     "bbc2.uk": {
       "source": "UK1",
       "source_id": "BBC.Two.HD.uk",
       "status": "verified",
-      "programmes": 51,
+      "programmes": 47,
       "dropped": 0,
-      "now": "Vertigo",
-      "next": "North by Northwest",
-      "first_start": "20270101131000 +0000",
-      "last_stop": "20270103152500 +0000",
-      "hours_ahead": 48.2
+      "now": "28 Days Later",
+      "next": "The Double Life of Charles Dickens",
+      "first_start": "20270101210500 +0000",
+      "last_stop": "20270104005500 +0000",
+      "hours_ahead": 49.0
     },
     "itv1anglia.uk": {
       "source": "UK1",
       "source_id": "ITV1.HD.uk",
       "status": "provisional",
-      "programmes": 43,
+      "programmes": 46,
       "dropped": 0,
-      "now": "Celebrity Lingo",
-      "next": "ITV Evening News",
-      "first_start": "20270101121500 +0000",
-      "last_stop": "20270103161000 +0000",
-      "hours_ahead": 49.0
+      "now": "The Chase: The Bloopers",
+      "next": "Shop on TV",
+      "first_start": "20270101210500 +0000",
+      "last_stop": "20270104001000 +0000",
+      "hours_ahead": 48.3
     },
     "channel4.uk": {
       "source": "UK1",
       "source_id": "Channel.4.HD.uk",
       "status": "verified",
-      "programmes": 50,
+      "programmes": 51,
       "dropped": 0,
-      "now": "Hook",
-      "next": "Cruella",
-      "first_start": "20270101131000 +0000",
-      "last_stop": "20270103153500 +0000",
-      "hours_ahead": 48.4
+      "now": "Big Fat Quiz of the Year 2026",
+      "next": "Taskmaster: Champion of Champions 2025",
+      "first_start": "20270101210500 +0000",
+      "last_stop": "20270104011000 +0000",
+      "hours_ahead": 49.3
     },
     "DR1.dk": {
       "source": "DK1",
       "source_id": "DR1.dk",
       "status": "verified",
-      "programmes": 54,
+      "programmes": 56,
       "dropped": 0,
-      "now": "Dirty Dancing",
-      "next": "En særlig samtale: Christopher",
-      "first_start": "20270101130000 +0000",
-      "last_stop": "20270103153000 +0000",
-      "hours_ahead": 48.3
+      "now": "The Fall Guy",
+      "next": "Iskoldt begær",
+      "first_start": "20270101203000 +0000",
+      "last_stop": "20270104004000 +0000",
+      "hours_ahead": 48.8
     },
     "DR2.dk": {
       "source": "DK1",
@@ -83,59 +83,59 @@
       "status": "verified",
       "programmes": 48,
       "dropped": 0,
-      "now": "Husker du...",
-      "next": "Once Upon a Time in the West",
-      "first_start": "20270101122000 +0000",
-      "last_stop": "20270103163000 +0000",
-      "hours_ahead": 49.3
+      "now": "3:10 til Yuma",
+      "next": "Hugland - Portræt af Lars H.U.G.",
+      "first_start": "20270101211500 +0000",
+      "last_stop": "20270103235500 +0000",
+      "hours_ahead": 48.0
     },
     "TV2.dk": {
       "source": "DK1",
       "source_id": "TV.2.dk",
       "status": "verified",
-      "programmes": 44,
+      "programmes": 43,
       "dropped": 0,
-      "now": "Martha",
-      "next": "Før statsministerens nytårstale",
-      "first_start": "20270101123500 +0000",
-      "last_stop": "20270103171000 +0000",
-      "hours_ahead": 50.0
+      "now": "Ghost",
+      "next": "The Unbearable Weight of Massive Talent",
+      "first_start": "20270101201000 +0000",
+      "last_stop": "20270104004000 +0000",
+      "hours_ahead": 48.8
     },
     "TV2Syd.dk": {
       "source": "DK1",
       "source_id": "TV.SYD.dk",
       "status": "verified",
-      "programmes": 58,
+      "programmes": 60,
       "dropped": 0,
-      "now": "TVSYD.DK",
-      "next": "Min oldefars Krig 1:4 - Begravet i fremmed muld",
-      "first_start": "20270101090500 +0000",
-      "last_stop": "20270103171300 +0000",
-      "hours_ahead": 50.0
+      "now": "Direkte fra storkereden",
+      "next": "Nyheder fra tvSyd",
+      "first_start": "20270101212000 +0000",
+      "last_stop": "20270104053000 +0000",
+      "hours_ahead": 53.6
     },
     "TV2Fri.dk": {
       "source": "DK1",
       "source_id": "TV.2.Fri.dk",
       "status": "verified",
-      "programmes": 64,
+      "programmes": 63,
       "dropped": 0,
-      "now": "Kurs mod danske kyster",
-      "next": "Kurs mod danske kyster",
-      "first_start": "20270101125000 +0000",
-      "last_stop": "20270103155000 +0000",
-      "hours_ahead": 48.6
+      "now": "Værkstedet UK",
+      "next": "Bordets bedste bud",
+      "first_start": "20270101213500 +0000",
+      "last_stop": "20270103235500 +0000",
+      "hours_ahead": 48.0
     },
     "TV2Lorry.dk": {
       "source": "DK1",
       "source_id": "Kosmopol.dk",
       "status": "provisional",
-      "programmes": 135,
+      "programmes": 93,
       "dropped": 0,
-      "now": "Trine er i overgangsalderen",
-      "next": "Alba har høj intelligens",
-      "first_start": "20270101103500 +0000",
-      "last_stop": "20270103163000 +0000",
-      "hours_ahead": 49.3
+      "now": "Nyheder fra tv2kosmopol.dk",
+      "next": "Nyheder fra tv2kosmopol.dk",
+      "first_start": "20270101213500 +0000",
+      "last_stop": "20270104050000 +0000",
+      "hours_ahead": 53.1
     },
     "TV2Fyn.dk": {
       "source": "DK1",
@@ -143,11 +143,11 @@
       "status": "verified",
       "programmes": 95,
       "dropped": 0,
-      "now": "Lige på med Morten Sodemann",
+      "now": "Nyheder fra tv2fyn.dk",
       "next": "Nyheder fra tv2fyn.dk",
-      "first_start": "20270101125000 +0000",
-      "last_stop": "20270103153000 +0000",
-      "hours_ahead": 48.3
+      "first_start": "20270101214500 +0000",
+      "last_stop": "20270104045000 +0000",
+      "hours_ahead": 52.9
     }
   },
   "warning": "TEST - unverified mapping: bbc1.uk, itv1anglia.uk, TV2Lorry.dk (preview only, not production)"

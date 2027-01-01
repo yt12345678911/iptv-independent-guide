@@ -34,56 +34,6 @@
  <channel id="TV2Fyn.dk">
   <display-name>TV 2 Fyn</display-name>
  </channel>
- <programme start="20270101124500 +0000" stop="20270101151000 +0000" channel="bbc1.uk">
-  <title lang="en">Oliver!</title>
-  <desc lang="en">Orphan Oliver escapes a harsh workhouse, only to fall in with a gang of child pickpockets.</desc>
-  <category>Movie</category>
- </programme>
- <programme start="20270101151000 +0000" stop="20270101164000 +0000" channel="bbc1.uk">
-  <title lang="en">David Attenborough's 100 Years on Planet Earth</title>
-  <desc lang="en">A 90-minute special, broadcast from the Royal Albert Hall, London, celebrating Sir David Attenborough's groundbreaking career on the day of his 100th birthday.</desc>
-  <category>Entertainment</category>
-  <category>Factual</category>
- </programme>
- <programme start="20270101164000 +0000" stop="20270101180000 +0000" channel="bbc1.uk">
-  <title lang="en">Wallace &amp; Gromit: Vengeance Most Fowl</title>
-  <desc lang="en">Wallace invents a 'smart gnome' that has a mind of its own - or does it.</desc>
-  <category>Movie</category>
- </programme>
- <programme start="20270101180000 +0000" stop="20270101182000 +0000" channel="bbc1.uk">
-  <title lang="en">BBC News</title>
-  <desc lang="en">The latest national and international news from the BBC.</desc>
-  <category>News &amp; Documentary</category>
-  <category>News</category>
- </programme>
- <programme start="20270101182000 +0000" stop="20270101183000 +0000" channel="bbc1.uk">
-  <title lang="en">BBC London News</title>
-  <desc lang="en">The latest news, sport and weather from London.</desc>
-  <category>News &amp; Documentary</category>
-  <category>News</category>
- </programme>
- <programme start="20270101183000 +0000" stop="20270101193000 +0000" channel="bbc1.uk">
-  <title lang="en">Gladiators: Celebrity Special</title>
-  <desc lang="en">Bradley and Barney Walsh host this special edition of the iconic series, which sees celebrities Sara Pascoe, AJ Odudu, Chris Ramsey and George Clarke take on the mighty Gladiators.</desc>
-  <category>Entertainment</category>
-  <category>Game Show</category>
- </programme>
- <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="bbc1.uk">
-  <title lang="en">EastEnders</title>
-  <desc lang="en">The new year gets off to a dramatic start as a pivotal day unfolds in Walford. Lives collide, and difficult truths come to light.</desc>
-  <category>Entertainment</category>
-  <category>Soap</category>
- </programme>
- <programme start="20270101200000 +0000" stop="20270101210500 +0000" channel="bbc1.uk">
-  <title lang="en">The Traitors</title>
-  <desc lang="en">Claudia Winkleman greets 23 players as they arrive at a beautiful castle in the Scottish Highlands to take on the ultimate game of detection, backstabbing and trust.</desc>
-  <category>Entertainment</category>
- </programme>
- <programme start="20270101210500 +0000" stop="20270101213000 +0000" channel="bbc1.uk">
-  <title lang="en">The Traitors: Uncloaked</title>
-  <desc lang="en">Ed Gamble unpacks all the latest drama from the first episode of series 5 with former players and celebrity fans of the show.</desc>
-  <category>Entertainment</category>
- </programme>
  <programme start="20270101213000 +0000" stop="20270101223000 +0000" channel="bbc1.uk">
   <title lang="en">Doctor Foster</title>
   <desc lang="en">Over ten years since her life was torn apart, Dr Gemma Foster is ready for a new chapter. Contains some strong language and some scenes of a sexual nature.</desc>
@@ -307,57 +257,69 @@
   <category>Entertainment</category>
   <category>Game Show</category>
  </programme>
- <programme start="20270101131000 +0000" stop="20270101131500 +0000" channel="bbc2.uk">
-  <title lang="en">The Archbishop of Canterbury's New Year Message</title>
-  <desc lang="en">The New Year's Day Message by the archbishop of Canterbury, Sarah Mullally, from St John's Chatham.</desc>
+ <programme start="20270103155000 +0000" stop="20270103174000 +0000" channel="bbc1.uk">
+  <title lang="en">ET the Extra-Terrestrial</title>
+  <desc lang="en">Ten-year-old Elliott has a new friend, but he is from another planet - and nobody must know of his presence on Earth. Family sci-fi adventure.</desc>
+  <category>Movie</category>
+ </programme>
+ <programme start="20270103174000 +0000" stop="20270103175500 +0000" channel="bbc1.uk">
+  <title lang="en">BBC News</title>
+  <desc lang="en">The latest national and international news from the BBC.</desc>
   <category>News &amp; Documentary</category>
-  <category>Religion</category>
+  <category>News</category>
  </programme>
- <programme start="20270101131500 +0000" stop="20270101134500 +0000" channel="bbc2.uk">
-  <title lang="en">Festive House of Games</title>
-  <desc lang="en">Brian Conley, Scarlett Moffatt, Anneka Rice and Phil Wang test their general knowledge skills for a special festive show in Richard Osman's Festive House of Games.</desc>
-  <category>Entertainment</category>
-  <category>Game Show</category>
+ <programme start="20270103175500 +0000" stop="20270103180000 +0000" channel="bbc1.uk">
+  <title lang="en">BBC London News</title>
+  <desc lang="en">The latest news, sport and weather from London.</desc>
+  <category>News &amp; Documentary</category>
+  <category>News</category>
  </programme>
- <programme start="20270101134500 +0000" stop="20270101144500 +0000" channel="bbc2.uk">
-  <title lang="en">Talking Pictures: All-Time Classics</title>
-  <desc lang="en">Celia Imrie is our guide on a film fan's dream journey through the BBC's archives, showcasing the best encounters with actors and directors.</desc>
+ <programme start="20270103180000 +0000" stop="20270103190000 +0000" channel="bbc1.uk">
+  <title lang="en">Countryfile</title>
+  <desc lang="en">Hamza Yassin is in Galloway Forest Park searching for the elusive pine marten, helping install a den box and checking camera traps for signs of breeding.</desc>
   <category>Entertainment</category>
   <category>Factual</category>
  </programme>
- <programme start="20270101144500 +0000" stop="20270101165000 +0000" channel="bbc2.uk">
-  <title lang="en">Vertigo</title>
-  <desc lang="en">An ex-police officer, who suffers from an intense fear of heights, is hired to trail an old friend's wife.</desc>
+ <programme start="20270103190000 +0000" stop="20270103200000 +0000" channel="bbc1.uk">
+  <title lang="en">Celebrity Escape to the Country</title>
+  <desc lang="en">Jules Hudson helps Vicky Pattison find a new home in Northumberland, where he hopes his mystery house, a Grade II listed converted church, will answer all her property prayers.</desc>
+  <category>Entertainment</category>
+  <category>Gradening</category>
+ </programme>
+ <programme start="20270103200000 +0000" stop="20270103210000 +0000" channel="bbc1.uk">
+  <title lang="en">Antiques Roadshow</title>
+  <desc lang="en">The roadshow visits Bangor Castle in Northern Ireland, where finds include a cot in the shape of a Belfast omnibus, a gold and diamond dress watch and a sculptural 1960s lamp.</desc>
+  <category>Entertainment</category>
+  <category>Antiques</category>
+ </programme>
+ <programme start="20270103210000 +0000" stop="20270103220000 +0000" channel="bbc1.uk">
+  <title lang="en">Doctor Foster</title>
+  <desc lang="en">Gemma's nearest and dearest rush to her side, but are they all what they seem? Contains some strong language.</desc>
+  <category>Entertainment</category>
+  <category>Drama</category>
+ </programme>
+ <programme start="20270103220000 +0000" stop="20270103222500 +0000" channel="bbc1.uk">
+  <title lang="en">BBC News and Weather</title>
+  <desc lang="en">The latest national and international news from the BBC.</desc>
+  <category>News &amp; Documentary</category>
+  <category>News</category>
+ </programme>
+ <programme start="20270103222500 +0000" stop="20270103223000 +0000" channel="bbc1.uk">
+  <title lang="en">BBC London News</title>
+  <desc lang="en">The latest news, sport and weather from London.</desc>
+  <category>News &amp; Documentary</category>
+  <category>News</category>
+ </programme>
+ <programme start="20270103223000 +0000" stop="20270103232000 +0000" channel="bbc1.uk">
+  <title lang="en">Match of the Day</title>
+  <desc lang="en">Highlights from two games as the opening Premier League fixtures of 2027 continue. Chelsea face Newcastle at Stamford Bridge, and Tottenham go to Manchester City.</desc>
+  <category>Sports</category>
+  <category>Football</category>
+ </programme>
+ <programme start="20270103232000 +0000" stop="20270104013000 +0000" channel="bbc1.uk">
+  <title lang="en">Robin Hood</title>
+  <desc lang="en">Period film action adventure. A dying knight's request takes crusader Robin Longstride from France to the village of Nottingham, via the royal court, and fresh conflicts.</desc>
   <category>Movie</category>
- </programme>
- <programme start="20270101165000 +0000" stop="20270101190000 +0000" channel="bbc2.uk">
-  <title lang="en">North by Northwest</title>
-  <desc lang="en">Classic, darkly comic Hitchcock thriller in which an adman is pursued both by spies, who mistake him for a double agent, and by the police, who think he is an assassin.</desc>
-  <category>Movie</category>
- </programme>
- <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="bbc2.uk">
-  <title lang="en">Festive House of Games</title>
-  <desc lang="en">Natalie Cassidy, Julie Hesmondhalgh, Sunil Patel and Paddy Young test their general knowledge skills for a special festive show in this Festive House of Games.</desc>
-  <category>Entertainment</category>
-  <category>Game Show</category>
- </programme>
- <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="bbc2.uk">
-  <title lang="en">Celebrity Mastermind</title>
-  <desc lang="en">Clive Myrie puts Apollo from Gladiators, Donna Preston, Kelli Young and Alasdair Beckett-King to the test in the classic quiz where celebrities brave the famous black chair.</desc>
-  <category>Entertainment</category>
-  <category>Game Show</category>
- </programme>
- <programme start="20270101200000 +0000" stop="20270101203500 +0000" channel="bbc2.uk">
-  <title lang="en">Only Connect Specials: Mystery</title>
-  <desc lang="en">Two teams emerge from the mists of time to solve a series of mysterious puzzles.</desc>
-  <category>Entertainment</category>
-  <category>Game Show</category>
- </programme>
- <programme start="20270101203500 +0000" stop="20270101210500 +0000" channel="bbc2.uk">
-  <title lang="en">Christmas University Challenge</title>
-  <desc lang="en">The 2026 series of Christmas University Challenge concludes. Which of the alumni teams will take the series title? Amol Rajan asks the questions.</desc>
-  <category>Entertainment</category>
-  <category>Game Show</category>
  </programme>
  <programme start="20270101210500 +0000" stop="20270101225500 +0000" channel="bbc2.uk">
   <title lang="en">The Ministry of Ungentlemanly Warfare</title>
@@ -598,54 +560,32 @@
   <category>Entertainment</category>
   <category>Factual</category>
  </programme>
- <programme start="20270101121500 +0000" stop="20270101150000 +0000" channel="itv1anglia.uk">
-  <title lang="en">ITV Racing: Live from Cheltenham</title>
-  <desc lang="en">Ed Chamberlin presents live racing from Cheltenham, Musselburgh and Windsor. Today's feature race is the Relkeel Hurdle.</desc>
-  <category>Sports</category>
-  <category>Racing</category>
- </programme>
- <programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="itv1anglia.uk">
-  <title lang="en">Celebrity Lingo</title>
-  <desc lang="en">Adil Ray hosts the game of words as Drag Racers Tia Kofi and Danny Beard style it out against Dancing on Ice star Frankie Seaman and goalkeeping legend David Seaman for charity.</desc>
-  <category>Entertainment</category>
-  <category>Game Show</category>
- </programme>
- <programme start="20270101153000 +0000" stop="20270101154500 +0000" channel="itv1anglia.uk">
-  <title lang="en">ITV Evening News</title>
-  <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world, plus a focus on the stories that matter to you.</desc>
-  <category>News &amp; Documentary</category>
-  <category>News</category>
- </programme>
- <programme start="20270101154500 +0000" stop="20270101164500 +0000" channel="itv1anglia.uk">
-  <title lang="en">Tipping Point: Lucky Stars</title>
-  <desc lang="en">Ben Shephard hosts as presenter AJ Odudu, broadcaster Vanessa Feltz, and footballing legend Tony Cottee put their wits to the test in the hope of winning 20,000 pounds for charity.</desc>
-  <category>Entertainment</category>
-  <category>Game Show</category>
- </programme>
- <programme start="20270101164500 +0000" stop="20270101174500 +0000" channel="itv1anglia.uk">
-  <title lang="en">The Chase</title>
-  <desc lang="en">Bradley Walsh and his criminally clever Chaser are back for yet another battle of the brains as Harry, Charlotte, Phil and Rita hope that they can beat a Chaser together.</desc>
-  <category>Entertainment</category>
-  <category>Game Show</category>
- </programme>
- <programme start="20270101174500 +0000" stop="20270101200000 +0000" channel="itv1anglia.uk">
-  <title lang="en">Wonka</title>
-  <desc lang="en">Fantasy adventure film starring Timothee Chalamet and Hugh Grant, 2023. A young man pursues his dream of opening a chocolate shop, despite the plans of three crooked entrepreneurs.</desc>
+ <programme start="20270103152500 +0000" stop="20270103175500 +0000" channel="bbc2.uk">
+  <title lang="en">Where Eagles Dare</title>
+  <desc lang="en">Seven paratroopers are sent on a seemingly impossible mission.</desc>
   <category>Movie</category>
-  <category>Musical</category>
  </programme>
- <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="itv1anglia.uk">
-  <title lang="en">Emmerdale</title>
-  <sub-title lang="en">Worries for Belle</sub-title>
-  <desc lang="en">An invitation is extended. Graham makes a confrontation.</desc>
-  <category>Entertainment</category>
-  <category>Soap</category>
+ <programme start="20270103175500 +0000" stop="20270103200000 +0000" channel="bbc2.uk">
+  <title lang="en">The Heroes of Telemark</title>
+  <desc lang="en">World War II tale based on a true story. As the Germans move closer to the secret of nuclear fission, saboteurs plot to stop the materials going into production.</desc>
+  <category>Movie</category>
  </programme>
- <programme start="20270101203000 +0000" stop="20270101210500 +0000" channel="itv1anglia.uk">
-  <title lang="en">Coronation Street</title>
-  <desc lang="en">Ross seizes a chance to play the hero when Dorin displays an alarming symptom, Idris summons Carla to a meeting, and the Websters create a rota to help Ronnie to care for Debbie.</desc>
+ <programme start="20270103200000 +0000" stop="20270103210000 +0000" channel="bbc2.uk">
+  <title lang="en">Inside the Factory</title>
+  <desc lang="en">Paddy McGuinness is in his element as he visits a factory in Derbyshire that's been making sweets since 1940, learning how they make 50 million of them every day.</desc>
   <category>Entertainment</category>
-  <category>Soap</category>
+  <category>Cooking</category>
+ </programme>
+ <programme start="20270103210000 +0000" stop="20270103220000 +0000" channel="bbc2.uk">
+  <title lang="en">Rob and Rylan's Greek Odyssey</title>
+  <desc lang="en">Rob Rinder and Rylan Clark kick off their Greek odyssey with a quest for happiness, from the dance floors of Mykonos to the laid-back life of Ikaria. Contains some strong language.</desc>
+  <category>Entertainment</category>
+  <category>Travel</category>
+ </programme>
+ <programme start="20270103220000 +0000" stop="20270104005500 +0000" channel="bbc2.uk">
+  <title lang="en">The Good, the Bad and the Ugly</title>
+  <desc lang="en">Two unlikely partners in a bounty-hunting scam join forces in a new venture. Contains some violence and some upsetting scenes.</desc>
+  <category>Movie</category>
  </programme>
  <programme start="20270101210500 +0000" stop="20270101220000 +0000" channel="itv1anglia.uk">
   <title lang="en">The 1% Club New Year's Special</title>
@@ -734,8 +674,8 @@
   <category>News</category>
  </programme>
  <programme start="20270102124500 +0000" stop="20270102153000 +0000" channel="itv1anglia.uk">
-  <title lang="en">ITV Racing: Live from Sandown</title>
-  <desc lang="en">Ed Chamberlin presents coverage of live racing from Sandown, Ayr and Lingfield.</desc>
+  <title lang="en">ITV Racing Live</title>
+  <desc lang="en">Live coverage of racing from Ayr and Lingfield. Ed Chamberlin presents, with analysis from Tom Scudamore, Luke Harvey and Alice Plunkett, and commentary from Richard Hoiles.</desc>
   <category>Sports</category>
   <category>Racing</category>
  </programme>
@@ -861,35 +801,71 @@
   <category>Movie</category>
   <category>Fantasy</category>
  </programme>
- <programme start="20270101131000 +0000" stop="20270101132500 +0000" channel="channel4.uk">
-  <title lang="en">Channel 4 News</title>
-  <desc lang="en">Channel 4's flagship news programme. Including the weather.</desc>
+ <programme start="20270103161000 +0000" stop="20270103162000 +0000" channel="itv1anglia.uk">
+  <title lang="en">ITV News</title>
+  <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
   <category>News &amp; Documentary</category>
   <category>News</category>
  </programme>
- <programme start="20270101132500 +0000" stop="20270101161500 +0000" channel="channel4.uk">
-  <title lang="en">Hook</title>
-  <desc lang="en">Star-studded classic fantasy adventure with Robin Williams. Peter Pan's all growed up... but then Captain Hook naps his kids, and he must return to Neverland to rescue them.</desc>
-  <category>Movie</category>
-  <category>Fantasy</category>
+ <programme start="20270103162000 +0000" stop="20270103163000 +0000" channel="itv1anglia.uk">
+  <title lang="en">ITV News London</title>
+  <desc lang="en">The latest news and weather from London and the South East.</desc>
+  <category>News &amp; Documentary</category>
+  <category>News</category>
  </programme>
- <programme start="20270101161500 +0000" stop="20270101184000 +0000" channel="channel4.uk">
-  <title lang="en">Cruella</title>
-  <desc lang="en">During the 1970s London punk rock revolution, young grifter Estella transforms herself into the raucous, revenge-bent Cruella de Vil.</desc>
-  <category>Movie</category>
-  <category>Adventure</category>
- </programme>
- <programme start="20270101184000 +0000" stop="20270101200000 +0000" channel="channel4.uk">
-  <title lang="en">The Great New Year Bake Off</title>
-  <desc lang="en">Ring in the new year with some Bake Off cheer as teams of Bake Off besties compete for the coveted cake stand. Who'll rise to the occasion to be crowned the winners.</desc>
+ <programme start="20270103163000 +0000" stop="20270103173000 +0000" channel="itv1anglia.uk">
+  <title lang="en">The 1% Club New Year's Special</title>
+  <desc lang="en">The multi award-winning quiz show, presented by Lee Mack, returns with a brand-new New Year's special.</desc>
   <category>Entertainment</category>
-  <category>Cooking</category>
+  <category>Game Show</category>
  </programme>
- <programme start="20270101200000 +0000" stop="20270101210500 +0000" channel="channel4.uk">
-  <title lang="en">Austrian Train at Christmas</title>
-  <desc lang="en">All aboard for a cosy Christmas ride on the OBB Sudbahn! From Graz to Vienna, we meet the staff and passengers enjoying Austria's winter wonderland and the locals who live along the route.</desc>
+ <programme start="20270103173000 +0000" stop="20270103183000 +0000" channel="itv1anglia.uk">
+  <title lang="en">Ant &amp; Dec's Holey Moley</title>
+  <desc lang="en">Eight crazy golfers join Ant &amp; Dec on Holey Moley's supersized course. Who will survive the incredible obstacles and leave with 10,000 pounds.</desc>
   <category>Entertainment</category>
-  <category>Travel</category>
+  <category>Game Show</category>
+ </programme>
+ <programme start="20270103183000 +0000" stop="20270103200000 +0000" channel="itv1anglia.uk">
+  <title lang="en">The Masked Singer</title>
+  <desc lang="en">Joel Dommett hosts as the next six masked singers battle it out: Hyena, Bob, Billy Goat, Two Short Planks, Moon and Lego Shark.</desc>
+  <category>Entertainment</category>
+  <category>Game Show</category>
+ </programme>
+ <programme start="20270103200000 +0000" stop="20270103203000 +0000" channel="itv1anglia.uk">
+  <title lang="en">Emmerdale</title>
+  <desc lang="en">Set in the heart of the beautiful countryside of the Yorkshire Dales, this realistic down-to-earth drama superbly chronicles the joys and the heartbreaks of a tight-knit community.</desc>
+  <category>Entertainment</category>
+  <category>Soap</category>
+ </programme>
+ <programme start="20270103203000 +0000" stop="20270103210000 +0000" channel="itv1anglia.uk">
+  <title lang="en">Coronation Street</title>
+  <desc lang="en">The story of everyday life in a small and tightly-knit community is the core of the world's longest-running primetime drama serial and the highest-rating programme in the UK.</desc>
+  <category>Entertainment</category>
+  <category>Soap</category>
+ </programme>
+ <programme start="20270103210000 +0000" stop="20270103220000 +0000" channel="itv1anglia.uk">
+  <title lang="en">Unforgotten</title>
+  <desc lang="en">When the remains of a teenager are discovered in a crawlspace in Ladbroke Grove, DCI Jess James and DI Sunny Khan open a new case, though Sunny has a secret of his own to keep.</desc>
+  <category>Entertainment</category>
+  <category>Detective</category>
+ </programme>
+ <programme start="20270103220000 +0000" stop="20270103221500 +0000" channel="itv1anglia.uk">
+  <title lang="en">ITV News</title>
+  <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
+  <category>News &amp; Documentary</category>
+  <category>News</category>
+ </programme>
+ <programme start="20270103221500 +0000" stop="20270103231000 +0000" channel="itv1anglia.uk">
+  <title lang="en">Long Lost Family: Born Without Trace</title>
+  <desc lang="en">Davina McCall and Nicky Campbell assist the youngest foundling to appear on the programme to date and a man who was left at a childminder's near King's Cross.</desc>
+  <category>News &amp; Documentary</category>
+  <category>Feature</category>
+ </programme>
+ <programme start="20270103231000 +0000" stop="20270104001000 +0000" channel="itv1anglia.uk">
+  <title lang="en">Unforgotten</title>
+  <desc lang="en">When the remains of a teenager are discovered in a crawlspace in Ladbroke Grove, DCI Jess James and DI Sunny Khan open a new case, though Sunny has a secret of his own to keep.</desc>
+  <category>Entertainment</category>
+  <category>Detective</category>
  </programme>
  <programme start="20270101210500 +0000" stop="20270101223500 +0000" channel="channel4.uk">
   <title lang="en">Gogglebox Festive Special</title>
@@ -1180,57 +1156,42 @@
   <category>Entertainment</category>
   <category>Factual</category>
  </programme>
- <programme start="20270101130000 +0000" stop="20270101142000 +0000" channel="DR1.dk">
-  <title lang="da">Tivolirevyen</title>
-  <desc lang="da">'Tivolirevyen 2026'. Martin Miehe-Renard sætter retning, når Niels Ellegaard, Henrik Lykkegaard, Neel Rønholt, Sicilia Gadborg, Lea Thiim Harder og Mikkel Becker Hilgart tager året og tidsånden under kærlig behandling. Med Keld Haaning Ibsen i spidsen for musikken byder Tivolirevyen på satire, musik og skarpe betragtninger fra Glassalen i Tivoli. Tilladt for: A.</desc>
-  <category>Show</category>
+ <programme start="20270103153500 +0000" stop="20270103160500 +0000" channel="channel4.uk">
+  <title lang="en">Channel 4 News</title>
+  <desc lang="en">Channel 4's flagship news programme. Including the weather.</desc>
+  <category>News &amp; Documentary</category>
+  <category>News</category>
  </programme>
- <programme start="20270101142000 +0000" stop="20270101160000 +0000" channel="DR1.dk">
-  <title lang="da">Dirty Dancing</title>
-  <desc lang="da">'Dirty Dancing'. I sommeren 1963 tager 17-årige Baby med sin familie til et pensionat på sommerferie. En aften hører hun livlig musik fra en af personalets bygninger. Der møder hun Johnny, hotellets danselærer, og de falder pladask for hinanden. Instruktør: Emile Ardolino. Medvirkende: Patrick Swayze, Jennifer Grey, Jerry Orbach, Cynthia Rhodes. Tilladt for: A.</desc>
-  <category>Film</category>
+ <programme start="20270103160500 +0000" stop="20270103183000 +0000" channel="channel4.uk">
+  <title lang="en">Jungle Cruise</title>
+  <desc lang="en">Fantasy adventure starring Emily Blunt and Dwayne Johnson. A dotty botanist hires a rugged riverboat captain to steam her up the Amazon in search of a rare cure-all plant.</desc>
+  <category>Movie</category>
+  <category>Fantasy</category>
  </programme>
- <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="DR1.dk">
-  <title lang="da">En særlig samtale: Christopher</title>
-  <desc lang="da">Sæson: 1. Episode: 9. 'Christopher'. Hvad er opskriften på det perfekte liv? Og er Christophers liv med en kometkarriere på de store verdensscener, en modelkæreste og en bondegård i virkeligheden så perfekt, som det hele ser ud på de sociale medier? Disse spørgsmål og mange flere forsøger TV Glads reportere at få svar på i en særlig samtale, hvor musikeren åbner op for nogle af de omkostninger, "det perfekte liv" også har haft. Tilladt for: A.</desc>
-  <category>Show</category>
+ <programme start="20270103183000 +0000" stop="20270103193000 +0000" channel="channel4.uk">
+  <title lang="en">Junior Bake Off</title>
+  <desc lang="en">Monster mayhem continues as the bakers' skills are tested with a 'Dreaded Breaded Dragon'. Whose bread scoring sends them soaring and whose nightmare of going first comes true.</desc>
+  <category>Entertainment</category>
+  <category>Cooking</category>
  </programme>
- <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="DR1.dk">
-  <title lang="da">Optakt til statsministerens nytårstale</title>
-  <desc lang="da">Sæson: 2027. Episode: 1. 'Optakt til statsministerens nytårstale'. Statsministeren sætter den politiske kurs for det kommende år, når hun traditionen tro holder sin nytårstale. DR's politiske eksperter varmer op til talen i studiet hos Kåre Quist og Stéphanie Surrugue. Tilladt for: A.</desc>
-  <category>Nyheder</category>
+ <programme start="20270103193000 +0000" stop="20270103210000 +0000" channel="channel4.uk">
+  <title lang="en">The Great Pottery Throw Down</title>
+  <desc lang="en">The battle of the clay returns! The potters make a baking set and olive bowls that must survive the bucket of doom. Who bowls the judges over, and who'll be the first to leave.</desc>
+  <category>Entertainment</category>
+  <category>Lifestyles</category>
  </programme>
- <programme start="20270101170000 +0000" stop="20270101171500 +0000" channel="DR1.dk">
-  <title lang="da">Statsministerens nytårstale</title>
-  <desc lang="da">Sæson: 2027. Episode: 2. '01.01.2027'. Statsminister Mette Frederiksen holder nytårstale til danskerne. Tilladt for: A.</desc>
-  <category>Nyheder</category>
+ <programme start="20270103210000 +0000" stop="20270103220000 +0000" channel="channel4.uk">
+  <title lang="en">24 Hours in Police Custody</title>
+  <sub-title lang="en">The Death of Adolescence</sub-title>
+  <desc lang="en">The three-part story of the murder of 17-year-old Thomas Taylor - whose death reveals the devastating impact of knife crime and social media.</desc>
+  <category>News &amp; Documentary</category>
+  <category>Feature</category>
  </programme>
- <programme start="20270101171500 +0000" stop="20270101173000 +0000" channel="DR1.dk">
-  <title lang="da">Efter statsministerens nytårstale</title>
-  <desc lang="da">Sæson: 2027. Episode: 3. 'Efter statsministerens nytårstale'. Hvad var højdepunkterne i statsministerens nytårstale? Sammen med DR's politiske eksperter vender Kåre Quist og Stéphanie Surrugue talens politiske budskaber. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101173000 +0000" stop="20270101174500 +0000" channel="DR1.dk">
-  <title lang="da">TVA</title>
-  <desc lang="da">Sæson: 2027. Episode: 1098. '01.01.2027'. TV Avisen giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101174500 +0000" stop="20270101190000 +0000" channel="DR1.dk">
-  <title lang="da">Kongeparrets nytårstaffel</title>
-  <desc lang="da">'01.01.2027'. Kongeparret er værter for det traditionsrige nytårstaffel på Amalienborg Slot, hvor regeringen, Folketingets formand, repræsentanter fra det officielle Danmark og hoffet sammen fejrer det nye år. Kåre Quist, Stéphanie Surrugue og deres panel af eksperter ser med fra sofaen, når der er dømt rød løber, højt humør og smukke kjoler. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="DR1.dk">
-  <title lang="da">Den store bagedyst med stjernedrys</title>
-  <sub-title lang="da">(1:1) Kager I Zen Og Kendte I Kaos</sub-title>
-  <desc lang="da">Sæson: 2026. Episode: 10. 'Med stjernedrys'. Fem kendisser - med stjernedrys i ascendanten - indtager bageteltet, og bager deres følelser helt ned i kagerne i den hemmelige udfordring. De skal nemlig vise dommerduoen Katrine og Markus deres 'indre monster' - i kage. Mesterværkerne skal afsløre nogle lidt ukendte sider af de kendte. Og der bliver disket op med både barndommens traumatiske madpakker og havregrynskugler, en ADHD-diagnose og en full-size ishockeystav. Tilladt for: A.</desc>
-  <category>Show</category>
- </programme>
- <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="DR1.dk">
-  <title lang="da">Tak for ingenting</title>
-  <sub-title lang="da">2 (1:5) Facaden</sub-title>
-  <desc lang="da">Sæson: 2. Episode: 1. 'Facaden'. Siri, Rigmor, Valdemar og Ella ankommer til et badehotel for at nyde en velfortjent familieweekend. De har været i terapi sammen og har fået ryddet ud i de dysfunktionelle familiemønstre. Da Valdemar som en overraskelse også har inviteret sin nye kæreste og hendes søn med, tager weekenden en drejning, der ikke er nem at sluge for resten af familien. Tilladt for: 11.</desc>
-  <category>Serier</category>
+ <programme start="20270103220000 +0000" stop="20270104011000 +0000" channel="channel4.uk">
+  <title lang="en">Django Unchained</title>
+  <desc lang="en">Quentin Tarantino's darkly comic, award-laden western with Jamie Foxx, Christopher Waltz, Leonardo DiCaprio and Samuel L Jackson. A freed slave searches for his wife... and revenge.</desc>
+  <category>Movie</category>
+  <category>Western</category>
  </programme>
  <programme start="20270101203000 +0000" stop="20270101222000 +0000" channel="DR1.dk">
   <title lang="da">Elsker dig for tiden</title>
@@ -1465,45 +1426,70 @@
   <desc lang="da">'Downton Abbey: En ny æra'. Familien Crawley forlader Downton Abbey og tager på en begivenhedsrig rejse til Sydfrankrig for at afsløre mysteriet om villaen, enkegrevinden for nylig har arvet. Samtidig vil et filmselskab leje sig ind på Downton Abbey til en stjernespækket filmindspilning. Indtægterne skulle gerne betale for reparation af et utæt tag. Den anden film, som efterfulgte den populære og roste serie. Instruktør: Simon Curtis. Medvirkende: Hugh Bonneville, Jim Carter, Michelle Dockery, Elizabeth McGovern. Tilladt for: A.</desc>
   <category>Film</category>
  </programme>
- <programme start="20270101122000 +0000" stop="20270101132000 +0000" channel="DR2.dk">
-  <title lang="da">Husker du...</title>
-  <desc lang="da">Sæson: 2. Episode: 8. 'Året er 1977'. Bombemanden fra Gladsaxe spreder rædsel i Hovedstadsområdet i 1977. Gennem flere måneder placerer han bomber i telefonbokse, busser og indkøbscentre i Storkøbenhavn. Typograferne i det Berlingske Hus nedlægger arbejdet. Strejken udvikler sig til en af Danmarkshistoriens hårdeste arbejdskonflikter og i 141 dage udkommer hverken BT eller Berlingske Tidende. I Spanien går borgerne til det første frie valg i 41 år og i Sydafrika bliver borgerrettighedsforkæmperen Steve Biko dræbt i fængslet. En ung ukendt amerikansk skuespiller - John Travolta - introducerer en ny dansedille - discodansen. Filmen Saturday Night Fever har verdenspremiere i 1977 og i løbet af få måneder danser hele verden discodans. Og så er 1977 året, hvor verden må sige farvel til The King of Rock'n Roll. Elvis Presley dør af et hjertetilfælde den 16. august 1977. Medvirkende: Niels Christian Lang. Tilladt for: A.</desc>
-  <category>Fakta</category>
+ <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="DR1.dk">
+  <title lang="da">Tak for ingenting</title>
+  <sub-title lang="da">2 (1:5) Facaden</sub-title>
+  <desc lang="da">Sæson: 2. Episode: 1. 'Facaden'. Siri, Rigmor, Valdemar og Ella ankommer til et badehotel for at nyde en velfortjent familieweekend. De har været i terapi sammen og har fået ryddet ud i de dysfunktionelle familiemønstre. Da Valdemar som en overraskelse også har inviteret sin nye kæreste og hendes søn med, tager weekenden en drejning, der ikke er nem at sluge for resten af familien. Tilladt for: 11.</desc>
+  <category>Serier</category>
  </programme>
- <programme start="20270101132000 +0000" stop="20270101141500 +0000" channel="DR2.dk">
-  <title lang="da">Husker du...</title>
-  <desc lang="da">Sæson: 3. Episode: 8. 'Husker du.....'. Mathias Rust lander med sit lille fly midt på den Røde Plads i Moskva og i Danmark bliver den højtråbende sømandsboss Preben Møller Hansen valgt ind i Folketinget. To danskere bliver anholdt i Polen for spionage og lille Pelle Hvenegaard bliver verdensberømt, da han spiller sammen med Max von Sydow i filmen 'Pelle Erobreren'. Anker Jørgensen fælder en tåre, da han går som formand for socialdemokratiet og topmøder bringer Øst og Vest nærmere en afslutning af Den Kolde Krig. Medvirkende: Niels Christian Lang. Tilladt for: A.</desc>
-  <category>Fakta</category>
+ <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="DR1.dk">
+  <title lang="da">Den store bagedyst med stjernedrys</title>
+  <sub-title lang="da">(1:1) Kager I Zen Og Kendte I Kaos</sub-title>
+  <desc lang="da">Sæson: 2026. Episode: 10. 'Med stjernedrys'. Fem kendisser - med stjernedrys i ascendanten - indtager bageteltet, og bager deres følelser helt ned i kagerne i den hemmelige udfordring. De skal nemlig vise dommerduoen Katrine og Markus deres 'indre monster' - i kage. Mesterværkerne skal afsløre nogle lidt ukendte sider af de kendte. Og der bliver disket op med både barndommens traumatiske madpakker og havregrynskugler, en ADHD-diagnose og en full-size ishockeystav. Tilladt for: A.</desc>
+  <category>Show</category>
  </programme>
- <programme start="20270101141500 +0000" stop="20270101150500 +0000" channel="DR2.dk">
-  <title lang="da">Husker du...</title>
-  <desc lang="da">Sæson: 4. Episode: 8. 'Husker du.....'. I 1997 bliver Prinsesse Diana dræbt i en trafikulykke i Paris, og verden er i sorg. En plejehjemsassistent bliver udråbt til at være danmarkshistoriens værste massemorder, men "damen i den røde jakke" viser sig at være uskyldig. Den Store Nordiske Rockerkrig har krævet 11 dødsofre, men i 1997 slutter Hells Angels og Bandidos endelig fred. Casper Christensen og Tæskeholdet lader den indre drengerøv få frit spil, mens pigerne hører Spice Girls og kræver Girl Power. Medvirkende: Niels Christian Lang. Tilladt for: A.</desc>
-  <category>Fakta</category>
+ <programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="DR1.dk">
+  <title lang="da">Spise med Price, egnsretter: Bornholm</title>
+  <desc lang="da">Sæson: 8. Episode: 1. 'Bornholm'. Med campingvogn på trækkrogen kører de to madglade brødre James og Adam Price Danmark rundt og besøger et land fuld af skønne, vidunderlige, mærkelige - ja endda besynderlige - egnsretter. Nogle retter er på ulykkelig vis ved at ende i glemmebogen, mens andre allerede er glemt. Og gudskelov for det. I seriens første program rejser vi til Bornholm, hvor menuen selvfølgelig står på Krakkede sild, Gudhjemmadyppe, Bornholmske ristepølser og Braendesnude. Medvirkende: Torben Wiese, Robert Thomsen, Rebecca Rønde Kiilerich, Jennifer Wagstaffe. Tilladt for: A.</desc>
+  <category>Fritid</category>
  </programme>
- <programme start="20270101150500 +0000" stop="20270101155000 +0000" channel="DR2.dk">
-  <title lang="da">Husker du...</title>
-  <desc lang="da">Sæson: 5. Episode: 8. 'Husker du.....'. I 2007 står København i flammer. Voldsomme gadekampe mellem politi og aktivister af Ungdomshuset bryder ud, da menigheden Faderhuset køber Jagtvej 69 og senere planlægger at rive det berygtede og berømte hus ned. 2007 er også året, hvor danskerne rammes af forbud mod hængerøvsbukser og rygning i togene. Samtidig forsøger Bjarne Riis at lægge fortidens synder bag sig, en tilskuer løber ind på banen i en fodboldkamp mellem Danmark og Sverige, youtube og facebook bliver for alvor en del af vores hverdag, og på Christiansborg raser en hidsig debat om tørklæder, håndtryk og danske værdier. Medvirkende: Niels Christian Lang. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101155000 +0000" stop="20270101183500 +0000" channel="DR2.dk">
-  <title lang="da">Once Upon a Time in the West</title>
-  <desc lang="da">'Once Upon a Time in the West'. Italiensk-amerikansk western fra 1968. (C'era una volta il West) Jernbaneudvidelsen gør pludselig uopdyrket jord værdifuld. McBain har opkøbt ørkenjord, bygget et hus og venter nu på den hustru, han har giftet sig med i hemmelighed. Men den brutale Frank, der arbejder for jernbanen, ved også, hvad jorden er værd og en nem måde at få den på. Jill McBain ankommer til sin mands begravelse, og uden sin mystiske beskytter, Harmonica, ville hun være ilde stedt. Medvirkende: Henry Fonda, Claudia Cardinale, Jason Robards, Charles Bronson m.fl. Instruktion: Sergio Leone. Instruktør: Sergio Leone. Medvirkende: Henry Fonda, Charles Bronson, Claudia Cardinale, Jason Robards. Tilladt for: 15.</desc>
-  <category>Film</category>
- </programme>
- <programme start="20270101183500 +0000" stop="20270101190500 +0000" channel="DR2.dk">
-  <title lang="da">Jan &amp; Morten i middelalderen: The Danish monster</title>
-  <desc lang="da">Sæson: 1. Episode: 1. 'The Danish monster'. Jan og Morten møder Diana, "The Danish Monster", der skal til VM i middelalderkampsport i Texas. Hvordan klarer danskerne sig i 35 graders varme - iført rustning? Og hvorfor fascinerer middelalderen os stadig? Tilladt for: 7.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101190500 +0000" stop="20270101210000 +0000" channel="DR2.dk">
-  <title lang="da">De uovervindelige</title>
-  <desc lang="da">'De uovervindelige'. Chicago, 1930. Forbudstiden og den ulovlige handel med spiritus har gjort Al Capone til byens mægtigste mand. Mod betaling ser politiet den anden vej, så gangsterbossen har frit spil. Lige indtil Eliot Ness træder ind på scenen. En ung, uplettet agent fra finansministeriet, der allierer sig med en erfaren gadebetjent, en grøn politiaspirant og en skatteekspert i kampen mod Capone. Instruktør: Brian De Palma. Medvirkende: Kevin Costner, Sean Connery, Robert De Niro, Charles Martin Smith. Tilladt for: 15.</desc>
-  <category>Film</category>
- </programme>
- <programme start="20270101210000 +0000" stop="20270101211500 +0000" channel="DR2.dk">
+ <programme start="20270103173000 +0000" stop="20270103175000 +0000" channel="DR1.dk">
   <title lang="da">TVA</title>
-  <desc lang="da">Sæson: 2027. Episode: 2992. '01.01.2027'. TV Avisen giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier. Tilladt for: A.</desc>
+  <desc lang="da">Sæson: 2027. Episode: 1100. '03.01.2027'. TV Avisen giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier. Tilladt for: A.</desc>
   <category>Nyheder</category>
+ </programme>
+ <programme start="20270103175000 +0000" stop="20270103180500 +0000" channel="DR1.dk">
+  <title lang="da">Troldspejlet: Troldmanden Spielberg</title>
+  <desc lang="da">Sæson: 1. Episode: 12. 'Troldmanden Spielberg'. Steven Spielberg er en af de mest succesrige filminstruktører nogensinde. Jakob Stegelmann ser på, hvordan han igennem sin lange karriere har forvandlet filmgenrer, der tidligere blev betragtet som bras, til store succeser. Tilladt for: 15.</desc>
+  <category>Fritid</category>
+ </programme>
+ <programme start="20270103180500 +0000" stop="20270103190000 +0000" channel="DR1.dk">
+  <title lang="da">Kampen om tronen</title>
+  <sub-title lang="da">(1:5)</sub-title>
+  <desc lang="da">Sæson: 1. Episode: 1. 'De fire familier'. Fire dyrefamilier. Ét territorium. En kamp om overlevelse. I det centrale Zambia kæmper fire rivaliserende dyrefamilier - leoparder, hyæner, vildhunde og løver - om at gøre det frodige område til deres hjem. Gennem fem år har et filmhold fulgt deres indbyrdes stridigheder, hvor nogle vinder frem, mens andre må vige. Hvem vinder kampen om tronen? BBC-naturserie fra 2025. (Kingdom) Tilladt for: 11.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103190000 +0000" stop="20270103193000 +0000" channel="DR1.dk">
+  <title lang="da">Historier fra hallen</title>
+  <desc lang="da">Sæson: 2026. 'Historier fra hallen'. Sportshallen er et samlingssted for meget mere end sport. Her bliver venskaber skabt, fester holdt og minder for livet samlet. I Historier fra Hallen fortæller Emil Nielsen, Victor Axelsen, Søren Malling, Mie Skov og en række andre kendte danskere om fællesskabet i barndommens og ungdommens liv på banen, i cafeteriet og i omklædningsrummet. Tilladt for: A.</desc>
+  <category>Show</category>
+ </programme>
+ <programme start="20270103193000 +0000" stop="20270103200000 +0000" channel="DR1.dk">
+  <title lang="da">Hallen for evigt</title>
+  <sub-title lang="da">(1:4) Lille By Store Drømme</sub-title>
+  <desc lang="da">Sæson: 1. Episode: 1. 'Lille by - store drømme'. Der er store forventninger da Mads Mensah, kommer hjem fra den tyske bundesliga og flytter til den lille, vestjyske by, Skjern. For byens hold har store ambitioner på banen - og samtidig skal han og familien finde det hjem, de har savnet i Tyskland. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103200000 +0000" stop="20270103201500 +0000" channel="DR1.dk">
+  <title lang="da">TVA</title>
+  <desc lang="da">Sæson: 2027. Episode: 1497. '03.01.2027'. TV Avisen giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103201500 +0000" stop="20270103221000 +0000" channel="DR1.dk">
+  <title lang="da">Charlie's Angels</title>
+  <desc lang="da">'Charlie's Angels'. Amerikansk actionthriller fra 2019. Sabina, Elena og Jane arbejder som hårdtslående agenter for den gådefulde Charles Townsend. Gennem hans stedfortrædere, kaldet Bosleys, påtager de sig halsbrækkende, action-fyldte opgaver verden over. Medvirkende: Kristen Stewart, Naomi Scott, Ella Balinska m.fl. Instruktion: Elizabeth Banks. Instruktør: Elizabeth Banks. Medvirkende: Kristen Stewart, Naomi Scott, Ella Balinska, Elizabeth Banks. Tilladt for: 11.</desc>
+  <category>Film</category>
+ </programme>
+ <programme start="20270103221000 +0000" stop="20270103235000 +0000" channel="DR1.dk">
+  <title lang="da">Cocktail</title>
+  <desc lang="da">'Cocktail'. Amerikansk drama fra 1988. Efter sin soldatertid tager unge Brian til New York for at komme frem i verden. Det gør han også, men han havde ikke forestillet sig, at det skulle være som bartender. Vismanden Doug lærer ham op, og Brians udfoldelser bag bardisken får pigerne til at falde for ham. Medvirkende: Tom Cruise, Bryan Brown, Elisabeth Shue m.fl. Instruktion: Roger Donaldson. Instruktør: Roger Donaldson. Medvirkende: Tom Cruise, Bryan Brown, Elisabeth Shue, Lisa Banes. Tilladt for: 15.</desc>
+  <category>Film</category>
+ </programme>
+ <programme start="20270103235000 +0000" stop="20270104004000 +0000" channel="DR1.dk">
+  <title lang="da">Bergerac</title>
+  <sub-title lang="da">(1:6)</sub-title>
+  <desc lang="da">Sæson: 1. Episode: 1. 'Person af interesse'. Jim Bergerac er en nedbrudt mand. Hans kone er død for nyligt, og han har orlov fra Jerseys politi. Men da et medlem af en af kanaløens rigeste familier bliver myrdet, tilbyder Bergerac sin hjælp med efterforskningen. Men er han i stand til at varetage sit gamle job? Tilladt for: 15.</desc>
+  <category>Serier</category>
  </programme>
  <programme start="20270101211500 +0000" stop="20270101225000 +0000" channel="DR2.dk">
   <title lang="da">Cocktail</title>
@@ -1720,55 +1706,50 @@
   <desc lang="da">'Den sidste kejser'. Italiensk-kinesisk drama fra 1987. (The Last Emperor) Kinas sidste kejser Pu Yis skæbne bliver dramatisk, fra han som to-årig i 1906 rives bort fra sin familie til en opvækst blandt fordærvede eunukker og korrupte embedsmænd i det forgyldte bur - kejserpaladset i Beijing. Medvirkende: John Lone, Joan Chen, Peter O'Toole m.fl. Instruktion: Bernardo Bertolucci. Instruktør: Bernardo Bertolucci. Medvirkende: John Lone, Joan Chen, Peter O'Toole, Ruocheng Ying. Tilladt for: A.</desc>
   <category>Film</category>
  </programme>
- <programme start="20270101123500 +0000" stop="20270101144000 +0000" channel="TV2.dk">
-  <title lang="da">Pretty Woman</title>
-  <desc lang="da">'Pretty Woman'. Den stenrige Edward (Richard Gere) møder den prostituerede Vivian (Julia Roberts) på Los Angeles' gader. Han hyrer hende som selskabsdame, men snart opstår der stærke følelser. Kan kærligheden overvinde forskellen mellem deres to verdener? Se eller gense en af 1990'ernes største succesfilm med Richard Gere og den Oscar-belønnede Julia Roberts i hovedrollerne. Instruktør: Garry Marshall. Medvirkende: Richard Gere, Julia Roberts, Jason Alexander, Laura San Giacomo. Tilladt for: A.</desc>
-  <category>Film</category>
+ <programme start="20270103163000 +0000" stop="20270103171500 +0000" channel="DR2.dk">
+  <title lang="da">Babylon Berlin</title>
+  <sub-title lang="da">5 (6:8)</sub-title>
+  <desc lang="da">Sæson: 5. Episode: 6. 'Babylon Berlin'. SA jager kommunistpartiets medlemmer. Gereon løslades efter at være blevet afhørt. Behnke forsøger stadig at få socialdemokratiet og kommunistpartiets kvinder til at holde sammen mod Hitler. Heymann og de andre SA-fanger har lagt en flugtplan. Vil den lykkes? Medvirkende: Volker Bruch, Liv Lisa Fries, Lars Eidinger, Fritzi Haberlandt. Tilladt for: 15.</desc>
+  <category>Serier</category>
  </programme>
- <programme start="20270101144000 +0000" stop="20270101162500 +0000" channel="TV2.dk">
-  <title lang="da">Martha</title>
-  <desc lang="da">'Martha'. Da det gode, men unægtelig noget rustne skib Martha får besøg af skibsrederen og trues med ophugning, hanker det udisciplinerede og uduelige mandskab op i sig selv. En varm komedie om kammeratskab med en perlerække af skuespillere i rollerne. Instruktør: Erik Balling. Medvirkende: Poul Reichhardt, Poul Bundgaard, Morten Grunwald, Ove Sprogøe. Tilladt for: A.</desc>
-  <category>Film</category>
+ <programme start="20270103171500 +0000" stop="20270103180500 +0000" channel="DR2.dk">
+  <title lang="da">En by i provinsen</title>
+  <sub-title lang="da">(12:17) Disse Prægtige Maskiner</sub-title>
+  <desc lang="da">Sæson: 1. Episode: 12. 'Disse prægtige maskiner'. Kassen stemmer ikke på Svanbjerg Rådhus. En uanmeldt revision afslører, at der mangler 700.000 kr. Op til flere har kendskab til koderne, som giver adgang til rådhusets avancerede EDB-anlæg. En computerekspert fra politiets rejsehold tilkaldes for at hjælpe til. Og en fælde sættes op. Medvirkende: Henning Moritzen, Jens Okking, Lars Lunøe, Birgit Sadolin. Tilladt for: 15.</desc>
+  <category>Serier</category>
  </programme>
- <programme start="20270101162500 +0000" stop="20270101170000 +0000" channel="TV2.dk">
-  <title lang="da">Før statsministerens nytårstale</title>
-  <desc lang="da">Sæson: 2027. Episode: 1. 'Før statsministerens nytårstale'. Natasja Crone og Anne Vig ser sammen med politisk kommentator Søs Marie Serup og politisk redaktør Hans Redder frem mod statsministerens nytårstale. Tilladt for: A.</desc>
-  <category>Nyheder</category>
+ <programme start="20270103180500 +0000" stop="20270103190000 +0000" channel="DR2.dk">
+  <title lang="da">En by i provinsen</title>
+  <sub-title lang="da">(13:17) Afvigeren</sub-title>
+  <desc lang="da">Sæson: 1. Episode: 13. 'Afvigeren'. Samuelsens kone falder en dag på cyklen. Den nye nabo Victor hjælper hende og virker flink. Men senere bliver han taget i at blotte sig for en kvindelig nabo. Og da han overmandes ved siden af en bevidstløs kvinde i en park, bliver han anholdt for drabsforsøg. Samuelsen bliver klogere på voyeurisme i den anledning. Medvirkende: Henning Moritzen, Jens Okking, Lars Lunøe, Birgit Sadolin. Tilladt for: 15.</desc>
+  <category>Serier</category>
  </programme>
- <programme start="20270101170000 +0000" stop="20270101171500 +0000" channel="TV2.dk">
-  <title lang="da">Statsministerens nytårstale</title>
-  <desc lang="da">Sæson: 2027. Episode: 2. 'Statsministerens nytårstale'. Statsminister Mette Frederiksen holder nytårstale fra embedsboligen Marienborg i Nordsjælland. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101171500 +0000" stop="20270101174000 +0000" channel="TV2.dk">
-  <title lang="da">Reaktioner på nytårstalen</title>
-  <desc lang="da">Sæson: 2027. Episode: 3. 'Statsministerens nytårstale'. Natasja Crone og Anne Vig har besøg af de politiske eksperter, Søs Marie Serup og Hans Redder, til en analyse af statsministerens nytårstale og reaktioner fra flere partiledere. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101174000 +0000" stop="20270101174500 +0000" channel="TV2.dk">
-  <title lang="da">News</title>
-  <desc lang="da">Sæson: 2027. Episode: 499. 'News'. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101174500 +0000" stop="20270101183000 +0000" channel="TV2.dk">
-  <title lang="da">Kongens nytårstaffel - gæsterne ankommer</title>
-  <desc lang="da">Sæson: 2027. Episode: 1. 'Kongens nytårstaffel'. Den røde løber er rullet ud foran Amalienborg Slot til årets fineste aften, hvor kongeparret holder nytårskur- og taffel for regeringen, hoffet og repræsentanter fra det officielle Danmark. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101183000 +0000" stop="20270101184500 +0000" channel="TV2.dk">
-  <title lang="da">Kongens nytårstaffel - de kongelige ankommer</title>
-  <desc lang="da">Sæson: 2027. Episode: 2. 'Kongens nytårstaffel - de kongelige ankommer'. Kong Frederik, dronning Mary og de øvrige kongelige ankommer til Christian VII’s Palæ på Amalienborg Slot, hvor det traditionsrige nytårskur- og taffel finder sted. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101184500 +0000" stop="20270101190000 +0000" channel="TV2.dk">
-  <title lang="da">Regionalprogram</title>
-  <desc lang="da">'01.01.2027, 18:45.'. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101190000 +0000" stop="20270101201000 +0000" channel="TV2.dk">
-  <title lang="da">X Factor</title>
-  <desc lang="da">Sæson: 2027. Episode: 1. 'Første audition'. Benjamin Hav, Drew Sycamore og Thomas Blachman er tilbage bag dommerbordet, men der venter dem en overraskelse. Maria præsenterer et nyt twist, som ikke begejstrer alle dommere. Mens talenterne lader vente på sig til stor frustration for dommertrioen, tager dagen en positiv drejning, da en række stærke pigegrupper træder ind på krydset. Medvirkende: Tobias Ellehammer. Tilladt for: A.</desc>
+ <programme start="20270103190000 +0000" stop="20270103200000 +0000" channel="DR2.dk">
+  <title lang="da">Den klassiske musikquiz - Nytårsgalla</title>
+  <desc lang="da">Sæson: 5. Episode: 9. 'Nytårsgalla'. Phillip Faber, Frederik Cilius og Mathias Hammer er klar med et brag af en festlig nytårsudgave af Den klassiske musikquiz. Med sig har de Katrine Gislinge, Isabella Hübener, Jacob la Cour og Magnus Koch. Det er DR SymfoniOrkestret og dirigent Henrik Schaefer, der står for musikken. Kan det lade sig gøre at finde frem til et stykke musik efter bare en enkelt tone? Hvor svært er det at genkende musik spillet bagfra? Og hvor hurtigt kan de to hold finde frem til et stykke musik, hvor der mangler en masse noder? Tilladt for: A.</desc>
   <category>Show</category>
+ </programme>
+ <programme start="20270103200000 +0000" stop="20270103203000 +0000" channel="DR2.dk">
+  <title lang="da">Kunstnerkolonien</title>
+  <sub-title lang="da">(1:8) Et Magisk Møde På Falster</sub-title>
+  <desc lang="da">Sæson: 7. Episode: 1. 'Et magisk møde på Falster'. For første gang mødes kunstnerne Jesper Christiansen, Gudrun Hasle, Rune Bosse, Simona Popovic, Peter Rolsted og Buuti Pedersen i Hesnæs på Falster. Her skal de på bare to uger skabe et fællesskab og værker til en fælles udstilling. Men først går jagten ind på at finde det helt rigtige atelier. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103203000 +0000" stop="20270103210000 +0000" channel="DR2.dk">
+  <title lang="da">Kunstnerkolonien</title>
+  <sub-title lang="da">(2:8) Jeg Er Et Udkantsmenneske</sub-title>
+  <desc lang="da">Sæson: 7. Episode: 2. 'Jeg er et udkantsmenneske'. Kunstnerne indtager deres atelier, og jagten på den gode idé sættes ind. I Stubbekøbing leder Gudrun efter udkantsmennesket - også i sig selv. Simona dykker ned i lokalhistorien om en stormflod, der har efterladt sine tydelige spor i Hesnæs. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103210000 +0000" stop="20270103211500 +0000" channel="DR2.dk">
+  <title lang="da">TVA</title>
+  <desc lang="da">Sæson: 2027. Episode: 2994. '03.01.2027'. TV Avisen giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103211500 +0000" stop="20270103235500 +0000" channel="DR2.dk">
+  <title lang="da">Once Upon a Time in the West</title>
+  <desc lang="da">'Once Upon a Time in the West'. Italiensk-amerikansk western fra 1968. (C'era una volta il West) Jernbaneudvidelsen gør pludselig uopdyrket jord værdifuld. McBain har opkøbt ørkenjord, bygget et hus og venter nu på den hustru, han har giftet sig med i hemmelighed. Men den brutale Frank, der arbejder for jernbanen, ved også, hvad jorden er værd og en nem måde at få den på. Jill McBain ankommer til sin mands begravelse, og uden sin mystiske beskytter, Harmonica, ville hun være ilde stedt. Medvirkende: Henry Fonda, Claudia Cardinale, Jason Robards, Charles Bronson m.fl. Instruktion: Sergio Leone. Instruktør: Sergio Leone. Medvirkende: Henry Fonda, Charles Bronson, Claudia Cardinale, Jason Robards. Tilladt for: 15.</desc>
+  <category>Film</category>
  </programme>
  <programme start="20270101201000 +0000" stop="20270101222000 +0000" channel="TV2.dk">
   <title lang="da">Top Gun: Maverick</title>
@@ -1777,7 +1758,7 @@
  </programme>
  <programme start="20270101222000 +0000" stop="20270102003000 +0000" channel="TV2.dk">
   <title lang="da">Ghost</title>
-  <desc lang="da">'Ghost'. Sam (Patrick Swayze) og hans kone Molly (Demi Moore) bliver på vej hjem fra en aften i byen overfaldet, og Sam bliver dræbt. Sams sjæl lever dog videre på jorden, og han bliver hurtigt klar over, at hans død ikke var tilfældig, og at hans Molly muligvis er i stor fare. Sam har dog svært ved at være spøgelse, da ingen levende kan høre eller se ham. Han opsøger derfor det skøre medie Oda Mae (Whoopi Goldberg), som faktisk ikke anede hun havde evnerne, men vil det lykkes Sam at få forbindelse til de levendes verden igen og komme sin kone til undsætning, før det er for sent? Instruktør: Jerry Zucker. Medvirkende: Patrick Swayze, Demi Moore, Whoopi Goldberg, Tony Goldwyn. Tilladt for: 11.</desc>
+  <desc lang="da">'Ghost'. Sam (Patrick Swayze) og hans kone Molly (Demi Moore) bliver på vej hjem fra en aften i byen overfaldet, og Sam bliver dræbt. Sams sjæl lever dog videre på jorden, og han bliver hurtigt klar over, at hans død ikke var tilfældig, og at hans Molly muligvis er i stor fare. Sam har dog svært ved at være spøgelse, da ingen levende kan høre eller se ham. Han opsøger derfor det skøre medie Oda Mae (Whoopi Goldberg), som faktisk ikke anede hun havde evnerne, men vil det lykkes Sam at få forbindelse til de levendes verden igen og komme sin kone til undsætning, før det er for sent? Instruktør: Jerry Zucker. Medvirkende: Patrick Swayze, Demi Moore, Whoopi Goldberg, Tony Goldwyn. Tilladt for: 15.</desc>
   <category>Film</category>
  </programme>
  <programme start="20270102003000 +0000" stop="20270102022500 +0000" channel="TV2.dk">
@@ -1940,60 +1921,50 @@
   <desc lang="da">'Top Gun: Maverick'. Efter over 30 år som en af flådens bedste piloter bliver Maverick kaldt tilbage for at træne en gruppe unge kandidater til en ekstremt risikabel mission. Her tvinges han samtidig til at se fortiden i øjnene. Blandt piloterne er Rooster (Miles Teller), søn af Mavericks forulykkede ven Goose, og Rooster bærer et dybt nag mod Maverick, som han mener havde skyld i sin fars død. Midt i konflikterne forsøger Maverick også at vinde sin tidligere kæreste Penny (Jennifer Connelly) tilbage.’Top Gun: Maverick’ var en gigantisk succes i biograferne. Det var den mest sælgende biograffilm i 2022. Den var nomineret til seks Oscars og vandt en. Instruktør: Joseph Kosinski. Medvirkende: Tom Cruise, Jennifer Connelly, Miles Teller, Val Kilmer. Tilladt for: 11.</desc>
   <category>Film</category>
  </programme>
- <programme start="20270101090500 +0000" stop="20270101172000 +0000" channel="TV2Syd.dk">
-  <title lang="da">TVSYD.DK</title>
-  <desc lang="da">'TVSYD.DK'. Nyheder fra tvsyd.dk Tilladt for: A.</desc>
+ <programme start="20270103171000 +0000" stop="20270103172000 +0000" channel="TV2.dk">
+  <title lang="da">Regionale nyheder</title>
+  <desc lang="da">Sæson: 2027. '03.01.2027, 17:10.'. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101172000 +0000" stop="20270101174000 +0000" channel="TV2Syd.dk">
-  <title lang="da">Min oldefars Krig 1:4 - Begravet i fremmed muld</title>
-  <desc lang="da">Episode: 1. 'Min oldefars Krig - Begravet i fremmed muld'. Jens Christian Hansen har aldrig mødt sin oldefar. Alligevel har den ukendte slægtning altid fyldt meget i hans bevidsthed og på et eller andet plan medvirket til, at han valgte historien som sin karrierevej. Indtil nu har Jens Christian dog undladt at dykke ned i sin egen families historie. I dette rørende program følger vi historiker Jens Christian Hansen, når han begiver sig ud på en rejse for at afdække sin oldefars liv og skæbne som soldat for tyskerne under første verdenskrig. Sporene er få, for tabet af oldefaren var ikke noget, man talte om i familien. Nu søger Jens Christian svar på, hvad oldefaren egentligt oplevede under krigen, hvor han faldt, og hvad det gjorde ved familien. Hver opdagelse og brik i puslespillet afslører ikke kun omstændighederne omkring oldefarens tragiske død, men også de dybe spor, krigens ødelæggelser har haft på hele region Sønderjylland. Sammen med museumsinspektør Rene Rasmussen fra Museeum Sønderjylland afsøger Jens diverse arkivalier for at finde ud af mere om sin oldefar. Gemt i de historiske arkiver finder de spor, der fører til Frankrig, hvor oldefaren mistede livet i de intense skyttegravskampe i Argonne-regionen. Undervejs udfoldes en nuanceret fortælling om sønderjydernes tvungne deltagelse i krigen, hvor mere end 1/5 af hele landsdelens befolkning var indkaldt til krigstjeneste. Der findes derfor i dag forsat mange sønderjyske familer, der på en eller anden måde stadig er påvirket af 1. verdenskrigs gru og vanvid. Programmet giver et rørende indblik i en tid præget af mod, tab og menneskelig overlevelse, og inviterer seeren til at reflektere over eget forhold til fortiden og den arv, vi bærer med os, og hvordan den har formet os. Tilladt for: A.</desc>
+ <programme start="20270103172000 +0000" stop="20270103180000 +0000" channel="TV2.dk">
+  <title lang="da">Helt sort</title>
+  <desc lang="da">Sæson: 6. Episode: 7. 'Nu skal vi ha' haps'. Det kræver stort mod for Melvin og Uncle Brian at vinterbade i januarkulden, og til sildesmagning er udfordringen en snapsevise - på dansk. De erfarne plejehjemsbeboere giver Melvin og Uncle Brian sved på panden til stolehockey, og i Herning forvandles Uncle Brian til en ægte dansk håndboldroligan. Tilladt for: A.</desc>
   <category>Fakta</category>
  </programme>
- <programme start="20270101174000 +0000" stop="20270101184500 +0000" channel="TV2Syd.dk">
-  <title lang="da">TVSYD.DK</title>
-  <desc lang="da">'TVSYD.DK'. Nyheder fra tvsyd.dk Tilladt for: A.</desc>
+ <programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="TV2.dk">
+  <title lang="da">19 News</title>
+  <desc lang="da">Sæson: 2027. '03.01.2027 19:00.'. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101184500 +0000" stop="20270101190000 +0000" channel="TV2Syd.dk">
-  <title lang="da">Nyheder fra tvSyd</title>
-  <desc lang="da">'Nyheder fra tvSyd'. Dagens nyheder og aktuelle reportager Tilladt for: A.</desc>
-  <category>Nyheder</category>
+ <programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="TV2.dk">
+  <title lang="da">Regionalprogram</title>
+  <desc lang="da">'03.01.2027, 18:30.'. Tilladt for: A.</desc>
+  <category>Ukendt</category>
  </programme>
- <programme start="20270101190000 +0000" stop="20270101192500 +0000" channel="TV2Syd.dk">
-  <title lang="da">Min oldefars Krig 2:4 - Sporet fører til Frankrig</title>
-  <desc lang="da">Episode: 2. 'Min oldefars Krig - Sporet fører til Frankrig'. Jens Christian Hansen har aldrig mødt sin oldefar. Alligevel har den ukendte slægtning altid fyldt meget i hans bevidsthed og på et eller andet plan medvirket til, at han valgte historien som sin karrierevej. Indtil nu har Jens Christian dog undladt at dykke ned i sin egen families historie. I dette rørende program følger vi historiker Jens Christian Hansen, når han begiver sig ud på en rejse for at afdække sin oldefars liv og skæbne som soldat for tyskerne under første verdenskrig. Sporene er få, for tabet af oldefaren var ikke noget, man talte om i familien. Nu søger Jens Christian svar på, hvad oldefaren egentligt oplevede under krigen, hvor han faldt, og hvad det gjorde ved familien. Hver opdagelse og brik i puslespillet afslører ikke kun omstændighederne omkring oldefarens tragiske død, men også de dybe spor, krigens ødelæggelser har haft på hele region Sønderjylland. Sammen med museumsinspektør Rene Rasmussen fra Museeum Sønderjylland afsøger Jens diverse arkivalier for at finde ud af mere om sin oldefar. Gemt i de historiske arkiver finder de spor, der fører til Frankrig, hvor oldefaren mistede livet i de intense skyttegravskampe i Argonne-regionen. Undervejs udfoldes en nuanceret fortælling om sønderjydernes tvungne deltagelse i krigen, hvor mere end 1/5 af hele landsdelens befolkning var indkaldt til krigstjeneste. Der findes derfor i dag forsat mange sønderjyske familer, der på en eller anden måde stadig er påvirket af 1. verdenskrigs gru og vanvid. Programmet giver et rørende indblik i en tid præget af mod, tab og menneskelig overlevelse, og inviterer seeren til at reflektere over eget forhold til fortiden og den arv, vi bærer med os, og hvordan den har formet os. Tilladt for: A.</desc>
+ <programme start="20270103190000 +0000" stop="20270103195000 +0000" channel="TV2.dk">
+  <title lang="da">Fristelsen</title>
+  <desc lang="da">Sæson: 1. Episode: 1. 'En ny variant'. Da et parti livsfarlige piller bliver smuglet til Danmark, sætter efterforsker Nora Søby og hendes kollegaer fra NSK alt ind for at stoppe de kyniske bagmænd, før pillerne spreder sig i nattelivet.OBS. Episoden indeholder voldsomme scener med bl.a. vold og euforiserende stoffer. Tilladt for: 15.</desc>
+  <category>Serier</category>
+ </programme>
+ <programme start="20270103195000 +0000" stop="20270103213000 +0000" channel="TV2.dk">
+  <title lang="da">Det andet offer</title>
+  <desc lang="da">'Det andet offer'. Den dygtige, unge læge Alexandra (Özlem Saglanmak) påtager sig ekstra ansvar under en hektisk vagt på hospitalet. Det vælter ind med patienter, og da moren Camilla (Trine Dyrholm) dukker op med sin attenårige søn Oliver (Jacob Spang Olsen), der klager over hovedsmerter, laver hun et skøn, der viser sig at få store konsekvenser for alle involverede.Filmen vandt både Robert- og Bodil-prisen for årets bedste danske spillefilm. Tilladt for: 15.</desc>
+  <category>Film</category>
+ </programme>
+ <programme start="20270103213000 +0000" stop="20270103224000 +0000" channel="TV2.dk">
+  <title lang="da">Stormester - nytårspecial</title>
+  <desc lang="da">Sæson: 9. Episode: 10. 'Stormester - nytårsspecial'. Stormesterens hoved i sylte er på højkant, når deltagerne i sæsonens sidste program skal gætte film, fylde glas og give en god afsked. Tilladt for: A.</desc>
+  <category>Show</category>
+ </programme>
+ <programme start="20270103224000 +0000" stop="20270103234500 +0000" channel="TV2.dk">
+  <title lang="da">Stormester - nytårstaffel</title>
+  <desc lang="da">'Stormester - nytårstaffel'. Stormester Lasse Rimmer inviterer til fest og fejrer det nye år med fem særlige gæster, Liam O'Connor, Clement Kjersgaard, Ditte Hansen, Rosa Kildahl og Fredrik Trudslev. Men gæsterne kommer på hårdt arbejde, når de skal mestre både bolde, tape, ord og vingummier med smag af ost, rødbede og eddike. Tilladt for: A.</desc>
+  <category>Show</category>
+ </programme>
+ <programme start="20270103234500 +0000" stop="20270104004000 +0000" channel="TV2.dk">
+  <title lang="da">Det rullende auktionshus</title>
+  <desc lang="da">Sæson: 1. Episode: 7. 'Småt er godt'. Teamet møder Carmen, der gerne vil flytte til noget mindre. De besøger også Vivienne, som har brug for hjælp til at tage familiens skatte med på auktion. Tilladt for: A.</desc>
   <category>Fakta</category>
- </programme>
- <programme start="20270101192500 +0000" stop="20270101194500 +0000" channel="TV2Syd.dk">
-  <title lang="da">TVSYD.DK</title>
-  <desc lang="da">'TVSYD.DK'. Nyheder fra tvsyd.dk Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101194500 +0000" stop="20270101200000 +0000" channel="TV2Syd.dk">
-  <title lang="da">Nyheder fra tvSyd</title>
-  <desc lang="da">'Nyheder fra tvSyd'. Dagens nyheder og aktuelle reportager Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101200000 +0000" stop="20270101203500 +0000" channel="TV2Syd.dk">
-  <title lang="da">TVSYD.DK</title>
-  <desc lang="da">'TVSYD.DK'. Nyheder fra tvsyd.dk Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101203500 +0000" stop="20270101205000 +0000" channel="TV2Syd.dk">
-  <title lang="da">Nyheder fra TV 2/Østjylland</title>
-  <desc lang="da">'Nyheder fra TV 2/Østjylland'. Nyheder fra TV 2/Østjylland Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101205000 +0000" stop="20270101210500 +0000" channel="TV2Syd.dk">
-  <title lang="da">Nyheder fra TV 2/Fyn</title>
-  <desc lang="da">'Nyheder fra TV 2/Fyn'. Nyheder fra TV 2/Fyn Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101210500 +0000" stop="20270101212000 +0000" channel="TV2Syd.dk">
-  <title lang="da">Nyheder fra TV MidtVest</title>
-  <desc lang="da">'Nyheder fra TV MidtVest'. Nyheder fra TV Midt/Vest Tilladt for: A.</desc>
-  <category>Nyheder</category>
  </programme>
  <programme start="20270101212000 +0000" stop="20270101230000 +0000" channel="TV2Syd.dk">
   <title lang="da">TVSYD.DK</title>
@@ -2230,55 +2201,70 @@
   <desc lang="da">'TVSYD.DK'. Nyheder fra tvsyd.dk Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101125000 +0000" stop="20270101134000 +0000" channel="TV2Fri.dk">
-  <title lang="da">Kurs mod danske kyster</title>
-  <desc lang="da">Sæson: 2021. Episode: 3. 'Blæst i Hvide Sande'. Hvide Sande opfører sig på bedste vestkystmanér med kraftige vindstød og regn. Og hvad kan man lave, når man er blæst inde i Hvide Sande? Man kan selvfølgelig kitesurfe! Da blæsevejret er stilnet af, går turen mod Danmarks vestligste punkt, Blåvandshuk, og en særlig konstruktion, der gemmer på historier fra Anden Verdenskrig. Ved Skjern Å prøver familien også kræfter med laksefiskeri, men det viser sig at være svært at få fiskenes konge på krogen. I Esbjerg skal Wallenbergs redningsflåde testes, for hvordan virker sådan en egentlig? Tilladt for: A.</desc>
+ <programme start="20270103171300 +0000" stop="20270103172000 +0000" channel="TV2Syd.dk">
+  <title lang="da">Kort nyhedsoversigt</title>
+  <desc lang="da">'Kort nyhedsoversigt'. Kort nyhedsoversigt Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103172000 +0000" stop="20270103174500 +0000" channel="TV2Syd.dk">
+  <title lang="da">Min oldefars Krig 3:4 - Livet i Skyttegravene</title>
+  <desc lang="da">Episode: 3. 'Min oldefars Krig - Livet i Skyttegravene'. Jens Christian Hansen har aldrig mødt sin oldefar. Alligevel har den ukendte slægtning altid fyldt meget i hans bevidsthed og på et eller andet plan medvirket til, at han valgte historien som sin karrierevej. Indtil nu har Jens Christian dog undladt at dykke ned i sin egen families historie. I dette rørende program følger vi historiker Jens Christian Hansen, når han begiver sig ud på en rejse for at afdække sin oldefars liv og skæbne som soldat for tyskerne under første verdenskrig. Sporene er få, for tabet af oldefaren var ikke noget, man talte om i familien. Nu søger Jens Christian svar på, hvad oldefaren egentligt oplevede under krigen, hvor han faldt, og hvad det gjorde ved familien. Hver opdagelse og brik i puslespillet afslører ikke kun omstændighederne omkring oldefarens tragiske død, men også de dybe spor, krigens ødelæggelser har haft på hele region Sønderjylland. Sammen med museumsinspektør Rene Rasmussen fra Museeum Sønderjylland afsøger Jens diverse arkivalier for at finde ud af mere om sin oldefar. Gemt i de historiske arkiver finder de spor, der fører til Frankrig, hvor oldefaren mistede livet i de intense skyttegravskampe i Argonne-regionen. Undervejs udfoldes en nuanceret fortælling om sønderjydernes tvungne deltagelse i krigen, hvor mere end 1/5 af hele landsdelens befolkning var indkaldt til krigstjeneste. Der findes derfor i dag forsat mange sønderjyske familer, der på en eller anden måde stadig er påvirket af 1. verdenskrigs gru og vanvid. Programmet giver et rørende indblik i en tid præget af mod, tab og menneskelig overlevelse, og inviterer seeren til at reflektere over eget forhold til fortiden og den arv, vi bærer med os, og hvordan den har formet os. Tilladt for: A.</desc>
   <category>Fakta</category>
  </programme>
- <programme start="20270101134000 +0000" stop="20270101143000 +0000" channel="TV2Fri.dk">
-  <title lang="da">Kurs mod danske kyster</title>
-  <desc lang="da">Sæson: 2021. Episode: 4. 'Redningshelikopteren og Helgoland'. Det bliver en kæmpe oplevelse, da familien ombord på Wallenberg får selskab af redningshelikopteren fra Eskadrille 722. Ned fra helikopteren kommer familiens gode ven Christian Liebergreen, som er ved at uddanne sig til redder, og heldigvis er der altid kaffe på kanden ombord på Wallenberg. På Fanø er Marian og Madeleine optaget af den særlige Fanøstrik, og aftenen nydes sammen med gode venner. Herefter går turen videre til den forunderlige tyske ø Helgoland, hvor familien aldrig har været før. Tilladt for: A.</desc>
+ <programme start="20270103174500 +0000" stop="20270103183000 +0000" channel="TV2Syd.dk">
+  <title lang="da">TVSYD.DK</title>
+  <desc lang="da">'TVSYD.DK'. Nyheder fra tvsyd.dk Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103183000 +0000" stop="20270103185500 +0000" channel="TV2Syd.dk">
+  <title lang="da">Vi fixer det! 3:6</title>
+  <desc lang="da">Episode: 3. 'Vi fixer det!'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103185500 +0000" stop="20270103192000 +0000" channel="TV2Syd.dk">
+  <title lang="da">Min oldefars Krig 4:4 - Det sidste hvilested?</title>
+  <desc lang="da">Episode: 4. 'Min oldefars Krig - Det sidste hvilested?'. Jens Christian Hansen har aldrig mødt sin oldefar. Alligevel har den ukendte slægtning altid fyldt meget i hans bevidsthed og på et eller andet plan medvirket til, at han valgte historien som sin karrierevej. Indtil nu har Jens Christian dog undladt at dykke ned i sin egen families historie. I dette rørende program følger vi historiker Jens Christian Hansen, når han begiver sig ud på en rejse for at afdække sin oldefars liv og skæbne som soldat for tyskerne under første verdenskrig. Sporene er få, for tabet af oldefaren var ikke noget, man talte om i familien. Nu søger Jens Christian svar på, hvad oldefaren egentligt oplevede under krigen, hvor han faldt, og hvad det gjorde ved familien. Hver opdagelse og brik i puslespillet afslører ikke kun omstændighederne omkring oldefarens tragiske død, men også de dybe spor, krigens ødelæggelser har haft på hele region Sønderjylland. Sammen med museumsinspektør Rene Rasmussen fra Museeum Sønderjylland afsøger Jens diverse arkivalier for at finde ud af mere om sin oldefar. Gemt i de historiske arkiver finder de spor, der fører til Frankrig, hvor oldefaren mistede livet i de intense skyttegravskampe i Argonne-regionen. Undervejs udfoldes en nuanceret fortælling om sønderjydernes tvungne deltagelse i krigen, hvor mere end 1/5 af hele landsdelens befolkning var indkaldt til krigstjeneste. Der findes derfor i dag forsat mange sønderjyske familer, der på en eller anden måde stadig er påvirket af 1. verdenskrigs gru og vanvid. Programmet giver et rørende indblik i en tid præget af mod, tab og menneskelig overlevelse, og inviterer seeren til at reflektere over eget forhold til fortiden og den arv, vi bærer med os, og hvordan den har formet os. Tilladt for: A.</desc>
   <category>Fakta</category>
  </programme>
- <programme start="20270101143000 +0000" stop="20270101152500 +0000" channel="TV2Fri.dk">
-  <title lang="da">Kurs mod danske kyster</title>
-  <desc lang="da">Sæson: 2021. Episode: 5. 'Fra Gedser til Møn'. Gennem Kielerkanalen går turen mod Danmarks sydligste punkt i Gedser, der under Den Kolde Krig udgjorde en yderste bastion mod fjenden. Mikkel, Marian og Alfred kommer også helt til tops, når de tager turen op i en havvindmølle. Og så går det stærkt, når kystredningstjenesten giver en tur i en af deres redningsbåde. Tilladt for: A.</desc>
-  <category>Fakta</category>
+ <programme start="20270103192000 +0000" stop="20270103194500 +0000" channel="TV2Syd.dk">
+  <title lang="da">TVSYD.DK</title>
+  <desc lang="da">'TVSYD.DK'. Nyheder fra tvsyd.dk Tilladt for: A.</desc>
+  <category>Nyheder</category>
  </programme>
- <programme start="20270101152500 +0000" stop="20270101161500 +0000" channel="TV2Fri.dk">
-  <title lang="da">Kurs mod danske kyster</title>
-  <desc lang="da">Sæson: 2021. Episode: 6. 'Møn og Bornholm'. Wallenberg og familien er nået til Møn. Her får de den berømte klint at se fra en helt ny side, og Alfred får lov til at hjælpe med opdræt af pighvar, som skal få fiskebestandene til at vokse i Østersøen. Efter Møn sætter de kursen mod Bornholm, der i den grad lever op til sit kælenavn - solskinsøen. Her møder de en professionel fårehyrde, der uden tvivl har en af Danmarks flotteste arbejdspladser. Og på Hammeren Fyr bliver Mikkel og Marian grebet af historien om en russisk henrettelse, der stadig er relevant den dag i dag. Bornholm har også noget helt særligt at byde på under overfladen, og det bliver udforsket med et spændende grottedyk. Tilladt for: A.</desc>
-  <category>Fakta</category>
+ <programme start="20270103194500 +0000" stop="20270103201000 +0000" channel="TV2Syd.dk">
+  <title lang="da">Vi fixer det! 3:6</title>
+  <desc lang="da">Episode: 3. 'Vi fixer det!'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
  </programme>
- <programme start="20270101161500 +0000" stop="20270101170500 +0000" channel="TV2Fri.dk">
-  <title lang="da">Kurs mod danske kyster</title>
-  <desc lang="da">Sæson: 2021. Episode: 7. 'Bornholm og Christiansø'. Fra Bornholm går turen mod Christiansø. Her oplever familien den særlige og charmerende stemning i det lille øsamfund. Togtet slutter med et besøg af Danmarks statsminister Mette Frederiksen, som også er frisk på at springe i våddragten og svømme med sælerne ved Danmarks østligste punkt. Tilladt for: A.</desc>
-  <category>Fakta</category>
+ <programme start="20270103201000 +0000" stop="20270103203500 +0000" channel="TV2Syd.dk">
+  <title lang="da">TVSYD.DK</title>
+  <desc lang="da">'TVSYD.DK'. Nyheder fra tvsyd.dk Tilladt for: A.</desc>
+  <category>Nyheder</category>
  </programme>
- <programme start="20270101170500 +0000" stop="20270101175000 +0000" channel="TV2Fri.dk">
-  <title lang="da">Kurs mod fjerne kyster</title>
-  <desc lang="da">Sæson: 2014. Episode: 1. 'Farvel, Danmark!'. Tv-vært Mikkel Beha Erichsen stævner sammen med sin hustru og tre sønner ud på en tre år lang sørejse jorden rundt. På Sejerø bliver Mikkel rørt til tårer, da han tager afsked med sin far, Troels Kløvedal, som har givet Mikkel saltvand i blodet. Der sejles mod De Kanariske Øer, og rejsen sydpå byder på tekniske udfordringer på åbent hav og et uforglemmelig møde med en flok kæmpestore hvaler. Se med, når Mikkel, Marian og sønnerne Emil, Theis og Alfred tager på eventyr og sætter 'Kurs mod fjerne kyster'.Fortløbende episodenummer: 1:8 Tilladt for: A.</desc>
-  <category>Fakta</category>
+ <programme start="20270103203500 +0000" stop="20270103210000 +0000" channel="TV2Syd.dk">
+  <title lang="da">Nyheder fra TV 2/Østjylland</title>
+  <desc lang="da">'Nyheder fra TV 2/Østjylland'. Nyheder fra TV 2/Østjylland Tilladt for: A.</desc>
+  <category>Nyheder</category>
  </programme>
- <programme start="20270101175000 +0000" stop="20270101185000 +0000" channel="TV2Fri.dk">
-  <title lang="da">Hvem byder bedst?</title>
-  <desc lang="da">Sæson: 1. Episode: 2. 'Veteranbil og FDB-stole'. TV 2 Fri slår denne gang teltpælene i på markedspladsen i Tarm - en by, hvor man har et helt særligt forhold til de klassiske FDB-møbler. Men det er et par ekstraordinære køretøjer, der får de ivrige købere i teltet op på tæerne: En entusiast har brugt mere end 800 timer på at istandsætte en Fiat 500, så den står funklende flot, og ejeren af en gammel Skylon Derby-knallert byder på en tur ud i det blå. Tilladt for: A.</desc>
-  <category>Show</category>
+ <programme start="20270103210000 +0000" stop="20270103212500 +0000" channel="TV2Syd.dk">
+  <title lang="da">Nyheder fra TV 2/Fyn</title>
+  <desc lang="da">'Nyheder fra TV 2/Fyn'. Nyheder fra TV 2/Fyn Tilladt for: A.</desc>
+  <category>Nyheder</category>
  </programme>
- <programme start="20270101185000 +0000" stop="20270101195000 +0000" channel="TV2Fri.dk">
-  <title lang="da">Hvem byder bedst?</title>
-  <desc lang="da">Sæson: 1. Episode: 3. 'ATV og Poul Kjærholm'. Tre meget forskellige stole kommer ind foran køberne i teltet på Vig Tuske- og Kræmmermarked: en fra kongefamilien, en fra storskrald og en designklassiker produceret af restlæder. Men det er en funklende gade-ATV, der især får en af købernes opmærksomhed. Ejeren har brugt mange timer på landevejene og det er med blødende hjerte, han sætter den til salg. Tilladt for: A.</desc>
-  <category>Show</category>
+ <programme start="20270103212500 +0000" stop="20270103215000 +0000" channel="TV2Syd.dk">
+  <title lang="da">Nyheder fra TV MidtVest</title>
+  <desc lang="da">'Nyheder fra TV MidtVest'. Nyheder fra TV Midt/Vest Tilladt for: A.</desc>
+  <category>Nyheder</category>
  </programme>
- <programme start="20270101195000 +0000" stop="20270101204500 +0000" channel="TV2Fri.dk">
-  <title lang="da">Værkstedet UK - hvor minderne bor</title>
-  <desc lang="da">Sæson: 1. Episode: 8. 'Værkstedet UK - hvor minderne bor'. Paul medbringer en særlig cykel, der blev brugt af Londons lygtetændere. Tim reparerer den, inden Paul og Dom tester, om den stadig kan bruges til arbejdet. Tilladt for: A.</desc>
-  <category>Kunst</category>
+ <programme start="20270103215000 +0000" stop="20270103230000 +0000" channel="TV2Syd.dk">
+  <title lang="da">TVSYD.DK</title>
+  <desc lang="da">'TVSYD.DK'. Nyheder fra tvsyd.dk Tilladt for: A.</desc>
+  <category>Nyheder</category>
  </programme>
- <programme start="20270101204500 +0000" stop="20270101213500 +0000" channel="TV2Fri.dk">
-  <title lang="da">Værkstedet UK - hvor minderne bor</title>
-  <desc lang="da">Sæson: 1. Episode: 2. 'Værkstedet UK - hvor minderne bor'. Eksperterne reparerer en kopi af robothunden K9 fra 'Doctor Who', en attachémappe, der tilhørte Winston Churchills kok og en slidt cowboyhat med musikhistorie. Tilladt for: A.</desc>
-  <category>Kunst</category>
+ <programme start="20270103230000 +0000" stop="20270104053000 +0000" channel="TV2Syd.dk">
+  <title lang="da">Direkte fra storkereden</title>
+  <desc lang="da">'Direkte fra storkereden'. Direkte fra storkereden i Smedager Tilladt for: A.</desc>
+  <category>Ukendt</category>
  </programme>
  <programme start="20270101213500 +0000" stop="20270101223000 +0000" channel="TV2Fri.dk">
   <title lang="da">Værkstedet UK</title>
@@ -2297,17 +2283,17 @@
  </programme>
  <programme start="20270102001000 +0000" stop="20270102010500 +0000" channel="TV2Fri.dk">
   <title lang="da">Bordets bedste bud</title>
-  <desc lang="da">Sæson: 5. Episode: 9. 'Bordets bedste bud'. Et kæmpestort astrolabium sætter selv Simon på prøve, mens en plakat og et koncertprogram fra en Beatles-koncert vækker begejstring hos Nigel. Tilladt for: A.</desc>
+  <desc lang="da">Sæson: 5. Episode: 8. 'Bordets bedste bud'. Dagens budrunde byder på alt fra et skrøbeligt glasskib, der har overlevet to verdenskrige til en gyngehest, der mangler nye ejere. Tilladt for: A.</desc>
   <category>Kunst</category>
  </programme>
  <programme start="20270102010500 +0000" stop="20270102015500 +0000" channel="TV2Fri.dk">
   <title lang="da">Bordets bedste bud</title>
-  <desc lang="da">Sæson: 5. Episode: 10. 'Bordets bedste bud'. En vinkøler købt for otte pund kan gemme på en lille formue, mens en særpræget teaterstol også søger ny ejer. Tilladt for: A.</desc>
+  <desc lang="da">Sæson: 5. Episode: 9. 'Bordets bedste bud'. Et kæmpestort astrolabium sætter selv Simon på prøve, mens en plakat og et koncertprogram fra en Beatles-koncert vækker begejstring hos Nigel. Tilladt for: A.</desc>
   <category>Kunst</category>
  </programme>
  <programme start="20270102015500 +0000" stop="20270102024500 +0000" channel="TV2Fri.dk">
   <title lang="da">Bordets bedste bud</title>
-  <desc lang="da">Sæson: 5. Episode: 11. 'Bordets bedste bud'. Braxton og hans bedstefar Graham kommer med golfstatuen Bob, der har stået i haven i årevis. Nu skal den finde et nyt hjem. Tilladt for: A.</desc>
+  <desc lang="da">Sæson: 5. Episode: 10. 'Bordets bedste bud'. En vinkøler købt for otte pund kan gemme på en lille formue, mens en særpræget teaterstol også søger ny ejer. Tilladt for: A.</desc>
   <category>Kunst</category>
  </programme>
  <programme start="20270102024500 +0000" stop="20270102034000 +0000" channel="TV2Fri.dk">
@@ -2550,355 +2536,50 @@
   <desc lang="da">Sæson: 7. Episode: 33. 'Værkstedet (UK)'. Vi kommer vidt omkring i værkstedet, hvor håndværkerne kigger på alt fra et par små, røde balletsko til en trehjulet cykel. Tilladt for: A.</desc>
   <category>Fritid</category>
  </programme>
- <programme start="20270101103500 +0000" stop="20270101142000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Nyheder fra tv2kosmopol.dk</title>
-  <desc lang="da">Sæson: 2027. 'Nyheder fra tv2kosmopol.dk'. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101142000 +0000" stop="20270101142400 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Thomas er cancerven</title>
-  <desc lang="da">'Thomas er cancerven'. Thomas Rasmussen har fundet et særligt venskab under sit kræftforløb. Nu vil han give andre den samme mulighed. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101142400 +0000" stop="20270101142800 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Mats er lystfisker</title>
-  <desc lang="da">'Mats er fiskenørd'. Da Mats Schroeter gik i folkeskole, følte han det var lidt taberagtigt at interessere sig for fiskeri, men i dag synes han, at det er fedt at være nørd.&lt; Tilladt for: A.</desc>
+ <programme start="20270103155000 +0000" stop="20270103164500 +0000" channel="TV2Fri.dk">
+  <title lang="da">Værkstedet UK</title>
+  <desc lang="da">Sæson: 7. Episode: 36. 'RACHEL'S GO CART, PUZZLE BOX, TED'. Dagens opgaver byder på en gokart fra 70'erne, en puslespilsæske i træ og en bamsebjørn med kun ét ben. Tilladt for: A.</desc>
   <category>Fritid</category>
  </programme>
- <programme start="20270101142800 +0000" stop="20270101143200 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Cecilia og Karoline er dødsyge veninder</title>
-  <desc lang="da">'Cecilia og Karoline er dødsyge veninder'. Veninderne Cecilia Petersen og Karoline Gyldenstjerne Pape har været gennem mere end de fleste. De er begge alvorligt syge men insisterer på at leve et almindeligt ungdomsliv. Tilladt for: A.</desc>
-  <category>Fakta</category>
+ <programme start="20270103164500 +0000" stop="20270103174000 +0000" channel="TV2Fri.dk">
+  <title lang="da">Værkstedet UK - hvor minderne bor</title>
+  <desc lang="da">Sæson: 1. Episode: 4. 'Værkstedet UK - hvor minderne bor'. Ekspert Ray Walters får sin debut på værkstedet, da han skal restaurere en særlig fyldepen, der har tilhørt en krigsfange. Tilladt for: A.</desc>
+  <category>Kunst</category>
  </programme>
- <programme start="20270101143200 +0000" stop="20270101143600 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Emilie møder fordomme</title>
-  <desc lang="da">'Emilie møder fordomme'. Emilie Gahli har taget kampen op med de fordomme, der er om mennesker med handicap. Og særligt een episode har vist hende vigtigheden af den kamp. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101143600 +0000" stop="20270101144000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Sofie og Fibi er frivillige i Sjællandsgade bad</title>
-  <desc lang="da">'Sofie og Fibi er frivillige i Sjællandsgade bad'. Der findes mere end 10.000 boliger i hovedstaden, der ikke har et bad. Derfor er de offentlige fællesbade fortsat vigtige. Sofie og Fibi er med til at drive badet i Sjællandsgade. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101144000 +0000" stop="20270101144400 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Natasha var mormon</title>
-  <desc lang="da">'Natasha var mormon'. Komikeren Natasha Brock er vokset op som mormon og var i sin ungdom en del af Mormonkirken i Søborg. Nu fortæller hun om sit brud med kirken. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101144400 +0000" stop="20270101144900 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Gunilla lever kemifrit</title>
-  <desc lang="da">'Gunilla lever kemifrit'. Hos Gunilla Winther i Albertslund er der som udgangspunkt ikke noget, der hedder hverken fredagsslik eller sodavand, og derfor har hendes børn udviklet andre smagsløg end langt de fleste jævnaldrende. Tilladt for: A.</desc>
-  <category>Fritid</category>
- </programme>
- <programme start="20270101144900 +0000" stop="20270101145300 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Tinus er dragartist</title>
-  <desc lang="da">'Tinus er dragartist'. Tinus De Schunard er multikunstner, og han har i 20 år været en af Danmarks førende dragartister. Tilladt for: A.</desc>
-  <category>Fritid</category>
- </programme>
- <programme start="20270101145300 +0000" stop="20270101145500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Amalie var model</title>
-  <desc lang="da">'Amalie er plussize-model'. Amalie Rose insisterer på at fortsætte sit arbejde som model, efter hun har fået barn. Men det har vist sig at være sværere, end hun troede. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101145500 +0000" stop="20270101150100 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Christina går i datters fodspor</title>
-  <desc lang="da">'Christina går i datters fodspor'. Efter et alvorligt sygdomsforløb har 59-årige Christina Spahl startet sit arbejdsliv helt forfra - inspireret af sin datter. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101150100 +0000" stop="20270101150500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Maries familie lever analogt</title>
-  <desc lang="da">'Maries familie lever analogt'. Familien Brixtofte i Gentofte har taget et markant skridt. De digitale hjælpemidler er valgt fra, og i stedet er der fokus på det simple liv. Tilladt for: A.</desc>
-  <category>Fritid</category>
- </programme>
- <programme start="20270101150500 +0000" stop="20270101150900 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Julie frabeder sig kommentarer</title>
-  <desc lang="da">'Julie frabeder sig kommentarer'. Julie Hollegaard kommer med et opråb. Lad være med at kommentere mig med ting, jeg ikke selv er herre over. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101150900 +0000" stop="20270101151300 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Trine er i overgangsalderen</title>
-  <desc lang="da">'Trine er i overgangsalderen'. En undersøgelse viser, at 97% af alle kvinder oplever gener i overgangsalderen. Trine fra Hedehusene er en af dem. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101151300 +0000" stop="20270101151600 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Alba har høj intelligens</title>
-  <desc lang="da">'Alba har høj intelligens'. Frederiksberg VUC og STX målretter undervisningen højtbegavede elever. Alba Casupei fra Hørsholm har været i tvivl om, om hun ville være i stand til at tage en uddannelse. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101151600 +0000" stop="20270101151900 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Camilla er introvert</title>
-  <desc lang="da">'Camilla er introvert'. Meget i livet kræver en udadvendt personlighed. Sådan føler Camilla Lærkesen det i hvert fald. Hun er selv introvert og har ofte følt sig helt forkert. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101151900 +0000" stop="20270101152300 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Sigrid er gift med sin politiske modsætning</title>
-  <desc lang="da">'Sigrid er gift med sin politiske modsætning'. Modstridende politiske holdninger behøver ikke stå i vejen for et godt ægteskab. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101152300 +0000" stop="20270101152500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Cecilie er hjemmegående</title>
-  <desc lang="da">'Cecilie er hjemmegående'. Cecilie Ballin fra Hillerød har været selvstændig og betalt topskat. Nu forsørger hendes mand hende og deres tre børn. Og familien bor sammen med Cecilies svigerforældre, svigerinde, svoger og deres tre børn. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101152500 +0000" stop="20270101153300 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Sabina bor hos sin farmor</title>
-  <desc lang="da">'Sabina bor hos sin farmor'. Da Sabinas farfar døde, flyttede hun ind hos sin farmor, og nu bor 1. og 3. generation sammen på Frederiksberg. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101153300 +0000" stop="20270101153600 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Simone taler med fremmede</title>
-  <desc lang="da">'Simone taler med fremmede'. Vi skal lægge telefonerne væk og tale sammen i stedet. Da Simone flyttede fra Jylland til København, opdagede hun, at københavnerne ikke er gode til at hilse på hinanden. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101153600 +0000" stop="20270101154000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Zara er pædagog</title>
-  <desc lang="da">'Zara er pædagog'. Zara Viendahl har 22 piercinger og mere end 70 tatoveringer. Hun ved at uddanne sig til pædagogisk assistent, men ikke alle synes, at det er en god idé. Tilladt for: A.</desc>
-  <category>Fritid</category>
- </programme>
- <programme start="20270101154000 +0000" stop="20270101154100 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Marcus er furry</title>
-  <desc lang="da">'Marcus er furry'. Marcus syntes ikke, at han passede ind, da han var teenager. Men så fandt han fællesskab i en subkultur, hvor han ifører sig en hale og et rødt, pelset hoved. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101154100 +0000" stop="20270101154800 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Thomas er 10 procent far</title>
-  <desc lang="da">'Thomas er 10 procent far'. En tillidskontrakt har været løsningen for Thomas og hans hustru, inden de besluttede sig for at få barn sammen. Det har givet dem en klar fordeling af pligterne i familien. Tilladt for: A.</desc>
-  <category>Fritid</category>
- </programme>
- <programme start="20270101154800 +0000" stop="20270101155200 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Mikkel har altid været single</title>
-  <desc lang="da">'Mikkel har altid været single'. Mikkel Rytter er 29 år gammel og har været single hele sit voksne liv. Nu vil han gøre op med de mange fordomme, han møder. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101155200 +0000" stop="20270101155600 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Hannah lever med usynlig sygdom</title>
-  <desc lang="da">'Hannah lever med usynlig sygdom'. 23-årige Hannah Aviaja Lorjé har en sjælden og usynlig sygdom, og hun føler sig ensom, fordi ingen kan se, at hun hver dag kæmper med sygdommen. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101155600 +0000" stop="20270101160100 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Caroline er broke</title>
-  <desc lang="da">'Caroline er broke'. Det kan være svært at være den person i vennegruppen, der ikke har penge. Caroline Christensen er arbejdsløs, og hun siger det højt i stedet for at gemme sig, når det er hendes tur til at give en omgang. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101160100 +0000" stop="20270101160500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Michele er hjemmepasser</title>
-  <desc lang="da">'Michele er hjemmepasser'. Familiens bolig er kun 41 kvadratmeter stor, og det er bare én af de prioriteringer, der skal til at få hverdagen til at hænge sammen, når Michele Lærke har besluttet sig for at være hjemmegående. Tilladt for: A.</desc>
-  <category>Fritid</category>
- </programme>
- <programme start="20270101160500 +0000" stop="20270101160900 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Laurits fik en hjerneblødning</title>
-  <desc lang="da">'Laurits fik en hjerneblødning'. Efter en hjerneblødning gik livet pludseligt helt i stå, men med en kæmpe støtte fra sin bror fik Laurits sin hverdag tilbage. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101160900 +0000" stop="20270101161000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Grete er reservebedste</title>
-  <desc lang="da">'Grete er reservebedste'. Da Grete Madsen så alle de mange københavnere med gravide maver, barnevogne og småbørn, fik hun en tanke: Nogen her må have brug for en hånd, måske endda en reserve-bedsteforælder. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101161000 +0000" stop="20270101162000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Mads vil tale om følelser</title>
-  <desc lang="da">'Mads vil tale om følelser'. Mads Krause fra Frederiksberg vil bryde et tabu. Han vil tættere på sine venner og i gang med at tale om alle de svære ting. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101162000 +0000" stop="20270101162500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Cæcilie advarer mod hudprodukter</title>
-  <desc lang="da">'Cæcilie advarer mod hudprodukter'. Som mor og læge kommer Cæcilie Johansen med et opråb. Det handler om ansigtsmasker og hudplejeprodukter med hormonforstyrrende stoffer, som hun mener bliver markedsført til børn. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101162500 +0000" stop="20270101162600 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Simon bor i en van</title>
-  <desc lang="da">'Simon bor i en van'. Priserne på det københavnske boligmarked er nu så høje, at det for mange unge er umuligt at købe en lejlighed. Derfor har Simon bygget er alternativt hjem. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101162600 +0000" stop="20270101163400 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Cecilia taler om døden med sine børn</title>
-  <desc lang="da">'Cecilia taler om døden med sine børn'. Tal om de svære følelser, også med dine små børn. Sådan lyder budskabet fra en 33-årig mor fra Helsingør. Hun har mistet begge sine forældre i løbet af de seneste fire år. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101163400 +0000" stop="20270101163800 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Dennis blev skraldemand</title>
-  <desc lang="da">'Dennis blev skraldemand'. Da Dennis Drejer fra Amager blev fyret fra sit job som journalist, blev han faktisk lettet. Efterfølgende fik han job som skraldemand, og han har aldrig været lykkeligere. Tilladt for: A.</desc>
-  <category>Fritid</category>
- </programme>
- <programme start="20270101163800 +0000" stop="20270101164200 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Per er hundelufter</title>
-  <desc lang="da">'Per er hundelufter'. Per opfylder et behov, som mange i hovedstaden efterspørger, nemlig at lufte hunde for travle hundeejere. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101164200 +0000" stop="20270101164600 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Samia styler hijabs</title>
-  <desc lang="da">'Samia styler hijabs'. Samia Benchaou fra Søborg har fået stor succes på sociale medier. Med sin interesse for mode og styling inspirerer hun andre til gå klædt præcis, som de vil - uanset religion Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101164600 +0000" stop="20270101164900 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Malin er solomor</title>
-  <desc lang="da">'Malin er solomor'. Det var ubærligt for Malin at tænkte på, at hun aldrig skulle blive mor. Hun ville gennemføre det, også hvis hun skulle være alene som forælder. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101164900 +0000" stop="20270101165200 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Amanda og mormor</title>
-  <desc lang="da">'Amanda og mormor'. Amanda er 29 år, er skuespiller og model og gået i fodsporene af sin mormor, som har haft en lang karriere i showbiz. Tilladt for: A.</desc>
-  <category>Fritid</category>
- </programme>
- <programme start="20270101165200 +0000" stop="20270101165400 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Emilie er tømrer</title>
-  <desc lang="da">'Emilie er tømrer'. Emilie Nørby er ung tømrer og eneste kvinde blandt 12 mandlige kolleger. På byggepladsen er omgangstonen hård, og humoren er ofte under bæltestedet. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101165400 +0000" stop="20270101165800 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Astrid redder liv</title>
-  <desc lang="da">'Astrid redder liv'. Astrid arbejder som paramediciner i Region Hovedstadens akutenhed. Hun er ikke bange for at løbe imod fare, når der er menneskeliv på spil. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101165800 +0000" stop="20270101170100 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Mihi taler dansk med fremmede</title>
-  <desc lang="da">'Mihi taler dansk med fremmede'. Japanske Mihi Kudo har fundet sin egen måde at øve det danske sprog på. Hun stopper danskere på gaden og spørger, om de vil tale dansk med hende. Tilladt for: A.</desc>
-  <category>Fritid</category>
- </programme>
- <programme start="20270101170100 +0000" stop="20270101170500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Elisa bliver den skaldede kæreste</title>
-  <desc lang="da">'Elisa bliver den skaldede kæreste'. Elisa og Thor har været kærester i kun 8 måneder, da Elisa får stillet den værst tænkelige diagnose. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101170500 +0000" stop="20270101170900 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Tina er tan-sober</title>
-  <desc lang="da">'Tina er tan-sober'. Tina Maria Nielsen var besat af at være brun. Hun havde det ikke godt med sig selv, hvis ikke kun var smurt i selvbruner fra top til tå. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101170900 +0000" stop="20270101171200 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Pernille satte sine børn først</title>
-  <desc lang="da">'Pernille satte sine børn først'. Pernille Lotus var mor til to, millionær og direktør. Men så tog hun en dramatisk beslutning. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101171200 +0000" stop="20270101171500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Mikkel producerer delemælk</title>
-  <desc lang="da">'Mikkel producerer delemælk'. Kalvene på bedrift på Svanholm Gods får lov til at komme først til yveret, og når kalvene er mætte, malker Mikkel den sidste mælk hos koen. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101171500 +0000" stop="20270101172100 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Nadja er frivilllig fodboldtræner</title>
-  <desc lang="da">'Nadja er frivilllig fodboldtræner'. Hun er en af hverdagens helte. Najda Rasmussen er frivillig fodboldtræner for U16 i Nørrebroklubben Hawaii, og nu er hun blevet kåret af DBU for sin indsats. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101172100 +0000" stop="20270101172400 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Christel er enlig mor</title>
-  <desc lang="da">'Christel er enlig mor'. I en gammel villa på Frederiksberg bor en gruppe mennesker i et helt unikt kollektiv. Her deler 12 enlige forældre hjem med hinanden - og med deres børn. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101172400 +0000" stop="20270101172800 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Amin har købt et forsamlingshus</title>
-  <desc lang="da">'Amin har købt et forsamlingshus'. Amin Jensen har altid drømt om at eje et forsamlingshus på landet, og endelig er drømmen blevet til virkelighed. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101172800 +0000" stop="20270101173000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Mads sover dårligt</title>
-  <desc lang="da">'Mads sover dårligt'. Journalist Mads Steffensen har et problem, og han er langt fra den eneste. Han sover dårligt. Tilladt for: A.</desc>
-  <category>Fritid</category>
- </programme>
- <programme start="20270101173000 +0000" stop="20270101174000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Klædt på</title>
-  <desc lang="da">'Valdemar fandt russisk hacker'. Timur Shakhmametov er på Secret Service's liste over Most Wanted. Han er en russisk hacker, der har tjent op med 1 mia. dollars på at sælge kreditkortoplysninger. Open source-specialist Valdemar Balle var med til at afsløre Timur. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101174000 +0000" stop="20270101174500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Spørg os</title>
-  <desc lang="da">'Spørg os - om støjskærme'. Flere steder langs motorvejen er støjskærme placeret på strækninger uden beboelse. Men hvem er de så til gavn for? Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101174500 +0000" stop="20270101175500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Koncentrat</title>
-  <desc lang="da">'Koncentrat'. Hvad skete der i sidste uge i hovedstadsregionen? Bliv opdateret på nogle at de vigtigste nyhedshistorer i vores magasin "Koncentrat". Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101175500 +0000" stop="20270101180000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Kosmopol forklarer</title>
-  <desc lang="da">Sæson: 4. Episode: 13. 'Lars bestemmer indretningen i København'. Lars Jensen er Københavns stadsarkitekt og den øverste rådgiver for politikerne i Københavns Kommune. Hans opgave er at give gode råd, når politikerne skal jonglere mellem arkitektur og boligpolitik. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101180000 +0000" stop="20270101180500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Spørg os</title>
-  <desc lang="da">'Spørg os - om støjskærme'. Flere steder langs motorvejen er støjskærme placeret på strækninger uden beboelse. Men hvem er de så til gavn for? Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101180500 +0000" stop="20270101181500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">OPLEV</title>
-  <desc lang="da">'OPLEV - Seksstjernet burger'. Vi spiser burger hos OG Burger i Holte, ser Politimuseets nye udstilling om PET og får et smugkig på en virkelig dyr suite hos Cori Hornbæk. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101181500 +0000" stop="20270101182500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Koncentrat</title>
-  <desc lang="da">'Koncentrat'. Hvad skete der i sidste uge i hovedstadsregionen? Bliv opdateret på nogle at de vigtigste nyhedshistorer i vores magasin "Koncentrat". Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101182500 +0000" stop="20270101183000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Vokseværk</title>
-  <desc lang="da">'Vokseværk - Studieboliger i Oliebladsgade'. På Amager er et gammelt bankarkiv blevet omdannet til studieboliger. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101183000 +0000" stop="20270101183500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Vores klima</title>
-  <desc lang="da">'Passagerrekord trods flyafgift'. Københavns Lufthavn slår i år alle rekorder for antallet af passagerer, selv om nye afgifter har hævet prisen på en billet ud i Europa med 30 kroner. Nu vil Enhedslisten hæve afgiften yderligere. Tilladt for: A.</desc>
-  <category>Fakta</category>
- </programme>
- <programme start="20270101183500 +0000" stop="20270101184500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Spørg os</title>
-  <desc lang="da">'Spørg os - om tvangsudskiftning'. Masser af velfungerende elektronik som f.eks. telefoner, labtops og tv-apparater bliver hvert år kasseret, alene fordi de ikke længere kan opdateres. Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101184500 +0000" stop="20270101190000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Nyheder 19:30</title>
-  <desc lang="da">Sæson: 2027. 'Nyheder 19:30.'. TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101190000 +0000" stop="20270101192000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Københavneriet</title>
-  <desc lang="da">'Ejendomsmæglerens overraskelse - med Adam Schnack'. Adam Schnack lever af at sælge boliger til dem, der har råd til at være kræsne. Og de kigger nu mod kvarterer, de ikke ville have skænket en tanke for få år siden. Tilladt for: A.</desc>
+ <programme start="20270103174000 +0000" stop="20270103184000 +0000" channel="TV2Fri.dk">
+  <title lang="da">Hvem byder bedst?</title>
+  <desc lang="da">Sæson: 1. Episode: 6. 'Løbehjul og Louis Poulsen'. I teltet på Vig Tuske- og Kræmmermarked får et gammelt løbehjul køberen Mads Holst op i det røde felt, mens en xylofon fra Ghana får ham til lommerne. Men det er dansk kvalitet, der særligt får købernes opmærksomhed, når store navne som Arne Jacobsen og Louis Poulsen har lagt navn til nogle af klenodierne. Tilladt for: A.</desc>
   <category>Show</category>
  </programme>
- <programme start="20270101192000 +0000" stop="20270101194000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Københavns nye Vandkulturhus</title>
-  <desc lang="da">'Københavns nye Vandkulturhus'. Byggeriet har stået på i årevis, og nu er København endelig klar til at byde velkommen i den spektakulære svømmehal på Papirøen. Se byggeriets tilblivelse fra første spadestik tilbage i 2021. Tilladt for: A.</desc>
-  <category>Fakta</category>
+ <programme start="20270103184000 +0000" stop="20270103194000 +0000" channel="TV2Fri.dk">
+  <title lang="da">Hvem byder bedst?</title>
+  <desc lang="da">Sæson: 1. Episode: 7. 'Rolex og Cobra-maleri'. TV 2 FRI-teltet er slået op på Gelsted Marked, og her bliver køberne præsenteret for et kostbart maleri af en af de helt store danske Cobra-malere, Egill Jacobsen. I luksusklassen får køberne også fingre i et Rolex-armbåndsur, og det åbner for spørgsmålet om, hvor meget mand Mads Holst egentlig er. Det er også mændene i teltet, der samler på keramik og bærer den såkaldte keramikuniform. Tilladt for: A.</desc>
+  <category>Show</category>
  </programme>
- <programme start="20270101194000 +0000" stop="20270101195500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Nyheder 19:30</title>
-  <desc lang="da">Sæson: 2027. 'Nyheder 19:30.'. TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc>
-  <category>Nyheder</category>
+ <programme start="20270103194000 +0000" stop="20270103203500 +0000" channel="TV2Fri.dk">
+  <title lang="da">Værkstedet UK - hvor minderne bor</title>
+  <desc lang="da">Sæson: 1. Episode: 10. 'Værkstedet UK - hvor minderne bor'. Brenton restaurerer et slidt trofæ, som Dennis Seatons band, Musical Youth, modtog. Da arbejdet er færdigt, besøger han Dennis for at se trofæet i vante rammer. Tilladt for: A.</desc>
+  <category>Kunst</category>
  </programme>
- <programme start="20270101195500 +0000" stop="20270101202000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Søndagsræs</title>
-  <desc lang="da">Sæson: 2026. Episode: 1. 'Dansk Super Rally - sammendrag'. Dansk Super Rally med de firehulstrukne klasser RC2 og RC3. Tilladt for: A.</desc>
-  <category>Sport</category>
+ <programme start="20270103203500 +0000" stop="20270103212500 +0000" channel="TV2Fri.dk">
+  <title lang="da">Værkstedet UK - hvor minderne bor</title>
+  <desc lang="da">Sæson: 1. Episode: 5. 'Værkstedet UK - hvor minderne bor'. Pete forsøger at redde en revnet djembe-tromme, mens Pierro udskifter flere dele på et gammelt Rolleiflex-kamera, så det igen kan tage billeder som i 1950'erne. Tilladt for: A.</desc>
+  <category>Kunst</category>
  </programme>
- <programme start="20270101202000 +0000" stop="20270101203500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Nyheder 19:30</title>
-  <desc lang="da">Sæson: 2027. 'Nyheder 19:30.'. TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc>
-  <category>Nyheder</category>
+ <programme start="20270103212500 +0000" stop="20270103221500 +0000" channel="TV2Fri.dk">
+  <title lang="da">Værkstedet UK - hvor minderne bor</title>
+  <desc lang="da">Sæson: 1. Episode: 6. 'Værkstedet UK - hvor minderne bor'. Kirsten genopbygger en knust statuette med en særlig historie, mens Julyan besøger Justina for at vise hende, hvordan en spritny tsymbaly skal stemmes. Tilladt for: A.</desc>
+  <category>Kunst</category>
  </programme>
- <programme start="20270101203500 +0000" stop="20270101204500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Kosmopol afdækker</title>
-  <desc lang="da">'Sørens søn er sigtet for overfald'. En ung mand fra Hellerup er sigtet for en forbrydelse, han under ingen omstændigheder kan have begået. Både hans far og flere andre kan bevidne, at han var til stede ved en fødselsdag, netop da forbrydelsen fandt sted. Tilladt for: A.</desc>
-  <category>Fakta</category>
+ <programme start="20270103221500 +0000" stop="20270103230500 +0000" channel="TV2Fri.dk">
+  <title lang="da">Værkstedet UK - hvor minderne bor</title>
+  <desc lang="da">Sæson: 1. Episode: 7. 'Værkstedet UK - hvor minderne bor'. En scrapbog fra dronning Elizabeth 2.s kroning bliver lappet sammen, mens Will overrasker ejeren af en 80 år gammel rubinring med en ekstra lille gave. Tilladt for: A.</desc>
+  <category>Kunst</category>
  </programme>
- <programme start="20270101204500 +0000" stop="20270101210500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Velkommen til magten</title>
-  <desc lang="da">'Velkommen til magten - med Maja Højgaard (S)'. Brøndbys borgmester ville helst være foruden en vejafgift, men hun mener, at den er uundgåelig, hvis vi vil trængslen til livs. Tilladt for: A.</desc>
-  <category>Politik</category>
- </programme>
- <programme start="20270101210500 +0000" stop="20270101212000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Nyheder 19:30</title>
-  <desc lang="da">Sæson: 2027. 'Nyheder 19:30.'. TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101212000 +0000" stop="20270101213000 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Spørg os</title>
-  <desc lang="da">'Spørg os - om støjskærme'. Flere steder langs motorvejen er støjskærme placeret på strækninger uden beboelse. Men hvem er de så til gavn for? Tilladt for: A.</desc>
-  <category>Ukendt</category>
- </programme>
- <programme start="20270101213000 +0000" stop="20270101213500 +0000" channel="TV2Lorry.dk">
-  <title lang="da">Koncentrat</title>
-  <desc lang="da">'Koncentrat'. Hvad skete der i sidste uge i hovedstadsregionen? Bliv opdateret på nogle at de vigtigste nyhedshistorer i vores magasin "Koncentrat". Tilladt for: A.</desc>
-  <category>Nyheder</category>
+ <programme start="20270103230500 +0000" stop="20270103235500 +0000" channel="TV2Fri.dk">
+  <title lang="da">Værkstedet UK - hvor minderne bor</title>
+  <desc lang="da">Sæson: 1. Episode: 8. 'Værkstedet UK - hvor minderne bor'. Paul medbringer en særlig cykel, der blev brugt af Londons lygtetændere. Tim reparerer den, inden Paul og Dom tester, om den stadig kan bruges til arbejdet. Tilladt for: A.</desc>
+  <category>Kunst</category>
  </programme>
  <programme start="20270101213500 +0000" stop="20270101215500 +0000" channel="TV2Lorry.dk">
   <title lang="da">Kosmopol forklarer</title>
@@ -3225,99 +2906,144 @@
   <desc lang="da">Sæson: 2027. 'Nyheder fra tv2kosmopol.dk'. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101125000 +0000" stop="20270101132000 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Lige på med Morten Sodemann</title>
-  <desc lang="da">'Lige på med Morten Sodemann'. Kvinder bliver ikke altid taget lige så alvorligt i sundhedsvæsenet som mænd, selv når de har de samme symptomer. Det kan føre til forsinkede diagnoser og forkert behandling. Klinisk professor og overlæge Morten Sodemann forklarer, hvorfor gamle forestillinger stadig præger sundhedsvæsenet, og hvordan et nyt forskningscenter skal styrke fokus på kvinders sundhed. Tilladt for: A.</desc>
-  <category>Show</category>
+ <programme start="20270103163000 +0000" stop="20270103165000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Søndagsræs</title>
+  <desc lang="da">Sæson: 2026. Episode: 2. 'Dansk Super Rally - sammendrag'. Dansk Super Rally med de firehulstrukne klasser RC2 og RC3. Tilladt for: A.</desc>
+  <category>Sport</category>
  </programme>
- <programme start="20270101132000 +0000" stop="20270101132500 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Nyheder fra tv2fyn.dk</title>
-  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+ <programme start="20270103165000 +0000" stop="20270103170000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Koncentrat</title>
+  <desc lang="da">'Spørg os - 2026'. Vi ser tilbage på nogle af årets spørgsmål og svar og melder klar til at undersøge mange flere i 2027 Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101132500 +0000" stop="20270101135000 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Lige på med Camilla Warming og Martha Jensen</title>
-  <desc lang="da">'Lige på med Camilla Warming og Martha Jensen'. Camilla Warming og Martha Jensen fra Ringe har fået afslag på fertilitetsbehandling i Danmark, fordi de er blevet vurderet uegnede som forældre. Nu overvejer Martha at flytte til udlandet for at få hjælp til at blive gravid, mens Camilla bliver i Danmark. Men hvor langt er de villige til at gå for at få opfyldt drømmen om et barn? Tilladt for: A.</desc>
-  <category>Show</category>
- </programme>
- <programme start="20270101135000 +0000" stop="20270101135500 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Nyheder fra tv2fyn.dk</title>
-  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+ <programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Nyhederne for præcis 30 år siden</title>
+  <desc lang="da">Sæson: 2027. 'Nyhederne for præcis 30 år siden'. Hvad skete der i hovedstadsområdet for 30 år siden? Vi har været i arkivet og fundet den nyhedsudsendelse frem, som blev vist på denne dag for præcis 30 år siden. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101135500 +0000" stop="20270101142000 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Lige på med Niels Krøjgaard</title>
-  <desc lang="da">'Lige på med Niels Krøjgaard'. Niels Krøjgaard rejste til Manchester for at lære at afsløre løgn og bedrag. I dag underviser han politiet og advarer mod at tolke flakkende øjne og røde kinder som tegn på løgn. Men kan man overhovedet se, når nogen lyver? Tilladt for: A.</desc>
-  <category>Show</category>
- </programme>
- <programme start="20270101142000 +0000" stop="20270101142500 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Nyheder fra tv2fyn.dk</title>
-  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+ <programme start="20270103173000 +0000" stop="20270103173500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Nyheder 18:30 søndag</title>
+  <desc lang="da">Sæson: 2027. 'Nyheder 18:30.'. Kort nyhedsoversigt fra hovedstadsregionen. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101142500 +0000" stop="20270101144800 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Lige på med Tonny Hermansen</title>
-  <desc lang="da">'Lige på med Tonny Hermansen'. Christian Eriksens enestående fodboldkarriere begyndte og sluttede på Fyn. OB's akademichef Tonny Hermansen spottede tidligt det særlige talent hos drengen fra Middelfart og har fulgt ham lige siden. Tilladt for: A.</desc>
-  <category>Show</category>
+ <programme start="20270103173500 +0000" stop="20270103174500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Kosmopol forklarer</title>
+  <desc lang="da">'Brugte knipler mod aktivister'. I foråret anvendte betjente fra Københavns Politi stave mod en gruppe aktivister, der demonstrerede mod Mærsk ved rederiets hovedindgang. En politiforsker kalder efterfølgende situationen for et "nederlag for dansk demonstrationskultur". Tilladt for: +15 Tilladt for: A.</desc>
+  <category>Fakta</category>
  </programme>
- <programme start="20270101144800 +0000" stop="20270101145500 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Nyheder fra tv2fyn.dk</title>
-  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+ <programme start="20270103174500 +0000" stop="20270103175000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Spørg os</title>
+  <desc lang="da">'Spørg os - om støjskærme'. Flere steder langs motorvejen er støjskærme placeret på strækninger uden beboelse. Men hvem er de så til gavn for? Tilladt for: A.</desc>
+  <category>Ukendt</category>
+ </programme>
+ <programme start="20270103175000 +0000" stop="20270103180500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">OPLEV</title>
+  <desc lang="da">'Jubilæum med OPLEV'. OPLEV giver dig nye idéer, så du aldrig mere skal kede dig, når du har fri. Vi ser på alt det, du kan gøre, prøve, smage eller kigge på, f.eks. premierefilm, nye udstillinger, mad og musik. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103180500 +0000" stop="20270103181000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Nyheder 18:30 søndag</title>
+  <desc lang="da">Sæson: 2027. 'Nyheder 18:30.'. Kort nyhedsoversigt fra hovedstadsregionen. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101145500 +0000" stop="20270101152500 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Lige på med Morten Sodemann</title>
-  <desc lang="da">'Lige på med Morten Sodemann'. Kvinder bliver ikke altid taget lige så alvorligt i sundhedsvæsenet som mænd, selv når de har de samme symptomer. Det kan føre til forsinkede diagnoser og forkert behandling. Klinisk professor og overlæge Morten Sodemann forklarer, hvorfor gamle forestillinger stadig præger sundhedsvæsenet, og hvordan et nyt forskningscenter skal styrke fokus på kvinders sundhed. Tilladt for: A.</desc>
-  <category>Show</category>
- </programme>
- <programme start="20270101152500 +0000" stop="20270101153000 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Nyheder fra tv2fyn.dk</title>
-  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+ <programme start="20270103181000 +0000" stop="20270103181500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Koncentrat</title>
+  <desc lang="da">'Spørg os - 2026'. Vi ser tilbage på nogle af årets spørgsmål og svar og melder klar til at undersøge mange flere i 2027 Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101153000 +0000" stop="20270101155500 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Lige på med Camilla Warming og Martha Jensen</title>
-  <desc lang="da">'Lige på med Camilla Warming og Martha Jensen'. Camilla Warming og Martha Jensen fra Ringe har fået afslag på fertilitetsbehandling i Danmark, fordi de er blevet vurderet uegnede som forældre. Nu overvejer Martha at flytte til udlandet for at få hjælp til at blive gravid, mens Camilla bliver i Danmark. Men hvor langt er de villige til at gå for at få opfyldt drømmen om et barn? Tilladt for: A.</desc>
-  <category>Show</category>
+ <programme start="20270103181500 +0000" stop="20270103183000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Vores klima</title>
+  <desc lang="da">'Ulovlige brændeovne'. I København er der i dag 1000 ældre, ulovlige brændeovne, som forurener byen, men kommunen har svært ved at gribe ind. På Østerbro føler Anette Pedersen sig ekstremt generet af røg fra brændeovne. Tilladt for: A.</desc>
+  <category>Fakta</category>
  </programme>
- <programme start="20270101155500 +0000" stop="20270101184500 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Nyheder fra tv2fyn.dk</title>
-  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+ <programme start="20270103183000 +0000" stop="20270103185000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Nyheder 19:30 søndag</title>
+  <desc lang="da">Sæson: 2027. 'Nyheder 19:30.'. TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101184500 +0000" stop="20270101190000 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Fynske Nyheder</title>
-  <desc lang="da">'Fynske Nyheder'. KL. 19.30-20.00(=) Nyheder og livesendinger i det fynske folks tjeneste Tilladt for: A.</desc>
+ <programme start="20270103185000 +0000" stop="20270103190500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Kosmopol afdækker</title>
+  <desc lang="da">'Sørens søn er sigtet for overfald'. En ung mand fra Hellerup er sigtet for en forbrydelse, han under ingen omstændigheder kan have begået. Både hans far og flere andre kan bevidne, at han var til stede ved en fødselsdag, netop da forbrydelsen fandt sted. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103190500 +0000" stop="20270103192500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Københavns nye Vandkulturhus</title>
+  <desc lang="da">'Københavns nye Vandkulturhus'. Byggeriet har stået på i årevis, og nu er København endelig klar til at byde velkommen i den spektakulære svømmehal på Papirøen. Se byggeriets tilblivelse fra første spadestik tilbage i 2021. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103192500 +0000" stop="20270103195000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Nyheder 19:30 søndag</title>
+  <desc lang="da">Sæson: 2027. 'Nyheder 19:30.'. TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Nyheder fra tv2fyn.dk</title>
-  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+ <programme start="20270103195000 +0000" stop="20270103195500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Koncentrat</title>
+  <desc lang="da">'Spørg os - 2026'. Vi ser tilbage på nogle af årets spørgsmål og svar og melder klar til at undersøge mange flere i 2027 Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101193000 +0000" stop="20270101194500 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Fynske Nyheder</title>
-  <desc lang="da">'Fynske Nyheder 1930'. KL. 19.30-20.00(=) Nyheder og livesendinger i det fynske folks tjeneste Tilladt for: A.</desc>
+ <programme start="20270103195500 +0000" stop="20270103202000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Søndagsræs</title>
+  <desc lang="da">Sæson: 2026. Episode: 2. 'Dansk Super Rally - sammendrag'. Dansk Super Rally med de firehulstrukne klasser RC2 og RC3. Tilladt for: A.</desc>
+  <category>Sport</category>
+ </programme>
+ <programme start="20270103202000 +0000" stop="20270103204000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Førstehjælp i skudsikker vest</title>
+  <desc lang="da">Episode: 2. 'Førstehjælp i skudsikker vest - Hvem giver op først?'. Thomas bliver overrasket, da han træder ind i Fields biograf. Og Astrid og Annika får testet deres udholdenhed, da de bliver udsat for tåregas. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103204000 +0000" stop="20270103205000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">OPLEV</title>
+  <desc lang="da">'Jubilæum med OPLEV'. OPLEV giver dig nye idéer, så du aldrig mere skal kede dig, når du har fri. Vi ser på alt det, du kan gøre, prøve, smage eller kigge på, f.eks. premierefilm, nye udstillinger, mad og musik. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103205000 +0000" stop="20270103211000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">De unge arkitekter</title>
+  <desc lang="da">Sæson: 2. Episode: 4. 'De unge arkitekter - Tiny sommerhuse'. Alting bliver større og større. Men nogle arkitekter går den modsatte vej og skaber byggeri, der er småt, men til gengæld så gennemtænkt, at det giver perfekte rammer for ferieoplevelsen. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103211000 +0000" stop="20270103213500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Nyheder 19:30 søndag</title>
+  <desc lang="da">Sæson: 2027. 'Nyheder 19:30.'. TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101194500 +0000" stop="20270101203000 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Nyheder fra tv2fyn.dk</title>
-  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+ <programme start="20270103213500 +0000" stop="20270103215000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Kosmopol forklarer</title>
+  <desc lang="da">'Nazismens danske soldater'. Adskillige danskere deltog på den tyske side i 2. verdenskrig. Nu har den tidligere politibetjent Martin Q. Magnussen fundet oplysninger om, hvilke krigsforbrydelser de var med til at begå. Tilladt for: +15 Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103215000 +0000" stop="20270103215500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Therese stiller borgerforslag</title>
+  <desc lang="da">'Therese stiller borgerforslag'. Midt i sit livs krise var Therese Fischer tvunget til at sygemelde sig. Hun var ikke syg, men hun havde mistet sin mand og sine børns far. Tilladt for: A.</desc>
+  <category>Ukendt</category>
+ </programme>
+ <programme start="20270103215500 +0000" stop="20270103220000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Charlie kan høre</title>
+  <desc lang="da">'Charlie kan høre'. Charlie stod til et liv som helt døv. Nu har han hørt sine forældres stemme for første gang. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103220000 +0000" stop="20270103220500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Therese lever kun ti år mere</title>
+  <desc lang="da">'Therese lever kun ti år mere'. Therese Lyng fik kræft som 2-årig. Senere kom kræften igen, og hun fik at vide, at hun ikke måtte blive gravid. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103220500 +0000" stop="20270103221000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Victoria var skærmafhængig</title>
+  <desc lang="da">'Victoria var skærmafhængig'. Når jeg legede med min datter, ville jeg egentlig hellere sidde med min telefon. Sådan siger Victoria Lundager om sin afhængighed af telefonen. Jeg var i gang med at misse mit barns barndom. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103221000 +0000" stop="20270103222000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">OPLEV</title>
+  <desc lang="da">'Jubilæum med OPLEV'. OPLEV giver dig nye idéer, så du aldrig mere skal kede dig, når du har fri. Vi ser på alt det, du kan gøre, prøve, smage eller kigge på, f.eks. premierefilm, nye udstillinger, mad og musik. Tilladt for: A.</desc>
+  <category>Fakta</category>
+ </programme>
+ <programme start="20270103222000 +0000" stop="20270103224500 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Nyhederne for præcis 30 år siden</title>
+  <desc lang="da">Sæson: 2027. 'Nyhederne for præcis 30 år siden'. Hvad skete der i hovedstadsområdet for 30 år siden? Vi har været i arkivet og fundet den nyhedsudsendelse frem, som blev vist på denne dag for præcis 30 år siden. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
- <programme start="20270101203000 +0000" stop="20270101204500 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Fynske Nyheder</title>
-  <desc lang="da">'Fynske Nyheder 1930'. KL. 19.30-20.00(=) Nyheder og livesendinger i det fynske folks tjeneste Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101204500 +0000" stop="20270101213000 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Nyheder fra tv2fyn.dk</title>
-  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
-  <category>Nyheder</category>
- </programme>
- <programme start="20270101213000 +0000" stop="20270101214500 +0000" channel="TV2Fyn.dk">
-  <title lang="da">Fynske Nyheder</title>
-  <desc lang="da">'Fynske Nyheder 1930'. KL. 19.30-20.00(=) Nyheder og livesendinger i det fynske folks tjeneste Tilladt for: A.</desc>
+ <programme start="20270103224500 +0000" stop="20270104050000 +0000" channel="TV2Lorry.dk">
+  <title lang="da">Nyheder fra tv2kosmopol.dk</title>
+  <desc lang="da">Sæson: 2027. 'Nyheder fra tv2kosmopol.dk'. Tilladt for: A.</desc>
   <category>Nyheder</category>
  </programme>
  <programme start="20270101214500 +0000" stop="20270101223000 +0000" channel="TV2Fyn.dk">
@@ -3699,5 +3425,100 @@
   <title lang="da">Signatur med Trine Lyngvig</title>
   <desc lang="da">'Signatur med Trine Lyngvig'. Den odenseanske sangerinde Trine Lyngvig har lavet sit nye album uden at forlade Fyn. Det er indspillet med fynske musikere og vokalgruppen Høst. Hun mener, at øen overser sine egne talenter. Tilladt for: A.</desc>
   <category>Show</category>
+ </programme>
+ <programme start="20270103153000 +0000" stop="20270103153500 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Nyheder fra tv2fyn.dk</title>
+  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103153500 +0000" stop="20270103160400 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Lige på med Camilla Schjerning</title>
+  <desc lang="da">'Lige på med Camilla Schjerning'. Camilla Schjerning, museumsinspektør på Museum Odense, har forsket i moderskab i 1970'erne og 80'erne. Hvor mødre dengang havde travlt med arbejde og familie, oplever mange mødre i dag et pres fra forventninger, ekspertråd og sociale medier. Men hvor kommer forventningerne fra, og hvilke er egentlig værd at leve op til? Tilladt for: A.</desc>
+  <category>Show</category>
+ </programme>
+ <programme start="20270103160400 +0000" stop="20270103171300 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Nyheder fra tv2fyn.dk</title>
+  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103171300 +0000" stop="20270103171700 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Fynske Nyheder</title>
+  <desc lang="da">'Fynske Nyheder'. Aktuel nyhedsoversigt med de væsentligste nyheder fra hele Fyn. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103171700 +0000" stop="20270103173000 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Nyheder fra tv2fyn.dk</title>
+  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103173000 +0000" stop="20270103173400 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Fynske Nyheder</title>
+  <desc lang="da">'Fynske Nyheder 1820'. Aktuel nyhedsoversigt med de væsentligste nyheder fra hele Fyn. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103173400 +0000" stop="20270103180000 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Nyheder fra tv2fyn.dk</title>
+  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103180000 +0000" stop="20270103180400 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Fynske Nyheder</title>
+  <desc lang="da">'Fynske Nyheder 1820'. Aktuel nyhedsoversigt med de væsentligste nyheder fra hele Fyn. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103180400 +0000" stop="20270103183000 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Nyheder fra tv2fyn.dk</title>
+  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103183000 +0000" stop="20270103185400 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Fynske Nyheder</title>
+  <desc lang="da">'Fynske Nyheder'. KL. 19.30-20.00(=) Nyheder og livesendinger i det fynske folks tjeneste Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103185400 +0000" stop="20270103193000 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Nyheder fra tv2fyn.dk</title>
+  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103193000 +0000" stop="20270103195400 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Fynske Nyheder</title>
+  <desc lang="da">'Fynske Nyheder 1930'. KL. 19.30-20.00(=) Nyheder og livesendinger i det fynske folks tjeneste Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103195400 +0000" stop="20270103203000 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Nyheder fra tv2fyn.dk</title>
+  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103203000 +0000" stop="20270103205400 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Fynske Nyheder</title>
+  <desc lang="da">'Fynske Nyheder 1930'. KL. 19.30-20.00(=) Nyheder og livesendinger i det fynske folks tjeneste Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103205400 +0000" stop="20270103213000 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Nyheder fra tv2fyn.dk</title>
+  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103213000 +0000" stop="20270103215400 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Fynske Nyheder</title>
+  <desc lang="da">'Fynske Nyheder 1930'. KL. 19.30-20.00(=) Nyheder og livesendinger i det fynske folks tjeneste Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103215400 +0000" stop="20270103223000 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Nyheder fra tv2fyn.dk</title>
+  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103223000 +0000" stop="20270103225400 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Fynske Nyheder</title>
+  <desc lang="da">'Fynske Nyheder 1930'. KL. 19.30-20.00(=) Nyheder og livesendinger i det fynske folks tjeneste Tilladt for: A.</desc>
+  <category>Nyheder</category>
+ </programme>
+ <programme start="20270103225400 +0000" stop="20270104045000 +0000" channel="TV2Fyn.dk">
+  <title lang="da">Nyheder fra tv2fyn.dk</title>
+  <desc lang="da">'Nyheder fra tv2fyn.dk'. Tilladt for: A.</desc>
+  <category>Nyheder</category>
  </programme>
 </tv>
